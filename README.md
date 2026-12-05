@@ -30,6 +30,7 @@
 | `bus_route` | 1 |
 | `station_ridership` | 2 |
 | `iryo` | 2 |
+| `land_price` | 2 |
 
 ## ライセンス
 
