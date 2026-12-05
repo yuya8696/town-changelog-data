@@ -29,6 +29,7 @@
 | `bus_stop` | 1 |
 | `bus_route` | 1 |
 | `station_ridership` | 2 |
+| `iryo` | 2 |
 
 ## ライセンス
 
