@@ -1,0 +1,710 @@
+{"address":"松本市高宮南8-22","category":"美容所","district":"高宮南","entity_id":"00144c58f4725df8","name":"ビューティプラザ山田 高宮店","permit_date":"1997-07-30"}
+{"address":"松本市中央1-20-29ワシントンビル3F","category":"美容所","district":"中央","entity_id":"00b7e5c72e4ccf6f","name":"amie 松本店","permit_date":"2023-05-01"}
+{"address":"松本市笹賀7518-1","category":"美容所","district":"笹賀","entity_id":"00dc768a6dff6bc1","name":"milk","permit_date":"2018-11-28"}
+{"address":"松本市中央2-10-14","category":"美容所","district":"中央","entity_id":"019ca0cfb94a41cd","name":"benji 松本中町通り","permit_date":"2022-12-28"}
+{"address":"松本市波田1652-3","category":"美容所","district":"波田","entity_id":"01a6305d4dd2171d","name":"なぎさ美容院","permit_date":"1979-11-07"}
+{"address":"松本市平田東3-15-10","category":"美容所","district":"平田東","entity_id":"02de6510956ae46b","name":"美容室プウペ","permit_date":"1990-12-28"}
+{"address":"松本市城西1-4-9","category":"美容所","district":"城西","entity_id":"0310c9babe308f78","name":"はるみ美容室","permit_date":"2008-03-11"}
+{"address":"松本市中央1丁目27-15ロワール中央ビル602号","category":"美容所","district":"中央","entity_id":"0337f7fd736fb021","name":"合同会社 KASHIMOTO","permit_date":"2023-06-02"}
+{"address":"松本市県3-2-1","category":"美容所","district":"県","entity_id":"033fb7bd26a469d8","name":"Corvus","permit_date":"2025-05-30"}
+{"address":"松本市開智2-2-39","category":"美容所","district":"開智","entity_id":"03419d4bf072e541","name":"髪処 鶺鴒","permit_date":"1998-05-21"}
+{"address":"松本市寿豊丘847-10","category":"美容所","district":"寿豊丘","entity_id":"035e781abd8ae74e","name":"Hair&esthe Willmina","permit_date":"2016-04-26"}
+{"address":"松本市城東2-8-6","category":"美容所","district":"城東","entity_id":"03667d54ea8a15f0","name":"ヘア-ハウスミヤタ","permit_date":"2000-10-18"}
+{"address":"松本市本庄2-10-10千代田ハイツ1F","category":"美容所","district":"本庄","entity_id":"03722e2551b7853c","name":"美容室ペパ-ミント","permit_date":"1997-10-08"}
+{"address":"松本市波田4856-6","category":"美容所","district":"波田","entity_id":"03b54af43fe6e918","name":"ビューティーサロンK","permit_date":"2002-07-05"}
+{"address":"松本市大手1-3-32","category":"美容所","district":"大手","entity_id":"03ba8a7a3b072255","name":"JESSICA","permit_date":"2004-04-23"}
+{"address":"松本市両島8-2-1","category":"美容所","district":"両島","entity_id":"041d4e88dad8cfc0","name":"JOLIE","permit_date":"2019-11-22"}
+{"address":"松本市埋橋1-5-7","category":"美容所","district":"埋橋","entity_id":"04b5a4322d305c1b","name":"ヘアーサロンcleo","permit_date":"2015-04-20"}
+{"address":"松本市中条2-15メゾンドロワール1F 101","category":"美容所","district":"中条","entity_id":"04d7d3f20a3dbad0","name":"Hair salon Cotton","permit_date":"2020-04-15"}
+{"address":"松本市村井町北1-3-1 芳川コーポ104号","category":"美容所","district":"村井町北","entity_id":"04e47fd0de06ef89","name":"BELAB NEXT","permit_date":"2016-11-15"}
+{"address":"松本市島内4583-1","category":"美容所","district":"島内","entity_id":"04f3dbfbdbcd8ab7","name":"美容室すえきや","permit_date":"1986-01-21"}
+{"address":"松本市双葉12-25306号","category":"美容所","district":"双葉","entity_id":"05752be714bc60c4","name":"Lunetta","permit_date":"2023-05-31"}
+{"address":"松本市芳野12-14","category":"美容所","district":"芳野","entity_id":"05f71eb64a237e03","name":"美容室 Pur.","permit_date":"2011-04-11"}
+{"address":"松本市寿中1-9-28","category":"美容所","district":"寿中","entity_id":"06dfb592fc4da993","name":"美容室なるP","permit_date":"2000-05-25"}
+{"address":"松本市大手2-8-5","category":"美容所","district":"大手","entity_id":"072ee1fe29a20d9e","name":"森羅","permit_date":"2002-12-06"}
+{"address":"松本市寿南1-34-3 オフィス田川1F西号","category":"美容所","district":"寿南","entity_id":"07369efcfe2d7323","name":"Radice Hair Design","permit_date":"2005-09-01"}
+{"address":"松本市中央2-5-32","category":"美容所","district":"中央","entity_id":"07a8dd204e33fd71","name":"美容室ウェーブ","permit_date":"1996-04-15"}
+{"address":"松本市浅間温泉1-15-5","category":"美容所","district":"浅間温泉","entity_id":"0837b06acad2f6ee","name":"ジェルム","permit_date":"2014-03-10"}
+{"address":"松本市筑摩4-3-48","category":"美容所","district":"筑摩","entity_id":"08c9f5dcdf8c130f","name":"Snow Ball","permit_date":"2020-03-10"}
+{"address":"松本市寿北7-3-3","category":"美容所","district":"寿北","entity_id":"097a8a5f3a5e1b3e","name":"WHITE","permit_date":"2020-06-05"}
+{"address":"松本市元町3-5-18","category":"美容所","district":"元町","entity_id":"09b34480ff9a6a89","name":"美容室くれよん","permit_date":"1982-12-04"}
+{"address":"松本市井川城3丁目6-51","category":"美容所","district":"井川城","entity_id":"0a3e7a03e57329b6","name":"Trois soeurs","permit_date":"2019-01-05"}
+{"address":"松本市中央1-25-5 文春1F","category":"美容所","district":"中央","entity_id":"0a4da29aee8f35c5","name":"MAQUIA 松本店","permit_date":"2018-05-08"}
+{"address":"松本市小屋南1-12-5","category":"美容所","district":"小屋南","entity_id":"0a74c5bb96011f3d","name":"美容室 アクアブルー","permit_date":"2008-07-16"}
+{"address":"松本市村井町西1-6-39","category":"美容所","district":"村井町西","entity_id":"0b0afa8c30a8e03b","name":"Luana hair&spa","permit_date":"2015-05-19"}
+{"address":"松本市小屋北2-24-12","category":"美容所","district":"小屋北","entity_id":"0b84b34e406fa6ff","name":"美容室C-リミット","permit_date":"2024-09-25"}
+{"address":"松本市寿台2-6-10","category":"美容所","district":"寿台","entity_id":"0b9ed76104176891","name":"hair select CRUISE","permit_date":"1994-09-02"}
+{"address":"松本市大手4-8-13","category":"美容所","district":"大手","entity_id":"0cb0601dc85dfd39","name":"KYE by Mag momo","permit_date":"2024-06-07"}
+{"address":"松本市双葉12-25","category":"美容所","district":"双葉","entity_id":"0d68beb11a2e24d1","name":"ドルチェ美容室","permit_date":"1991-02-02"}
+{"address":"松本市県3-3-17","category":"美容所","district":"県","entity_id":"0d734015a05104ce","name":"美容室forme","permit_date":"2002-12-02"}
+{"address":"松本市沢村3-8-48","category":"美容所","district":"沢村","entity_id":"0dee9a130fabe84f","name":"ミネ美容室","permit_date":"1999-12-17"}
+{"address":"松本市双葉5-20イオン南松本店2F","category":"美容所","district":"双葉","entity_id":"0e4e2ef1f9bd6715","name":"Lille by RAPPORT HAIR イオン南松本店","permit_date":"2025-07-14"}
+{"address":"松本市筑摩2丁目14-31F","category":"美容所","district":"筑摩","entity_id":"0e748b995f01ddc8","name":"hair design .DUG","permit_date":"2021-04-15"}
+{"address":"松本市村井町南3-4-13 鶴川ビル2F東","category":"美容所","district":"村井町南","entity_id":"0e900b52a658a63c","name":"Total Beauty サロン リンダ","permit_date":"2016-11-04"}
+{"address":"松本市桐2-2-26","category":"美容所","district":"桐","entity_id":"0edabbe290d5c567","name":"ヘアサロン ジェミニ","permit_date":"2019-05-01"}
+{"address":"松本市白板1-4-35-1","category":"美容所","district":"白板","entity_id":"0f23fb1acdf5c619","name":"Hairsalon Bam-bi","permit_date":"2008-04-22"}
+{"address":"松本市神田1-32-1","category":"美容所","district":"神田","entity_id":"0f30367c0661d668","name":"Hair Salon カナデの杜","permit_date":"2025-12-24"}
+{"address":"松本市三才山1091","category":"美容所","district":"三才山","entity_id":"0f8e2a836161bd27","name":"柳沢美容室","permit_date":"1974-11-20"}
+{"address":"松本市村井町南2-22-10","category":"美容所","district":"村井町南","entity_id":"0fed8d784c15be6d","name":"Cyan salon","permit_date":"2018-12-11"}
+{"address":"松本市白板1-7-51","category":"美容所","district":"白板","entity_id":"101066d4eab53172","name":"サロンドムーン","permit_date":"1994-10-06"}
+{"address":"松本市寿北6-9-1","category":"美容所","district":"寿北","entity_id":"1170b908947566ca","name":"美容室紫苑","permit_date":"2000-09-28"}
+{"address":"松本市中央1-8-7","category":"美容所","district":"中央","entity_id":"11972386534732a8","name":"ヘア-ショップエンヴィ","permit_date":"1999-06-30"}
+{"address":"松本市神林639","category":"美容所","district":"神林","entity_id":"11c074a96315e43a","name":"ジュン美容室","permit_date":"1975-01-07"}
+{"address":"松本市稲倉913","category":"美容所","district":"稲倉","entity_id":"11cf8298b6c967b8","name":"斉藤美容院","permit_date":"1977-12-08"}
+{"address":"松本市中央1-8-11セントラル松本中央ビル1F","category":"美容所","district":"中央","entity_id":"11f9565ff2589df8","name":"lift by Mag","permit_date":"2021-05-27"}
+{"address":"松本市村井町西2丁目13番20号","category":"美容所","district":"村井町西","entity_id":"1216bd7487bbf5f5","name":"アルファイン松本本店","permit_date":"2021-07-04"}
+{"address":"松本市波田5410-8","category":"美容所","district":"波田","entity_id":"12912b61142a4f2e","name":"美容室グリーン","permit_date":"2008-01-21"}
+{"address":"松本市渚4-7-5","category":"美容所","district":"渚","entity_id":"13006fa01acfbfd0","name":"hair&make Pow wow","permit_date":"2009-03-12"}
+{"address":"松本市筑摩2-26-12古舎TSUKAMA102","category":"美容所","district":"筑摩","entity_id":"134fcd6525629ebe","name":"charme fleur","permit_date":"2025-10-23"}
+{"address":"松本市高宮南6-10","category":"美容所","district":"高宮南","entity_id":"137866141be233d1","name":"Riso","permit_date":"2012-10-02"}
+{"address":"松本市村井町南4丁目3-10","category":"美容所","district":"村井町南","entity_id":"137a794ade93cf4d","name":"u-too beauty salon","permit_date":"2021-02-11"}
+{"address":"松本市中央1-5-23","category":"美容所","district":"中央","entity_id":"1395fcd2a2f5594a","name":"micmal","permit_date":"2017-06-05"}
+{"address":"松本市丸の内10-23","category":"美容所","district":"丸の内","entity_id":"13a2ef488ac41b8f","name":"the man who sold the world","permit_date":"2026-09-11"}
+{"address":"松本市出川1-12-10","category":"美容所","district":"出川","entity_id":"13ff8c05dab1e016","name":"EUREKA","permit_date":"2018-02-20"}
+{"address":"松本市島立798-1YSビル201号室","category":"美容所","district":"島立","entity_id":"14595683bcbe7c66","name":"Amerce","permit_date":"2026-08-28"}
+{"address":"松本市浅間温泉1-24-17","category":"美容所","district":"浅間温泉","entity_id":"157fbc13ade6fd4e","name":"スワン美容室","permit_date":"2018-01-11"}
+{"address":"松本市村井町南4-3-15","category":"美容所","district":"村井町南","entity_id":"15a11a02a6ae1d9b","name":"Hair hairis","permit_date":"2016-12-01"}
+{"address":"松本市寿北7-13-13","category":"美容所","district":"寿北","entity_id":"15f39d8815a66ed7","name":"花岡美容室","permit_date":"1977-07-20"}
+{"address":"松本市巾上5番44号三河屋ビル2階","category":"美容所","district":"巾上","entity_id":"15f792c703780c92","name":"Current","permit_date":"2023-05-09"}
+{"address":"松本市筑摩3丁目2-15","category":"美容所","district":"筑摩","entity_id":"164c83c9145b59da","name":"Agu hair Ikoa 松本筑摩店","permit_date":"2023-09-15"}
+{"address":"松本市庄内2-7-44","category":"美容所","district":"庄内","entity_id":"164e7df4c46678c0","name":"美容室 りんご","permit_date":"1997-11-28"}
+{"address":"松本市神林3702","category":"美容所","district":"神林","entity_id":"16547dd55649fe6d","name":"つたき美容室","permit_date":"1981-02-04"}
+{"address":"松本市深志2-2-8","category":"美容所","district":"深志","entity_id":"168db4aa5d05915c","name":"(有)シャンゼリゼ","permit_date":"1994-02-09"}
+{"address":"松本市埋橋1-3-1","category":"美容所","district":"埋橋","entity_id":"16fe957a0dcf9667","name":"サロン・ド・モア","permit_date":"1995-04-03"}
+{"address":"松本市井川城3-6-26","category":"美容所","district":"井川城","entity_id":"179a44da5c60f448","name":"CS made by shachu 南松本","permit_date":"2019-07-03"}
+{"address":"松本市高宮北10-5マンションアビテ101","category":"美容所","district":"高宮北","entity_id":"17cde83de9c1f310","name":"Eyelash&Eyebrow salon CLAIRE","permit_date":"2024-03-26"}
+{"address":"松本市並柳2-8-7","category":"美容所","district":"並柳","entity_id":"17dc66b8d3054ae3","name":"アウラ・ヘアー","permit_date":"2006-01-06"}
+{"address":"松本市征矢野2丁目12-43","category":"美容所","district":"征矢野","entity_id":"17f58b2feebbe216","name":"aube beauty land","permit_date":"2020-03-17"}
+{"address":"松本市井川城2-2-16-7","category":"美容所","district":"井川城","entity_id":"17f8d4cd03699e67","name":"TOBE@CONTINUED","permit_date":"2023-12-25"}
+{"address":"松本市石芝3-2-13","category":"美容所","district":"石芝","entity_id":"1811ac17f87f8d6f","name":"カットハウス","permit_date":"2010-07-16"}
+{"address":"松本市深志2-6-23","category":"美容所","district":"深志","entity_id":"1818c6919fc66934","name":"HAIR chouchou","permit_date":"2013-09-10"}
+{"address":"松本市並柳1-26-14並柳中央ビル2F","category":"美容所","district":"並柳","entity_id":"18449b7cc9ae1f7b","name":"リンパとエステのお店 さつき並柳店","permit_date":"2020-11-03"}
+{"address":"松本市島内5925","category":"美容所","district":"島内","entity_id":"18af1e4b141d4452","name":"美容室オザワ","permit_date":"2000-05-11"}
+{"address":"松本市新村2349-1","category":"美容所","district":"新村","entity_id":"198b4abfad0fb0f2","name":"美容室God’s hair","permit_date":"2016-03-03"}
+{"address":"松本市城西1丁目2-21","category":"美容所","district":"城西","entity_id":"198b7fca30a99269","name":"HAIR SALON Re:late","permit_date":"2021-07-24"}
+{"address":"松本市浅間温泉3-17-21","category":"美容所","district":"浅間温泉","entity_id":"1a3add15d7155681","name":"横山美容室","permit_date":"1981-06-02"}
+{"address":"松本市征矢野2-10-11F西","category":"美容所","district":"征矢野","entity_id":"1b450e510d42d4ce","name":"Loa’a Beauty&Eyelash","permit_date":"2019-09-02"}
+{"address":"松本市村井町南1丁目14-6","category":"美容所","district":"村井町南","entity_id":"1b52da59eb0bca59","name":"Glanz","permit_date":"2022-11-19"}
+{"address":"松本市北深志3-11-4","category":"美容所","district":"北深志","entity_id":"1b9d992f845f5cd9","name":"コティー美容室","permit_date":"1969-12-29"}
+{"address":"松本市島内4012-3-2F","category":"美容所","district":"島内","entity_id":"1bbb1a8c4f494f96","name":"フレーシャ","permit_date":"1993-04-30"}
+{"address":"松本市筑摩1丁目11-9","category":"美容所","district":"筑摩","entity_id":"1bd982f9d7b5f605","name":"FELICE","permit_date":"2019-04-10"}
+{"address":"松本市島内150-2","category":"美容所","district":"島内","entity_id":"1c4e25629efa70aa","name":"ヘアーズエスポワール","permit_date":"2007-09-19"}
+{"address":"松本市双葉7-23 ダンダンプラザ103","category":"美容所","district":"双葉","entity_id":"1d3bd82e0ad6f8c1","name":"ARONA","permit_date":"2015-09-11"}
+{"address":"松本市村井町南4-7-27-1","category":"美容所","district":"村井町南","entity_id":"1e566ca4df1884c4","name":"Hair Salon Reliér","permit_date":"2025-09-29"}
+{"address":"松本市中条3-1","category":"美容所","district":"中条","entity_id":"1e5defcb80b6e167","name":"ウィッシュヘア-","permit_date":"1999-09-10"}
+{"address":"松本市梓川梓3088-6","category":"美容所","district":"梓川梓","entity_id":"1f168b68cea3e32d","name":"Hair & マツエク ERi","permit_date":"2019-01-29"}
+{"address":"松本市蟻ケ崎6丁目683-7","category":"美容所","district":"蟻ケ崎","entity_id":"1f272d7f592841f3","name":"UN JOUR TERRACE","permit_date":"2022-07-07"}
+{"address":"松本市市場8-9 第IIコーポかどや 501","category":"美容所","district":"市場","entity_id":"1f2eeffe28cd072a","name":"ハッピーワールド24マリリン","permit_date":"2006-03-14"}
+{"address":"松本市深志2-6-17 オフィスT1階","category":"美容所","district":"深志","entity_id":"1fa3c5a4f00be4d1","name":"LUIRE","permit_date":"2015-12-07"}
+{"address":"松本市野溝木工1-8-2","category":"美容所","district":"野溝木工","entity_id":"2022b4e6cda517cc","name":"美容室ポッポハウス","permit_date":"1992-09-07"}
+{"address":"松本市梓川倭550-4","category":"美容所","district":"梓川倭","entity_id":"20b43ef4a598a8df","name":"美鈴美容室","permit_date":"1990-11-05"}
+{"address":"松本市寿中1-8-21","category":"美容所","district":"寿中","entity_id":"2175712741868f16","name":"SOMARU","permit_date":"2025-04-02"}
+{"address":"松本市島立322","category":"美容所","district":"島立","entity_id":"2262028757cf32fa","name":"EASY LIFE CUT CLUB","permit_date":"2025-01-09"}
+{"address":"松本市松原44-6","category":"美容所","district":"松原","entity_id":"2353c4611f851c67","name":"美容室ドルフィン","permit_date":"1999-04-08"}
+{"address":"松本市笹賀5087-37","category":"美容所","district":"笹賀","entity_id":"23c7e2fccf98db7f","name":"フタミ美容室","permit_date":"1968-03-23"}
+{"address":"松本市北深志2-3-23","category":"美容所","district":"北深志","entity_id":"23e996ec5cc47c5b","name":"米屋美容室","permit_date":"1966-10-29"}
+{"address":"松本市深志3-1-16","category":"美容所","district":"深志","entity_id":"2413e3f99d10d0ad","name":"有限会社イロハ","permit_date":"1994-11-10"}
+{"address":"松本市笹賀3816","category":"美容所","district":"笹賀","entity_id":"2455d72bc4b682ec","name":"美容室タケイ","permit_date":"2006-09-14"}
+{"address":"松本市蟻ケ崎5-1-5 1F","category":"美容所","district":"蟻ケ崎","entity_id":"24d0a0f68992381e","name":"bisbee","permit_date":"2005-06-24"}
+{"address":"松本市波田5712-154","category":"美容所","district":"波田","entity_id":"256c3ddd15fd408e","name":"美容室ミルク","permit_date":"1986-06-21"}
+{"address":"松本市蟻ケ崎5-3-35","category":"美容所","district":"蟻ケ崎","entity_id":"262a9a3cd71a0436","name":"Pulama","permit_date":"2024-09-12"}
+{"address":"松本市本庄1-2-1","category":"美容所","district":"本庄","entity_id":"26cc38ba6af039ed","name":"ホテルブエナビスタビュ-ティサロン","permit_date":"1991-11-13"}
+{"address":"松本市井川城3-10-35","category":"美容所","district":"井川城","entity_id":"26e0133fa09f7402","name":"Lila","permit_date":"2026-01-19"}
+{"address":"松本市中央2-9-14生金ビル2F","category":"美容所","district":"中央","entity_id":"272cd009b5b57b88","name":"ケイトステージラッシュ松本店","permit_date":"2025-12-24"}
+{"address":"松本市岡田下岡田3-1","category":"美容所","district":"岡田下岡田","entity_id":"27928a2abefccd43","name":"anny-G","permit_date":"2008-03-06"}
+{"address":"松本市波田9982-1","category":"美容所","district":"波田","entity_id":"288066b0616c411d","name":"ヘアーハウス クアザー","permit_date":"2004-05-31"}
+{"address":"松本市寿中1-42-32","category":"美容所","district":"寿中","entity_id":"28d7d02d58f0e586","name":"ことぶき美容室","permit_date":"1977-07-21"}
+{"address":"松本市中央一丁目10番地30号カワショウスクエア1F-B","category":"美容所","district":"中央一","entity_id":"290a2d8db26b460e","name":"美容室 M&SMART松本","permit_date":"2021-04-28"}
+{"address":"松本市筑摩1-16-8","category":"美容所","district":"筑摩","entity_id":"290f998a0a39b55c","name":"美容室ビーブルー","permit_date":"2010-01-22"}
+{"address":"松本市島立798-1YSビル303","category":"美容所","district":"島立","entity_id":"29109cc4d1149658","name":"ATB beauty room","permit_date":"2025-03-03"}
+{"address":"松本市並柳3-17-7","category":"美容所","district":"並柳","entity_id":"2926496f1dcfcc4d","name":"MESAMIES","permit_date":"2018-02-26"}
+{"address":"松本市北深志2-1-30","category":"美容所","district":"北深志","entity_id":"292a6aeb16130382","name":"ヘアークラフト","permit_date":"2008-10-15"}
+{"address":"松本市笹部2-6-3","category":"美容所","district":"笹部","entity_id":"2937aa00078ebab1","name":"びようしつじゅん","permit_date":"1992-01-21"}
+{"address":"松本市出川2-20-15","category":"美容所","district":"出川","entity_id":"298044e882f1135f","name":"アンジュール グランデ","permit_date":"2017-05-09"}
+{"address":"松本市深志2-6-10","category":"美容所","district":"深志","entity_id":"2a3203afd23ef634","name":"美容室ロコ","permit_date":"2000-06-08"}
+{"address":"松本市波田9815-4","category":"美容所","district":"波田","entity_id":"2a5e2b0696c230ba","name":"INDIBA&Eyelash coco和","permit_date":"2023-05-31"}
+{"address":"松本市市場4-2","category":"美容所","district":"市場","entity_id":"2af2aa97353a3b24","name":"MOOD Mag Label","permit_date":"2025-04-25"}
+{"address":"松本市筑摩4-6-2","category":"美容所","district":"筑摩","entity_id":"2affbaf7674dee10","name":"美容室ヴァリエ","permit_date":"2016-07-06"}
+{"address":"松本市大手2-1-1","category":"美容所","district":"大手","entity_id":"2d3e7d238e404471","name":"BELPA","permit_date":"1983-09-13"}
+{"address":"松本市庄内二丁目4-21","category":"美容所","district":"庄内二","entity_id":"2d964b806645d101","name":"HEY 松本店","permit_date":"2026-04-30"}
+{"address":"松本市南松本2-10-7","category":"美容所","district":"南松本","entity_id":"2e087acc82ba3819","name":"アキコ美容室","permit_date":"1978-09-05"}
+{"address":"松本市宮田25-9","category":"美容所","district":"宮田","entity_id":"2e40a3e73b18cc46","name":"small bamboo","permit_date":"2016-07-15"}
+{"address":"松本市梓川梓2453-6","category":"美容所","district":"梓川梓","entity_id":"2e480256a7c0a670","name":"つる代美容室","permit_date":"1976-05-14"}
+{"address":"松本市平田東1-28-20","category":"美容所","district":"平田東","entity_id":"2e4b33bb08711a1e","name":"Eyelash salon Euphoria","permit_date":"2022-03-21"}
+{"address":"松本市中央1-7-17毛利ビル3階","category":"美容所","district":"中央","entity_id":"2f649c0aeb50d6d9","name":"Eyelash Salon Blanc 松本店","permit_date":"2025-02-26"}
+{"address":"松本市征矢野1-3-2","category":"美容所","district":"征矢野","entity_id":"3090ba1e2becd302","name":"ヘアエステ ポンテ","permit_date":"2011-12-20"}
+{"address":"松本市笹部2-10-23モルトクリエンテビル西4号","category":"美容所","district":"笹部","entity_id":"30d3a622b410ba37","name":"amm","permit_date":"2023-12-08"}
+{"address":"松本市笹賀1920-1","category":"美容所","district":"笹賀","entity_id":"30dcc0e293fa94ea","name":"美容室ピュア・フレンド","permit_date":"2014-10-22"}
+{"address":"松本市中央1-10-12 伊勢町ビル2F","category":"美容所","district":"中央","entity_id":"30f8b6579afc3454","name":"Aguhair moana","permit_date":"2016-07-27"}
+{"address":"松本市和田1692-1","category":"美容所","district":"和田","entity_id":"3107325108887ac2","name":"藤原美容室","permit_date":"2010-05-24"}
+{"address":"松本市島立512-1 アパートメントカシータ1号","category":"美容所","district":"島立","entity_id":"3259fccd7bf2f0ce","name":"Gina","permit_date":"2016-03-15"}
+{"address":"松本市神林2772-3","category":"美容所","district":"神林","entity_id":"32ed7e9666b92ce6","name":"美容室ばろっく","permit_date":"1994-10-06"}
+{"address":"松本市島立1054-2 ナカザワビル2F","category":"美容所","district":"島立","entity_id":"337b2621063d5cec","name":"hair design PERCHE","permit_date":"2014-03-28"}
+{"address":"松本市梓川倭532-1","category":"美容所","district":"梓川倭","entity_id":"33aeba79c9d3aa07","name":"美容室ファイン","permit_date":"2004-02-26"}
+{"address":"松本市横田1-22-4","category":"美容所","district":"横田","entity_id":"34086e67936a844d","name":"lily glory","permit_date":"2024-07-26"}
+{"address":"松本市白板1-6-1","category":"美容所","district":"白板","entity_id":"348646a27effbb74","name":"Pash Hair","permit_date":"2021-10-11"}
+{"address":"松本市村井町南4-23-16","category":"美容所","district":"村井町南","entity_id":"34c6d50ee0fb684f","name":"アイディーアートスペース イースト","permit_date":"2009-12-04"}
+{"address":"松本市梓川梓2549","category":"美容所","district":"梓川梓","entity_id":"35162d8a1ddbdca6","name":"eyebrow・脱毛サロンAG","permit_date":"2023-03-01"}
+{"address":"松本市野溝木工1丁目2-33","category":"美容所","district":"野溝木工","entity_id":"3584204a3386582c","name":"Lupinus.","permit_date":"2021-06-15"}
+{"address":"松本市松原49-5","category":"美容所","district":"松原","entity_id":"35ddc54b0470c636","name":"美容室ののはな","permit_date":"2010-09-13"}
+{"address":"松本市笹部2丁目12-21","category":"美容所","district":"笹部","entity_id":"363bebbf8f7c77be","name":"UNJOUR GARDEN","permit_date":"2014-10-06"}
+{"address":"松本市高宮北1-7塩野崎ビル101","category":"美容所","district":"高宮北","entity_id":"3664dd3beb4605e7","name":"FILM by lucia","permit_date":"2022-08-20"}
+{"address":"松本市市場2-18","category":"美容所","district":"市場","entity_id":"36b1998e661898a9","name":"KUU","permit_date":"2025-04-04"}
+{"address":"松本市中央2-3-20トドリキビル1F","category":"美容所","district":"中央","entity_id":"36f8c99abd17229d","name":"Mag KANE by fifth","permit_date":"2024-10-03"}
+{"address":"松本市松原23-5","category":"美容所","district":"松原","entity_id":"370b3e04a6f98099","name":"Garden Ease","permit_date":"2011-03-25"}
+{"address":"松本市小屋南2-18-10","category":"美容所","district":"小屋南","entity_id":"37199ffeea7b641b","name":"La vie らび","permit_date":"2022-02-05"}
+{"address":"松本市里山辺3193","category":"美容所","district":"里山辺","entity_id":"372b216814f9e754","name":"つばき美容室","permit_date":"1966-04-14"}
+{"address":"松本市大手2-3-1","category":"美容所","district":"大手","entity_id":"37439b89ea464de3","name":"ブラウニー","permit_date":"2004-04-12"}
+{"address":"松本市本庄1-3-15","category":"美容所","district":"本庄","entity_id":"3767ae420add5bfd","name":"ヘアーデザイン テュセ","permit_date":"2015-10-07"}
+{"address":"松本市石芝4-2-22","category":"美容所","district":"石芝","entity_id":"380566b8877e2971","name":"KABURA","permit_date":"2012-02-13"}
+{"address":"松本市中央1-11-25ムラカミビル2F","category":"美容所","district":"中央","entity_id":"380a8a7bb746d78f","name":"SHIFT by XeRo","permit_date":"2026-04-28"}
+{"address":"松本市中央2-5-30","category":"美容所","district":"中央","entity_id":"392765911a8f65a8","name":"mjuk","permit_date":"2021-04-20"}
+{"address":"松本市里山辺1379-3","category":"美容所","district":"里山辺","entity_id":"39cd19dd785609bd","name":"カットハウスしば","permit_date":"2009-02-17"}
+{"address":"松本市中央3-5-10","category":"美容所","district":"中央","entity_id":"3ad7365332252cc2","name":"群青","permit_date":"1990-09-13"}
+{"address":"松本市並柳1-15-14","category":"美容所","district":"並柳","entity_id":"3aee97ff23c3e0ce","name":"マリー美容室","permit_date":"2005-07-25"}
+{"address":"松本市波田1650-11","category":"美容所","district":"波田","entity_id":"3b0a1a393910c8ec","name":"美空間 e’n","permit_date":"2011-10-13"}
+{"address":"松本市石芝3-1-1 石芝ビル103","category":"美容所","district":"石芝","entity_id":"3b3961545d989e76","name":"nail club","permit_date":"2014-12-11"}
+{"address":"松本市村井町南3丁目14-7","category":"美容所","district":"村井町南","entity_id":"3bce17ab34aa2b77","name":"ヘアサロン ブリック レーン","permit_date":"2018-04-30"}
+{"address":"松本市里山辺4259-1","category":"美容所","district":"里山辺","entity_id":"3c48119004c73c8c","name":"美容室セントジョーンズ","permit_date":"2026-02-12"}
+{"address":"松本市石芝3-13-1","category":"美容所","district":"石芝","entity_id":"3cee5f9e070ae1db","name":"サロンドミミ","permit_date":"1992-05-29"}
+{"address":"松本市波田4417-143","category":"美容所","district":"波田","entity_id":"3d2c2582ef4b04ec","name":"サロンド相沢","permit_date":"1980-11-11"}
+{"address":"松本市島立字小梓1138-4","category":"美容所","district":"島立字小梓","entity_id":"3d4674356454057a","name":"美・癒し・健康 Liaison","permit_date":"2008-10-31"}
+{"address":"松本市浅間温泉1-29-21","category":"美容所","district":"浅間温泉","entity_id":"3d6fce8dd48a6e70","name":"Den of","permit_date":"2025-03-21"}
+{"address":"松本市島立777-3","category":"美容所","district":"島立","entity_id":"3dd4a359b7a8e233","name":"La Chic","permit_date":"2016-08-30"}
+{"address":"松本市大手4-3-16","category":"美容所","district":"大手","entity_id":"3e2aa0d5b64adcd4","name":"髪型倶楽部","permit_date":"2012-03-30"}
+{"address":"松本市梓川倭2181-12","category":"美容所","district":"梓川倭","entity_id":"3f1d33a8502c346c","name":"nicorito","permit_date":"2020-04-27"}
+{"address":"松本市寿台7-6-8","category":"美容所","district":"寿台","entity_id":"3f2d3946e501dfeb","name":"ユミ美容室","permit_date":"1985-05-10"}
+{"address":"松本市埋橋2-13-12 1F","category":"美容所","district":"埋橋","entity_id":"402993631a366406","name":"MINAMI","permit_date":"2026-08-28"}
+{"address":"松本市内田字新田山道北711-8","category":"美容所","district":"内田字新田山道北","entity_id":"40d1d84c2b979b7b","name":"美容室Brote","permit_date":"2007-12-17"}
+{"address":"松本市桐1丁目1-2","category":"美容所","district":"桐","entity_id":"41518f803ac77782","name":"Terrace AOYAMA 松本店","permit_date":"2023-09-15"}
+{"address":"松本市鎌田2-7-8","category":"美容所","district":"鎌田","entity_id":"415d16cdf23bd929","name":"ローズ美容室","permit_date":"2020-07-09"}
+{"address":"松本市松原85-14","category":"美容所","district":"松原","entity_id":"41c0101213b9605a","name":"ことりサロン","permit_date":"2010-06-14"}
+{"address":"松本市笹賀3060-4","category":"美容所","district":"笹賀","entity_id":"42d7a2e2906c2653","name":"hair room coyama","permit_date":"2015-02-02"}
+{"address":"松本市高宮中4-16","category":"美容所","district":"高宮中","entity_id":"4336648ec9ad3716","name":"Lily.","permit_date":"2026-02-26"}
+{"address":"松本市蟻ケ崎4-3-48","category":"美容所","district":"蟻ケ崎","entity_id":"433d91b6639b113f","name":"DECORATE","permit_date":"2002-06-27"}
+{"address":"松本市平田東1-3-1MARU9 BASE 2F","category":"美容所","district":"平田東","entity_id":"435645919fe8163c","name":"Rolen. upstairs","permit_date":"2020-09-02"}
+{"address":"松本市埋橋2-4-8","category":"美容所","district":"埋橋","entity_id":"43956aca360cd95f","name":"EYELA 松本","permit_date":"2018-10-11"}
+{"address":"松本市新村3481-3","category":"美容所","district":"新村","entity_id":"4411838859920220","name":"西村美容室","permit_date":"2006-06-22"}
+{"address":"松本市丸の内8-8","category":"美容所","district":"丸の内","entity_id":"4493baca7f0dccee","name":"美容室ヤマ","permit_date":"1983-06-28"}
+{"address":"松本市島内3558-1","category":"美容所","district":"島内","entity_id":"45f5f338564b796b","name":"武","permit_date":"2001-12-06"}
+{"address":"松本市出川1-12-17","category":"美容所","district":"出川","entity_id":"46082b821150a550","name":"Hair Design SUNRISE","permit_date":"2019-04-11"}
+{"address":"松本市波田5770-3","category":"美容所","district":"波田","entity_id":"469bf1f40df6911d","name":"pairo hair. hata","permit_date":"2022-09-08"}
+{"address":"松本市寿台7-11-11","category":"美容所","district":"寿台","entity_id":"4782f0d92e1af486","name":"美容室ソレイユ","permit_date":"2002-11-25"}
+{"address":"松本市村井町南1-35-57","category":"美容所","district":"村井町南","entity_id":"480fc00ab01ff839","name":"Kona Head spa & Beauty","permit_date":"2026-04-14"}
+{"address":"松本市中央1-20-14KRDタウン1F 1-B","category":"美容所","district":"中央","entity_id":"4862ddaea1dbf526","name":"Pium","permit_date":"2025-07-24"}
+{"address":"松本市中央1-11-25","category":"美容所","district":"中央","entity_id":"48916cd82221554f","name":"ライトウェーブ 松本駅前店","permit_date":"2023-01-29"}
+{"address":"松本市笹部1-5-15","category":"美容所","district":"笹部","entity_id":"48e5586c88d4fe11","name":"Hair&Make Emu","permit_date":"2023-05-18"}
+{"address":"松本市出川3-9-23","category":"美容所","district":"出川","entity_id":"48ef22036e79e9b6","name":"name.","permit_date":"2023-09-15"}
+{"address":"松本市城西1-1-33","category":"美容所","district":"城西","entity_id":"4a77721edab1568c","name":"アチェロ","permit_date":"2005-09-09"}
+{"address":"松本市松原50-10","category":"美容所","district":"松原","entity_id":"4a9c6260eb0fd984","name":"サロンドメモワール","permit_date":"1984-05-24"}
+{"address":"松本市鎌田1-2-2-204","category":"美容所","district":"鎌田","entity_id":"4b16801dc140177b","name":"CAMEL","permit_date":"2015-01-19"}
+{"address":"松本市笹部2-12-5","category":"美容所","district":"笹部","entity_id":"4b1f56a83e426f8d","name":"カットクイック笹部店","permit_date":"2021-04-09"}
+{"address":"松本市今井7310-5","category":"美容所","district":"今井","entity_id":"4bb828ad451a5ae7","name":"美容室エール","permit_date":"1998-12-04"}
+{"address":"松本市寿台2-4-10","category":"美容所","district":"寿台","entity_id":"4c30a73b792851ff","name":"さつき美容室","permit_date":"1997-10-17"}
+{"address":"松本市中央一丁目20番21号アイパーク伊勢町1F","category":"美容所","district":"中央一","entity_id":"4cbaba92d75438c2","name":"kyala. HAIR SALON","permit_date":"2026-04-30"}
+{"address":"松本市寿台2-6-3","category":"美容所","district":"寿台","entity_id":"4d3fe056edfaf5a8","name":"ビューティ阿毘瑠","permit_date":"1991-06-03"}
+{"address":"松本市中央3-6-4","category":"美容所","district":"中央","entity_id":"4d636750f3a30ae1","name":"サフラン美容室","permit_date":"2012-11-21"}
+{"address":"松本市沢村2-14-12","category":"美容所","district":"沢村","entity_id":"4d69f053436e8447","name":"美容室さむそん","permit_date":"1987-04-07"}
+{"address":"松本市出川町8-1丸正貸店舗","category":"美容所","district":"出川町","entity_id":"4d868a54c8dc3133","name":"AUBE HAIR luanne 松本2号店","permit_date":"2022-01-28"}
+{"address":"松本市深志1-2-30アルピコプラザ2F","category":"美容所","district":"深志","entity_id":"4d95373833f3f23f","name":"アムール","permit_date":"2011-12-13"}
+{"address":"松本市平田東1-3-1MARU9 BASE 1F","category":"美容所","district":"平田東","entity_id":"4e66414e699097f7","name":"ヘアサロン Rolen.","permit_date":"2017-11-03"}
+{"address":"松本市波田6413","category":"美容所","district":"波田","entity_id":"4f43fc7c07c453cb","name":"美容室クレヨン","permit_date":"1991-02-05"}
+{"address":"松本市野溝西1-11-29","category":"美容所","district":"野溝西","entity_id":"4fc7f1987f86fc8f","name":"HAIR SOIN","permit_date":"2022-02-11"}
+{"address":"松本市大手4丁目12-9KIビル205","category":"美容所","district":"大手","entity_id":"5014bb83f4f930b1","name":"adoucir","permit_date":"2023-11-22"}
+{"address":"松本市清水1-4-17","category":"美容所","district":"清水","entity_id":"5072d09279c42c2b","name":"la mer","permit_date":"1985-10-09"}
+{"address":"松本市梓川倭312-4","category":"美容所","district":"梓川倭","entity_id":"50a46ddc2e60b9ed","name":"ヘアーアンドメイクダスティー","permit_date":"2005-10-05"}
+{"address":"松本市庄内2-1-10","category":"美容所","district":"庄内","entity_id":"50ad72fbb08f60e1","name":"ナオミオリジナル","permit_date":"1992-11-13"}
+{"address":"松本市芳野2-8","category":"美容所","district":"芳野","entity_id":"50f29a3fea23775b","name":"とがし美容室","permit_date":"1973-06-01"}
+{"address":"松本市平田東2-18-20","category":"美容所","district":"平田東","entity_id":"5116cb35331d0a51","name":"HAIR DESIGN neiro.","permit_date":"2025-10-27"}
+{"address":"松本市大手4丁目5番6号","category":"美容所","district":"大手","entity_id":"511d937c5cd4591b","name":"L'embellir","permit_date":"2022-03-26"}
+{"address":"松本市城西2丁目1-4 門屋ビル1F","category":"美容所","district":"城西","entity_id":"51933ee3b6505a51","name":"Las.","permit_date":"2023-03-01"}
+{"address":"松本市笹部4-26-45","category":"美容所","district":"笹部","entity_id":"51c1704129aec53d","name":"Lamb’sears","permit_date":"2016-08-17"}
+{"address":"松本市笹賀7570-10","category":"美容所","district":"笹賀","entity_id":"51d8a98c5a0a513e","name":"BOND HAIR DESIGN","permit_date":"2023-08-17"}
+{"address":"松本市石芝3-7-14","category":"美容所","district":"石芝","entity_id":"525229483672aef0","name":"きれい工房 サマンサ ミィー","permit_date":"2020-12-10"}
+{"address":"松本市埋橋1-1-4","category":"美容所","district":"埋橋","entity_id":"526b1a9e55859466","name":"レッドサロン","permit_date":"2011-04-01"}
+{"address":"松本市小屋南1-40-5","category":"美容所","district":"小屋南","entity_id":"52e65443acb38bb0","name":"BEAUTY SALON FURUMACHI","permit_date":"2006-12-27"}
+{"address":"松本市寿台7-11-1","category":"美容所","district":"寿台","entity_id":"5352903b3f17d86d","name":"すずらん美容室","permit_date":"1994-09-12"}
+{"address":"松本市宮田37-13","category":"美容所","district":"宮田","entity_id":"53a484497ee7fa6f","name":"ヒカル美容院","permit_date":"1992-11-16"}
+{"address":"松本市中央2-2-33F 4F","category":"美容所","district":"中央","entity_id":"544b569708528868","name":"Mag salon gallery","permit_date":"2025-04-25"}
+{"address":"松本市新村505-1","category":"美容所","district":"新村","entity_id":"548ef602ceb26f5a","name":"美容室愛","permit_date":"1984-12-12"}
+{"address":"松本市白板1丁目14-5","category":"美容所","district":"白板","entity_id":"5493927498f639e2","name":"ビューティーフキ","permit_date":"2021-11-12"}
+{"address":"松本市高宮西2-17","category":"美容所","district":"高宮西","entity_id":"5565835ed9a5cfce","name":"アランチャ パーチェ","permit_date":"1992-09-03"}
+{"address":"松本市里山辺湯原86-2","category":"美容所","district":"里山辺湯原","entity_id":"56606796818a98cc","name":"Apalie","permit_date":"2018-12-19"}
+{"address":"松本市並柳2-13-2","category":"美容所","district":"並柳","entity_id":"5677f6e70dd9747d","name":"美容室ちゃちゃまる","permit_date":"1994-04-22"}
+{"address":"松本市大手2-1-13","category":"美容所","district":"大手","entity_id":"56ba5175edbae206","name":"セブン美容室","permit_date":"2025-03-03"}
+{"address":"松本市大手三丁目3番4号","category":"美容所","district":"大手三","entity_id":"56c959c71c8dec39","name":"TADACHIYA","permit_date":"2021-04-20"}
+{"address":"松本市大手2-2-10グランドメゾン松本六九103","category":"美容所","district":"大手","entity_id":"56d87c690dbc9601","name":"髪質改善ヘアエステサロンf+","permit_date":"2024-10-31"}
+{"address":"松本市中川7695","category":"美容所","district":"中川","entity_id":"56d880a8c592edc0","name":"アプロ-チ","permit_date":"1998-02-03"}
+{"address":"松本市南原1-16-13","category":"美容所","district":"南原","entity_id":"57649a3277bae8cb","name":"ミムラ美容室","permit_date":"1975-03-04"}
+{"address":"松本市野溝木工2-2-49","category":"美容所","district":"野溝木工","entity_id":"578b6b142b82b56f","name":"ニュ-いずみ美容院","permit_date":"1976-12-20"}
+{"address":"松本市南浅間579-1","category":"美容所","district":"南浅間","entity_id":"5793a9e408b06ea7","name":"ルイズ美粧院","permit_date":"1986-08-25"}
+{"address":"松本市元町1-1-27","category":"美容所","district":"元町","entity_id":"58419a5b24ba0b4c","name":"有限会社 美容室りなーしぇ","permit_date":"2004-12-01"}
+{"address":"松本市南松本1-2-271F","category":"美容所","district":"南松本","entity_id":"585ac2639763b589","name":"LILY Salon","permit_date":"2023-04-26"}
+{"address":"松本市今井482-4","category":"美容所","district":"今井","entity_id":"58a78f1958b0c1ac","name":"美容室 Fuji","permit_date":"2000-07-11"}
+{"address":"松本市浅間温泉3-5-28","category":"美容所","district":"浅間温泉","entity_id":"58c693a20afd1968","name":"Cafe&Retreat ぴゅあ","permit_date":"2024-07-31"}
+{"address":"松本市梓川倭1467-3","category":"美容所","district":"梓川倭","entity_id":"58cfb039ebb33744","name":"やすらぎのつくし","permit_date":"2007-04-06"}
+{"address":"松本市宮田19-28","category":"美容所","district":"宮田","entity_id":"58f5a5d6c8c5e1e6","name":"れい美容室","permit_date":"1985-10-01"}
+{"address":"松本市深志3-3-9","category":"美容所","district":"深志","entity_id":"58f63ae457b90c12","name":"ヘアスペ-スアンジェ","permit_date":"2000-02-04"}
+{"address":"松本市波田5133-5","category":"美容所","district":"波田","entity_id":"599117d0b59a7cd8","name":"ヘアールームアンジュリック","permit_date":"1998-10-29"}
+{"address":"松本市桐1-2-35コマツプラザ1-5","category":"美容所","district":"桐","entity_id":"5a8464ef355b9c2a","name":"Agu hair rojet","permit_date":"2019-11-09"}
+{"address":"松本市島内4111-1","category":"美容所","district":"島内","entity_id":"5ae74f9a03132480","name":"さんぱつ屋 島内店","permit_date":"2016-04-15"}
+{"address":"松本市会田666-6","category":"美容所","district":"会田","entity_id":"5b97b0df8574bd4c","name":"ゆり美容室","permit_date":"1972-11-02"}
+{"address":"松本市寿小赤2018-9","category":"美容所","district":"寿小赤","entity_id":"5baa7ce193b5eab0","name":"美容室ブルーローズ","permit_date":"2002-05-27"}
+{"address":"松本市里山辺湯の原100","category":"美容所","district":"里山辺湯の原","entity_id":"5cf2ae1536c0e638","name":"イク美容室","permit_date":"2014-08-13"}
+{"address":"松本市石芝3-2-18","category":"美容所","district":"石芝","entity_id":"5d28b3df22ac6ded","name":"peathree. hair by CASA","permit_date":"2024-05-23"}
+{"address":"松本市県2-5-5-2","category":"美容所","district":"県","entity_id":"5d8eb30b3f49a419","name":"SUGARY","permit_date":"2020-11-01"}
+{"address":"松本市深志1-3-9林ビル2階201","category":"美容所","district":"深志","entity_id":"5dea87648749f341","name":"M3","permit_date":"2024-12-27"}
+{"address":"松本市高宮東1-28","category":"美容所","district":"高宮東","entity_id":"5e85f16ca1141e7a","name":"株式会社アステップ信州","permit_date":"2022-07-15"}
+{"address":"松本市波田9820-4","category":"美容所","district":"波田","entity_id":"5ea3787e40b31f66","name":"美容室Vivid club","permit_date":"2002-12-06"}
+{"address":"松本市大手2-2-9浅川ビル2F","category":"美容所","district":"大手","entity_id":"5f54c496a2a47e13","name":"Lien Briller","permit_date":"2023-11-10"}
+{"address":"松本市村井町南1-31-16MATビル1F","category":"美容所","district":"村井町南","entity_id":"5f5aeeac9b3212d3","name":"HAIR BEANS","permit_date":"2003-03-17"}
+{"address":"松本市清水1-2-13","category":"美容所","district":"清水","entity_id":"5f5dc0643148b909","name":"ピンナップ","permit_date":"2018-07-01"}
+{"address":"松本市筑摩4-16-27","category":"美容所","district":"筑摩","entity_id":"5fe472af49b84491","name":"粋人","permit_date":"2019-10-02"}
+{"address":"松本市浅間温泉3-16-13","category":"美容所","district":"浅間温泉","entity_id":"5ffcb94cc3caefa2","name":"ビューティサロン春本","permit_date":"2008-12-22"}
+{"address":"松本市中央2-4-18下鳥ビル2F","category":"美容所","district":"中央","entity_id":"603d7a53c139d20c","name":"Endorr","permit_date":"2025-04-18"}
+{"address":"松本市笹賀3034-1","category":"美容所","district":"笹賀","entity_id":"609aa9da08d8f3b1","name":"eternal","permit_date":"2010-06-22"}
+{"address":"松本市庄内3-4-461F","category":"美容所","district":"庄内","entity_id":"60b355e8698b3e9d","name":"Shelly hair","permit_date":"2021-03-24"}
+{"address":"松本市芳野14-10サウスヴィラージュ102","category":"美容所","district":"芳野","entity_id":"6116e137f179c4bb","name":"lioness","permit_date":"2025-10-02"}
+{"address":"松本市本庄1-16-16","category":"美容所","district":"本庄","entity_id":"6167c198d3ca0a2d","name":"Brown Bunny Orchestra","permit_date":"2013-09-10"}
+{"address":"松本市北深志3-8-1サンビレッジ開智B102","category":"美容所","district":"北深志","entity_id":"61a625d9e93390df","name":"MK","permit_date":"2023-09-12"}
+{"address":"松本市石芝3-9-63","category":"美容所","district":"石芝","entity_id":"61acc540d4b82bac","name":"美容室ミュゼ","permit_date":"1991-10-07"}
+{"address":"松本市中央2-7-24","category":"美容所","district":"中央","entity_id":"61c1759ae1a7f182","name":"ヘアーアドバンス","permit_date":"2012-05-15"}
+{"address":"松本市旭1-5-26","category":"美容所","district":"旭","entity_id":"627ce603bc3b2fe4","name":"美容室チャミー","permit_date":"1989-04-26"}
+{"address":"松本市村井町南1-6-25","category":"美容所","district":"村井町南","entity_id":"62f5e1d374ffaff2","name":"イン東京","permit_date":"2006-07-06"}
+{"address":"松本市平田東3-7-22","category":"美容所","district":"平田東","entity_id":"633911ed82c98f6b","name":"めぐみ美容室","permit_date":"1982-10-01"}
+{"address":"松本市井川城3-10-12","category":"美容所","district":"井川城","entity_id":"634625792c8130d7","name":"美容室ポピ-113","permit_date":"1999-10-01"}
+{"address":"松本市中央1丁目28番1号三浦ビル1F","category":"美容所","district":"中央","entity_id":"636ea06f57b74730","name":"HIYORI","permit_date":"2018-01-17"}
+{"address":"松本市中央1-25-1 犬飼ビル1F","category":"美容所","district":"中央","entity_id":"63bff1abde240c95","name":"An Pegar","permit_date":"2006-03-27"}
+{"address":"松本市深志2-3-28","category":"美容所","district":"深志","entity_id":"64bbe4f87ada70b4","name":"ヘアースペースリール","permit_date":"2002-01-10"}
+{"address":"松本市新村814-1","category":"美容所","district":"新村","entity_id":"64c266bc96900964","name":"Calma Salon","permit_date":"2020-01-08"}
+{"address":"松本市笹部2丁目2-20","category":"美容所","district":"笹部","entity_id":"64d860efd0fa25c2","name":"Hair salon Reborn","permit_date":"2022-05-21"}
+{"address":"松本市島内482","category":"美容所","district":"島内","entity_id":"64ed08f39f97f921","name":"ビューティサロンこまくさ","permit_date":"1975-06-28"}
+{"address":"松本市島内4568","category":"美容所","district":"島内","entity_id":"64f6203d5e0a74c2","name":"小原美容室","permit_date":"1975-06-25"}
+{"address":"松本市寿北6-21-2","category":"美容所","district":"寿北","entity_id":"6562f622dd8afd91","name":"美容室 ひなたぼっこ","permit_date":"1997-06-19"}
+{"address":"松本市梓川倭1805-1","category":"美容所","district":"梓川倭","entity_id":"65f7b8e45a14077e","name":"美容室たんぽぽ","permit_date":"2020-02-05"}
+{"address":"松本市浅間温泉1-1-4","category":"美容所","district":"浅間温泉","entity_id":"665758e839078367","name":"美容室髪切虫","permit_date":"1994-07-19"}
+{"address":"松本市芳野11-24","category":"美容所","district":"芳野","entity_id":"66bc380ef83fbb14","name":"hair make NIKO","permit_date":"2006-12-01"}
+{"address":"松本市野溝木工1-10-17","category":"美容所","district":"野溝木工","entity_id":"67281b1535f799fb","name":"美容室Cara","permit_date":"2016-01-05"}
+{"address":"松本市埋橋2-7-4","category":"美容所","district":"埋橋","entity_id":"6746fb764244be5f","name":"紅美容室","permit_date":"1988-05-10"}
+{"address":"松本市波田9845-7","category":"美容所","district":"波田","entity_id":"6754ad90fa7747ce","name":"ART ROOM","permit_date":"2005-03-14"}
+{"address":"松本市梓川倭270-4","category":"美容所","district":"梓川倭","entity_id":"680a182736f8ca7b","name":"美容室あらもーど","permit_date":"2002-09-27"}
+{"address":"松本市梓川倭569-6","category":"美容所","district":"梓川倭","entity_id":"6861329754ac6af0","name":"スワン美容室 倭店","permit_date":"1996-12-24"}
+{"address":"松本市中央二丁目5番15号クリヴィーレ増田101号","category":"美容所","district":"中央二","entity_id":"6868d38dc8f605da","name":"THE CABANA","permit_date":"2016-03-08"}
+{"address":"松本市笹賀2199-1","category":"美容所","district":"笹賀","entity_id":"6873eab7ba9fd5d2","name":"トータル ビューティー salon ariyn","permit_date":"2024-03-22"}
+{"address":"松本市神林5768-7","category":"美容所","district":"神林","entity_id":"6a3809ce1b4ad91e","name":"美容室Tiara","permit_date":"2002-09-27"}
+{"address":"松本市入山辺1482","category":"美容所","district":"入山辺","entity_id":"6afaee4e4d51c6af","name":"柴田美容室","permit_date":"1958-08-05"}
+{"address":"松本市旭2-3-11","category":"美容所","district":"旭","entity_id":"6ba99b08e0b61fdd","name":"hair design Objet","permit_date":"2014-04-30"}
+{"address":"松本市南浅間633-5ニューホテル若葉テナント","category":"美容所","district":"南浅間","entity_id":"6c5d926aa35268c4","name":"relaxation studio KIYO.","permit_date":"2022-10-28"}
+{"address":"松本市渚2-2-9","category":"美容所","district":"渚","entity_id":"6c63dc5d390abff9","name":"美容室かな","permit_date":"2011-10-17"}
+{"address":"松本市石芝3丁目9-30","category":"美容所","district":"石芝","entity_id":"6cbb1a7f39ff15aa","name":"Lampo","permit_date":"2022-12-03"}
+{"address":"松本市出川1-11-9","category":"美容所","district":"出川","entity_id":"6cbf607123b2812b","name":"ヘアサロン鈴","permit_date":"2007-04-10"}
+{"address":"松本市中山4135-1","category":"美容所","district":"中山","entity_id":"6cd87278f0cd0cda","name":"マキ美容院","permit_date":"1985-09-07"}
+{"address":"松本市南浅間617-1","category":"美容所","district":"南浅間","entity_id":"6d6b25d94e1177e6","name":"パ-マインハウスMiMi","permit_date":"1988-02-09"}
+{"address":"松本市平田東1-16-14 イワサビル2F","category":"美容所","district":"平田東","entity_id":"6da8e895f260a6b5","name":"NICOLA","permit_date":"2016-09-28"}
+{"address":"松本市筑摩1-11-20","category":"美容所","district":"筑摩","entity_id":"6e120e4211e8c678","name":"カットクイック筑摩店","permit_date":"2021-04-09"}
+{"address":"松本市元町1-2-31","category":"美容所","district":"元町","entity_id":"6e4d08233b618a29","name":"美容室H・FIELD","permit_date":"2017-01-12"}
+{"address":"松本市巾上6-12SDスクエア1F","category":"美容所","district":"巾上","entity_id":"6e7c90439c71773a","name":"まつ毛パーマ&眉毛サロン SSIN STUDIO [シーンスタジオ] 松本店","permit_date":"2025-09-25"}
+{"address":"松本市城東1-6-3東和ハイツ101","category":"美容所","district":"城東","entity_id":"6ed8460a123e854c","name":"美容室おしゃれトーク","permit_date":"1988-05-26"}
+{"address":"松本市大手1-3-30ニュー大手ビル205","category":"美容所","district":"大手","entity_id":"6fd597f7282fdec7","name":"Cajon","permit_date":"2018-09-01"}
+{"address":"松本市島立1669-7","category":"美容所","district":"島立","entity_id":"6ff01fbc321aaa0c","name":"美容室パッソ","permit_date":"1999-04-28"}
+{"address":"松本市中央4丁目9-3","category":"美容所","district":"中央","entity_id":"6ff5c76c8944d2ac","name":"美容室ベルパーム イースト店","permit_date":"2015-03-26"}
+{"address":"松本市白板1-6-10","category":"美容所","district":"白板","entity_id":"701e2559f59b0e6c","name":"HAIR HIP STAR","permit_date":"1997-05-13"}
+{"address":"松本市中央3丁目10-2","category":"美容所","district":"中央","entity_id":"70be79d41ecf2344","name":"江戸屋美容院","permit_date":"2005-06-17"}
+{"address":"松本市中央2-4-13","category":"美容所","district":"中央","entity_id":"71074e957a9bcb96","name":"Healthy Penguin Salon","permit_date":"2021-10-10"}
+{"address":"松本市岡田町436-3","category":"美容所","district":"岡田町","entity_id":"7119bf0a4bcb9030","name":"美容室ローザ","permit_date":"1999-04-22"}
+{"address":"松本市北深志1丁目13-181F","category":"美容所","district":"北深志","entity_id":"712c328f4b608825","name":"Prunelle","permit_date":"2023-08-08"}
+{"address":"松本市高宮中4-9コーポ髙山1F","category":"美容所","district":"高宮中","entity_id":"7133f0cbfcd854ac","name":"hair salon Beach","permit_date":"2016-08-04"}
+{"address":"松本市白板1-7-40マンション北駅1F","category":"美容所","district":"白板","entity_id":"714f726985e56f20","name":"to U","permit_date":"2024-05-23"}
+{"address":"松本市村井町南二丁目1番26号","category":"美容所","district":"村井町南二","entity_id":"715448296897744d","name":"ライトウェーブ 松本村井 本店","permit_date":"2023-01-29"}
+{"address":"松本市中山台20-6","category":"美容所","district":"中山台","entity_id":"719d771f1e5c9093","name":"Dグレープ","permit_date":"1991-09-27"}
+{"address":"松本市寿豊丘940-6","category":"美容所","district":"寿豊丘","entity_id":"71af5809510ea030","name":"サロン飛鳥","permit_date":"1985-07-26"}
+{"address":"松本市梓川倭2595-11","category":"美容所","district":"梓川倭","entity_id":"721638e3e5627a0a","name":"hair make アオゾラペダル","permit_date":"2013-12-17"}
+{"address":"松本市高宮中11-14-1腰原ビル1号室","category":"美容所","district":"高宮中","entity_id":"724558e4970bd1ea","name":"AKARI HAIR","permit_date":"2016-04-05"}
+{"address":"松本市平田東2-19-8","category":"美容所","district":"平田東","entity_id":"72775efb8fd2b9e3","name":"Ange","permit_date":"2016-03-01"}
+{"address":"松本市野溝西1-11-27","category":"美容所","district":"野溝西","entity_id":"72acc30dcb0ade86","name":"R.A.F by Mag","permit_date":"2025-04-25"}
+{"address":"松本市白板1-2-1","category":"美容所","district":"白板","entity_id":"7306b53e89a60f8b","name":"Wap Studio","permit_date":"1983-10-20"}
+{"address":"松本市野溝木工1丁目2番33号シュエットmoco1A","category":"美容所","district":"野溝木工","entity_id":"73e45790f0532bf1","name":"ヘアーサロン たんぽぽ","permit_date":"2021-06-15"}
+{"address":"松本市波田8577-3","category":"美容所","district":"波田","entity_id":"7413510d809e1a03","name":"美容室ピノキオ","permit_date":"2006-03-20"}
+{"address":"松本市波田4417-28アップルランドデリシア波田店","category":"美容所","district":"波田","entity_id":"74220b2fef13ef99","name":"さんぱつ屋波田店","permit_date":"2012-04-05"}
+{"address":"松本市元町2-1-8女鳥羽ビル2F","category":"美容所","district":"元町","entity_id":"743cb55aee8af28c","name":"GeeK hair","permit_date":"2010-09-02"}
+{"address":"松本市県1-16-6","category":"美容所","district":"県","entity_id":"7455023161808d76","name":"美容室 フェイス","permit_date":"1997-08-26"}
+{"address":"松本市村井町南2-19-14","category":"美容所","district":"村井町南","entity_id":"748b085f2662237e","name":"美容室ののはな","permit_date":"2007-01-26"}
+{"address":"松本市笹賀3478-5","category":"美容所","district":"笹賀","entity_id":"7559b714bacaed0a","name":"美容室ぱぴよん","permit_date":"1979-08-06"}
+{"address":"松本市女鳥羽3-4-27","category":"美容所","district":"女鳥羽","entity_id":"75fbe7e0e731ca39","name":"ヘアーサロンミタムラ","permit_date":"1978-09-12"}
+{"address":"松本市村井町北2-7-51","category":"美容所","district":"村井町北","entity_id":"769122af03369397","name":"アムーる","permit_date":"1983-04-19"}
+{"address":"松本市島内3820-1","category":"美容所","district":"島内","entity_id":"76cc8305e8afe9fa","name":"undo","permit_date":"2022-05-06"}
+{"address":"松本市南松本2-1-15-1","category":"美容所","district":"南松本","entity_id":"7734eac08f518f61","name":"apaiser","permit_date":"2021-12-04"}
+{"address":"松本市波田5842-4","category":"美容所","district":"波田","entity_id":"7795d57acb8a7d9f","name":"美容室ポケットうさぎ","permit_date":"1999-06-30"}
+{"address":"松本市埋橋1-1-10","category":"美容所","district":"埋橋","entity_id":"77aa2e90e068aaa5","name":"モタイ美容室","permit_date":"1980-02-15"}
+{"address":"松本市中央1-14-15福井ビル1F号室","category":"美容所","district":"中央","entity_id":"77c0fc5afd68655d","name":"toki","permit_date":"2024-11-11"}
+{"address":"松本市石芝3-8-13-3","category":"美容所","district":"石芝","entity_id":"78004d81b240e384","name":"美容室 ポップンポップ","permit_date":"2014-09-26"}
+{"address":"松本市筑摩2-29-20","category":"美容所","district":"筑摩","entity_id":"78c56dd33a421d51","name":"ヘアーサロンツカマ","permit_date":"2003-09-08"}
+{"address":"松本市城東2-8-2","category":"美容所","district":"城東","entity_id":"79413843bf133d08","name":"美容室 SOLANO","permit_date":"2017-07-06"}
+{"address":"松本市北深志1-3-12","category":"美容所","district":"北深志","entity_id":"7955ff992a9ae6e1","name":"エールエヌ","permit_date":"1988-09-20"}
+{"address":"松本市石芝4-2-24 2F","category":"美容所","district":"石芝","entity_id":"796048976bd37fea","name":"彩 Beauty Labo","permit_date":"2024-03-26"}
+{"address":"松本市寿小赤1083-4","category":"美容所","district":"寿小赤","entity_id":"796157206577f832","name":"美容室なかじま","permit_date":"2007-03-12"}
+{"address":"松本市梓川倭2864-7","category":"美容所","district":"梓川倭","entity_id":"7b2db710c0ce4e01","name":"アトリエア","permit_date":"2018-01-23"}
+{"address":"松本市今井1625-5","category":"美容所","district":"今井","entity_id":"7b2e354bdc3931df","name":"ミレイ美容室","permit_date":"1996-12-11"}
+{"address":"松本市野溝木工1-6-28","category":"美容所","district":"野溝木工","entity_id":"7b2e7fbb92be5651","name":"美容室ガロ","permit_date":"1992-01-29"}
+{"address":"松本市島内4603-5","category":"美容所","district":"島内","entity_id":"7c49c2a262e44f94","name":"NOAH hair salon","permit_date":"2018-03-26"}
+{"address":"松本市島立8-6","category":"美容所","district":"島立","entity_id":"7d5efa7b70375210","name":"たき美容室","permit_date":"2003-11-18"}
+{"address":"松本市中央3-2-2","category":"美容所","district":"中央","entity_id":"7d63ecdfd3a99966","name":"AKUBii","permit_date":"2021-11-03"}
+{"address":"松本市並柳2-15-31","category":"美容所","district":"並柳","entity_id":"7dc6076c53a5b08d","name":"さんぱつ屋 並柳店","permit_date":"2004-11-30"}
+{"address":"松本市深志2-4-25 2F","category":"美容所","district":"深志","entity_id":"7ebc2f3486eb1ff2","name":"Le shu","permit_date":"2015-11-09"}
+{"address":"松本市大手4-3-2の南","category":"美容所","district":"大手","entity_id":"7f487926312698d8","name":"mani(マーニ)","permit_date":"2008-12-05"}
+{"address":"松本市笹部1-5-15","category":"美容所","district":"笹部","entity_id":"7fc0a3487ab96120","name":"Hair & Make Emu","permit_date":"2020-10-28"}
+{"address":"松本市中央1-7-22フナイビル1F","category":"美容所","district":"中央","entity_id":"7fcd671657434c47","name":"Beauty Salon Chouette","permit_date":"2024-01-23"}
+{"address":"松本市安曇774-1","category":"美容所","district":"安曇","entity_id":"802e8caa0dede354","name":"美容室ポプラ","permit_date":"1985-10-03"}
+{"address":"松本市白板1-7-31","category":"美容所","district":"白板","entity_id":"802f0ffac186de41","name":"SURE","permit_date":"2003-09-26"}
+{"address":"松本市和田8000-353","category":"美容所","district":"和田","entity_id":"806eb4bf74a1c853","name":"美容室 奏","permit_date":"2007-04-20"}
+{"address":"松本市松原42-13デリシア寿店内","category":"美容所","district":"松原","entity_id":"809d9ddbb0bbfc8f","name":"Hair&Lohas Reir","permit_date":"2023-01-05"}
+{"address":"松本市波田9812-2","category":"美容所","district":"波田","entity_id":"81346b66af3f4b49","name":"ビュ-ティーサロンタキザワ","permit_date":"1979-11-09"}
+{"address":"松本市中央1-20-29ワシントンビルI1階","category":"美容所","district":"中央","entity_id":"815bd3306e1b3874","name":"CS made by shachu 松本","permit_date":"2021-11-28"}
+{"address":"松本市深志2-8-1","category":"美容所","district":"深志","entity_id":"816fd29fe930d194","name":"LILmm","permit_date":"2021-03-09"}
+{"address":"松本市梓川倭3075-6","category":"美容所","district":"梓川倭","entity_id":"819641e6f2ca88df","name":"Bello hair design","permit_date":"2016-03-31"}
+{"address":"松本市空港東8960-58","category":"美容所","district":"空港東","entity_id":"81ceaf174ba098f7","name":"Kulm","permit_date":"2025-08-27"}
+{"address":"松本市本庄1丁目10-17-502","category":"美容所","district":"本庄","entity_id":"81df27e93a6a80d1","name":"Blue Coral","permit_date":"2019-10-07"}
+{"address":"松本市波田5987-1","category":"美容所","district":"波田","entity_id":"8283617a267d4b04","name":"美容室ASADA","permit_date":"1996-03-26"}
+{"address":"松本市深志3-8-13","category":"美容所","district":"深志","entity_id":"82e7415c03b9f62f","name":"レモン美容室","permit_date":"1984-09-08"}
+{"address":"松本市梓川梓2311","category":"美容所","district":"梓川梓","entity_id":"82e878737df02473","name":"チャ-ム美容院","permit_date":"1964-06-09"}
+{"address":"松本市庄内3-4-27-1","category":"美容所","district":"庄内","entity_id":"83c7f6702149f0df","name":"髪処 ありえ","permit_date":"2012-04-13"}
+{"address":"松本市梓川倭2283-1","category":"美容所","district":"梓川倭","entity_id":"83f725d4b45714ca","name":"美容室Polka","permit_date":"2003-05-28"}
+{"address":"松本市島内7231","category":"美容所","district":"島内","entity_id":"848478edf476bd52","name":"ケ・セィラ","permit_date":"1997-05-16"}
+{"address":"松本市横田4-15-2","category":"美容所","district":"横田","entity_id":"84e87aa8d1f0abf2","name":"ビューティサロンなお","permit_date":"2002-07-15"}
+{"address":"松本市梓川梓856-8","category":"美容所","district":"梓川梓","entity_id":"85b888861722c0ff","name":"Sugar Berry","permit_date":"2023-04-07"}
+{"address":"松本市梓川倭343-17","category":"美容所","district":"梓川倭","entity_id":"85c5d63b65ab3ba9","name":"HAIR&EYELASH cotti","permit_date":"2022-05-11"}
+{"address":"松本市神林2740-6","category":"美容所","district":"神林","entity_id":"85c77f97b8a143f8","name":"Lim Hair","permit_date":"2022-03-06"}
+{"address":"松本市両島6-42","category":"美容所","district":"両島","entity_id":"85cb7c7f0b260364","name":"KuPu'a","permit_date":"2017-12-15"}
+{"address":"松本市中央1-7-17 毛利ビル3F","category":"美容所","district":"中央","entity_id":"860e620505ecf90e","name":"LEI LUCE","permit_date":"2015-04-22"}
+{"address":"松本市梓川倭1954","category":"美容所","district":"梓川倭","entity_id":"862163357e654f7b","name":"ボン美容室","permit_date":"1976-12-16"}
+{"address":"松本市高宮中1-28","category":"美容所","district":"高宮中","entity_id":"87672bf2b1a1e9fe","name":"美容室ベルド","permit_date":"2016-10-20"}
+{"address":"松本市中央2-3-132F","category":"美容所","district":"中央","entity_id":"876d756e31e2f4ee","name":"BUY YOUR OWN FLOWERS : KAVA","permit_date":"2025-02-28"}
+{"address":"松本市渚1-6-13","category":"美容所","district":"渚","entity_id":"87a8a34f929ab80f","name":"FuL","permit_date":"2024-09-03"}
+{"address":"松本市並柳1-26-5メゾン・ド・レーヴ202","category":"美容所","district":"並柳","entity_id":"87a992b5400de283","name":"グレースさつき","permit_date":"2025-01-22"}
+{"address":"松本市清水1-1-7","category":"美容所","district":"清水","entity_id":"88c5ae6242d564ab","name":"ビューティー イアン","permit_date":"2017-07-06"}
+{"address":"松本市清水1-3-4","category":"美容所","district":"清水","entity_id":"88d93a22a4082c79","name":"K.Space","permit_date":"2014-08-13"}
+{"address":"松本市中央1-4-13宮坂中央ビル1F","category":"美容所","district":"中央","entity_id":"88fd1fc8d889f2c7","name":"Agu hair cruise 松本店","permit_date":"2019-01-09"}
+{"address":"松本市梓川倭550-1YAMATO第2ビル103","category":"美容所","district":"梓川倭","entity_id":"89187a62259d3f18","name":"Re:COLOR","permit_date":"2025-10-22"}
+{"address":"松本市岡田伊深245-5","category":"美容所","district":"岡田伊深","entity_id":"891e10824e81f0b1","name":"Ka-non","permit_date":"2020-10-21"}
+{"address":"松本市寿中1-17-5","category":"美容所","district":"寿中","entity_id":"8931982381f02b2e","name":"ReM","permit_date":"2024-06-28"}
+{"address":"松本市今井3207-11","category":"美容所","district":"今井","entity_id":"8945bc4fee1869d5","name":"ヘアルーム けい","permit_date":"1989-03-14"}
+{"address":"松本市大手2-2-5","category":"美容所","district":"大手","entity_id":"89513369fcfaaa51","name":"日日","permit_date":"2021-11-11"}
+{"address":"松本市中央1-5-20","category":"美容所","district":"中央","entity_id":"898b1825a304e6ff","name":"yaree by micmal","permit_date":"2024-08-13"}
+{"address":"松本市並柳3-10-5","category":"美容所","district":"並柳","entity_id":"89d7a83d26da74cf","name":"美容室ミュー","permit_date":"2002-11-14"}
+{"address":"松本市深志3-7-1マスヤビル","category":"美容所","district":"深志","entity_id":"8a88657b123da529","name":"Hair Make Design Paf","permit_date":"2015-05-20"}
+{"address":"松本市白板1-5-17","category":"美容所","district":"白板","entity_id":"8a98ce84fc97e11d","name":"combs-ism Zip-p","permit_date":"2011-04-01"}
+{"address":"松本市今井7111-17","category":"美容所","district":"今井","entity_id":"8b2ca3eb0d410f99","name":"美容室 Sparkle","permit_date":"2011-02-28"}
+{"address":"松本市中央1-20-29ワシントンビル2F","category":"美容所","district":"中央","entity_id":"8b60d6bfc68a6d1f","name":"BLEACHi 松本","permit_date":"2022-04-16"}
+{"address":"松本市両島1-10 E棟","category":"美容所","district":"両島","entity_id":"8b6c9ad7ab3c7ca4","name":"小顔骨格骨盤調整アイラッシュサロン 39°C","permit_date":"2022-02-24"}
+{"address":"松本市島立荒井375","category":"美容所","district":"島立荒井","entity_id":"8b9ebbf492bf56dc","name":"美容室アトリエM","permit_date":"2008-01-25"}
+{"address":"松本市井川城3-6-51ヤマキビル2F","category":"美容所","district":"井川城","entity_id":"8bd9f3b6a2e59cd2","name":"EYELASH & BODY SALON She'rie by Ange","permit_date":"2021-11-24"}
+{"address":"松本市里山辺939-2","category":"美容所","district":"里山辺","entity_id":"8cb01b78ce318d24","name":"二木美容院","permit_date":"1975-06-25"}
+{"address":"松本市和田695","category":"美容所","district":"和田","entity_id":"8d04b99b2e4c4da4","name":"ビューティーサロンコシ","permit_date":"1996-09-27"}
+{"address":"松本市梓川倭467-7","category":"美容所","district":"梓川倭","entity_id":"8d2408a058c18205","name":"カッティングハウスボブ","permit_date":"1987-12-21"}
+{"address":"松本市蟻ケ崎1-4-39","category":"美容所","district":"蟻ケ崎","entity_id":"8d7a507ba7e40ffd","name":"BOOCA(ブーカ)","permit_date":"2008-04-18"}
+{"address":"松本市小屋北2-12-12","category":"美容所","district":"小屋北","entity_id":"8e0ad08d9726d393","name":"リンパデトックス サロン 小町","permit_date":"2021-06-03"}
+{"address":"松本市笹部1-4-21","category":"美容所","district":"笹部","entity_id":"8e54380b3d4c48bb","name":"美容室青いくじら","permit_date":"2009-08-24"}
+{"address":"松本市島内4619-3クインテットドア2F","category":"美容所","district":"島内","entity_id":"8eb18284c91b1157","name":"Nina hairsalon","permit_date":"2021-03-09"}
+{"address":"松本市島内1822-2","category":"美容所","district":"島内","entity_id":"8ec10900f0c87a15","name":"タケオカ美容院","permit_date":"1986-12-19"}
+{"address":"松本市出川2-6-14","category":"美容所","district":"出川","entity_id":"8fa223868ae03c9c","name":"(有)pairo hair","permit_date":"2009-02-06"}
+{"address":"松本市野溝西3-8-1","category":"美容所","district":"野溝西","entity_id":"9037b24d4c586c03","name":"エスカットショップ","permit_date":"2006-08-04"}
+{"address":"松本市島内5135","category":"美容所","district":"島内","entity_id":"905b7ceabe64dfed","name":"染めま専科","permit_date":"2016-12-16"}
+{"address":"松本市中央4-9-51イオンモール松本1F A1006-B","category":"美容所","district":"中央","entity_id":"91493ca2378962f3","name":"ザ・ランド","permit_date":"2017-09-16"}
+{"address":"松本市宮田22-9","category":"美容所","district":"宮田","entity_id":"91712fcdb747301a","name":"MALL マル","permit_date":"2008-09-12"}
+{"address":"松本市新村3372-4","category":"美容所","district":"新村","entity_id":"91d5680cb15648b1","name":"Hair Salon Söel","permit_date":"2022-05-26"}
+{"address":"松本市元町2-6-8 パピリオ元町No.1","category":"美容所","district":"元町","entity_id":"922b8c38d44c449d","name":"カットスペース Grace Eye","permit_date":"2012-05-29"}
+{"address":"松本市島立1054-15吉沢ビル103号室","category":"美容所","district":"島立","entity_id":"923fe97a72b1ac1d","name":"Eyelash Salon Simple.","permit_date":"2020-12-23"}
+{"address":"松本市島立字新田751-2","category":"美容所","district":"島立字新田","entity_id":"9285f7fb2d501aa2","name":"降旗美容室","permit_date":"2008-06-20"}
+{"address":"松本市埋橋2-14-11","category":"美容所","district":"埋橋","entity_id":"92d72d7b7af5da07","name":"美容室髪也","permit_date":"1996-06-06"}
+{"address":"松本市宮田10-20","category":"美容所","district":"宮田","entity_id":"932c7b9af9d54a50","name":"Achromatic","permit_date":"2023-05-01"}
+{"address":"松本市寿北7丁目19-8","category":"美容所","district":"寿北","entity_id":"932f762c68f80262","name":"美容室 NAKA-G","permit_date":"2017-05-09"}
+{"address":"松本市大手2-10-2","category":"美容所","district":"大手","entity_id":"933034232e096235","name":"サロンド万里伊","permit_date":"2001-12-27"}
+{"address":"松本市五常6437","category":"美容所","district":"五常","entity_id":"9372b2125281cab0","name":"yonsee","permit_date":"2021-01-25"}
+{"address":"松本市寿豊丘233-3","category":"美容所","district":"寿豊丘","entity_id":"93cb37aca2578820","name":"えみ美容室","permit_date":"1973-10-08"}
+{"address":"松本市高宮東4-6-3ツインハウス高宮東 西号室(1F)","category":"美容所","district":"高宮東","entity_id":"941446817f210839","name":"Klir eyelash / hairmake","permit_date":"2021-08-05"}
+{"address":"松本市大手5-4-29","category":"美容所","district":"大手","entity_id":"948b689c3f3c7d7e","name":"シスタ-美容室","permit_date":"1980-09-29"}
+{"address":"松本市平田東1-3-1MARU9 BASE 1F","category":"美容所","district":"平田東","entity_id":"957d57caf3013fed","name":"Beauty Salon S'aimer","permit_date":"2024-02-05"}
+{"address":"松本市城東1-4-12","category":"美容所","district":"城東","entity_id":"95b0fcb1c149e3b8","name":"ジョイ美容室","permit_date":"1993-11-02"}
+{"address":"松本市沢村2丁目3-46","category":"美容所","district":"沢村","entity_id":"9661dddd2a2b7aa7","name":"Hair Design Lucia","permit_date":"2014-05-07"}
+{"address":"松本市井川城3-10-8コートプレミール101","category":"美容所","district":"井川城","entity_id":"9700d25038c8a57e","name":"縮毛矯正と髪質改善の美容院SMuK","permit_date":"2020-12-13"}
+{"address":"松本市旭3-1-1","category":"美容所","district":"旭","entity_id":"970cf5e9e03e2bd5","name":"信州大学医学部附属病院内美容室","permit_date":"2018-03-28"}
+{"address":"松本市神林2539-5","category":"美容所","district":"神林","entity_id":"97827b80097742c8","name":"美容室KenKen","permit_date":"1995-03-08"}
+{"address":"松本市南松本1-4-27","category":"美容所","district":"南松本","entity_id":"97c12604187736fb","name":"hair picnic","permit_date":"2018-11-27"}
+{"address":"松本市中央1-11-252F","category":"美容所","district":"中央","entity_id":"97d57276d1f727c9","name":"Luxe Hair&Spa by RAPPORT HAIR","permit_date":"2024-05-02"}
+{"address":"松本市庄内3-7-7","category":"美容所","district":"庄内","entity_id":"9853a4a1651ba688","name":"como side","permit_date":"2021-12-28"}
+{"address":"松本市岡田下岡田1808","category":"美容所","district":"岡田下岡田","entity_id":"987c798052b2a8a7","name":"I-LUSH","permit_date":"2026-02-16"}
+{"address":"松本市双葉1-4","category":"美容所","district":"双葉","entity_id":"98c80610470524ee","name":"美容室クラップ","permit_date":"2006-02-22"}
+{"address":"松本市清水1-6-13","category":"美容所","district":"清水","entity_id":"98db6e10afe13ef6","name":"J-style","permit_date":"2022-03-26"}
+{"address":"松本市野溝西1-9-14","category":"美容所","district":"野溝西","entity_id":"99485614074d1412","name":"美容室人形の家","permit_date":"1980-07-04"}
+{"address":"松本市出川1丁目3番1号","category":"美容所","district":"出川","entity_id":"995967ea1e49055f","name":"アーベン松本店","permit_date":"2015-03-19"}
+{"address":"松本市渚2-1-5メゾン渚302","category":"美容所","district":"渚","entity_id":"9a04e668f5e590b3","name":"OPERA","permit_date":"2020-11-01"}
+{"address":"松本市寿南1-34-17ベルフルール寿102","category":"美容所","district":"寿南","entity_id":"9aa248436043eafe","name":"Salon 4's","permit_date":"2021-06-15"}
+{"address":"松本市中央1-11-1折井ビル3F","category":"美容所","district":"中央","entity_id":"9aca1c55806b4aab","name":"COLK by Mag","permit_date":"2024-05-09"}
+{"address":"松本市浅間温泉1-7-16-1","category":"美容所","district":"浅間温泉","entity_id":"9b26dcb14d7efebb","name":"grace","permit_date":"2023-11-29"}
+{"address":"松本市中央1-2-7","category":"美容所","district":"中央","entity_id":"9bae1dd0b91cd380","name":"髪倶楽部アダムアンドイブ","permit_date":"1988-09-01"}
+{"address":"松本市双葉1-4","category":"美容所","district":"双葉","entity_id":"9bca807e5bf6e11f","name":"MEGU SALON","permit_date":"2021-05-08"}
+{"address":"松本市征矢野1-6-27","category":"美容所","district":"征矢野","entity_id":"9bf0d903c7f5d9a7","name":"ヘアーハウスバンブー","permit_date":"1986-12-01"}
+{"address":"松本市梓川倭4065-2","category":"美容所","district":"梓川倭","entity_id":"9cf1f862d1c1c264","name":"アトリエWaKo","permit_date":"2002-09-12"}
+{"address":"松本市寿北7-13-9","category":"美容所","district":"寿北","entity_id":"9d15e7252a2f1487","name":"Luana hair","permit_date":"2025-03-21"}
+{"address":"松本市村井町南1-28-8","category":"美容所","district":"村井町南","entity_id":"9d4435e6c43e5a08","name":"ヘアサロンShuka","permit_date":"2024-11-29"}
+{"address":"松本市元町3-8-32","category":"美容所","district":"元町","entity_id":"9d6c365c5f9b80d5","name":"美容室CoCo","permit_date":"2009-04-17"}
+{"address":"松本市小屋南1-18-39","category":"美容所","district":"小屋南","entity_id":"9d9d74fe416a2837","name":"Hair salon Sora","permit_date":"2020-05-12"}
+{"address":"松本市清水2丁目3番7号KRワークス清水1階A","category":"美容所","district":"清水","entity_id":"9dd4bf27d1572c39","name":"Nook","permit_date":"2026-06-08"}
+{"address":"松本市埋橋1-1-42F","category":"美容所","district":"埋橋","entity_id":"9e1604c34105158c","name":"レッドサロン","permit_date":"2020-03-19"}
+{"address":"松本市大手4-7-1","category":"美容所","district":"大手","entity_id":"9e2fae1372230846","name":"フィード","permit_date":"2012-12-06"}
+{"address":"松本市村井町西2-9-5","category":"美容所","district":"村井町西","entity_id":"9e3b0ed4f0340aff","name":"ef.","permit_date":"2023-12-25"}
+{"address":"松本市中央1-7-3あおきビル2F","category":"美容所","district":"中央","entity_id":"9e7c6f612945fb61","name":"アデランス松本","permit_date":"2024-02-22"}
+{"address":"松本市宮渕2-6-15","category":"美容所","district":"宮渕","entity_id":"9f0a95343ee67a36","name":"ヘアーギャラリー ローランサン","permit_date":"1998-06-10"}
+{"address":"松本市城東2-1-13","category":"美容所","district":"城東","entity_id":"9f6541c9b9f6cb28","name":"トゥインクル","permit_date":"1992-12-17"}
+{"address":"松本市開智2-3-8","category":"美容所","district":"開智","entity_id":"a03369d77a80a55f","name":"おしゃれサロンモア","permit_date":"2004-11-09"}
+{"address":"松本市石芝3丁目3-1","category":"美容所","district":"石芝","entity_id":"a06e3949aa5a2eaa","name":"美髪屋ジョニー","permit_date":"2011-04-27"}
+{"address":"松本市島内4234-3ペントハウス102","category":"美容所","district":"島内","entity_id":"a06f0df217cc2a24","name":"Strelitzia","permit_date":"2024-11-19"}
+{"address":"松本市里山辺3411-3","category":"美容所","district":"里山辺","entity_id":"a0867f6e868bb149","name":"affino","permit_date":"2012-02-17"}
+{"address":"松本市宮田36-14杉山ビル1F","category":"美容所","district":"宮田","entity_id":"a0bbc205ee5a2c72","name":"One Hair Art","permit_date":"2020-03-29"}
+{"address":"松本市波田宮ノ久保6087-8","category":"美容所","district":"波田宮ノ久保","entity_id":"a0c50bd2d249bb38","name":"reve(レーヴ)","permit_date":"2008-09-29"}
+{"address":"松本市島内277-7","category":"美容所","district":"島内","entity_id":"a0d52cedc7a95dcf","name":"CHERRY","permit_date":"2006-09-06"}
+{"address":"松本市桐3-9-13","category":"美容所","district":"桐","entity_id":"a0e36c2bbd9937c0","name":"美容室プレシャス","permit_date":"1994-06-13"}
+{"address":"松本市中央1-19-13","category":"美容所","district":"中央","entity_id":"a18d3344537297aa","name":"ストリーム","permit_date":"2001-03-01"}
+{"address":"松本市平田東3-36-2","category":"美容所","district":"平田東","entity_id":"a29d4421c3ea7d5f","name":"polka","permit_date":"2026-05-22"}
+{"address":"松本市中央3-13-25","category":"美容所","district":"中央","entity_id":"a44fe16d9d6123cd","name":"野口美容室","permit_date":"1954-06-30"}
+{"address":"松本市新村816-6","category":"美容所","district":"新村","entity_id":"a459c344deec43dc","name":"ヘアーサロンくに","permit_date":"1988-11-02"}
+{"address":"松本市埋橋1丁目12番7号暖炉館2F","category":"美容所","district":"埋橋","entity_id":"a4bf7077f785ff64","name":"陽澑璃","permit_date":"2016-12-01"}
+{"address":"松本市筑摩3-28-13","category":"美容所","district":"筑摩","entity_id":"a59b89629511e4ce","name":"美容室アクアブルーエスト","permit_date":"2008-09-25"}
+{"address":"松本市洞193-5","category":"美容所","district":"洞","entity_id":"a6747e4b6866523a","name":"洞沢美容室","permit_date":"1977-10-25"}
+{"address":"松本市笹部2-10-23モルトクリエンテビル1F","category":"美容所","district":"笹部","entity_id":"a68353e12cd558e9","name":"HAIR GRACES(グレイシス)","permit_date":"2004-12-07"}
+{"address":"松本市笹賀1889","category":"美容所","district":"笹賀","entity_id":"a6b89442c247568f","name":"増澤美容室","permit_date":"1971-07-14"}
+{"address":"松本市元町2-5-5","category":"美容所","district":"元町","entity_id":"a6df2f2b65f5b91b","name":"art salon SOL","permit_date":"2010-01-14"}
+{"address":"松本市松原6-2","category":"美容所","district":"松原","entity_id":"a6df301738fe6abf","name":"ビューティあかしや","permit_date":"1983-12-10"}
+{"address":"松本市横田2-14-28","category":"美容所","district":"横田","entity_id":"a6e47e57afdf867d","name":"ヘアサロンメグ","permit_date":"1985-04-03"}
+{"address":"松本市出川2-12-4","category":"美容所","district":"出川","entity_id":"a71304b45a54bc45","name":"美容室ハート&HEART","permit_date":"1995-12-13"}
+{"address":"松本市中央2-5-9","category":"美容所","district":"中央","entity_id":"a7179efccaec25cb","name":"ラ・モード","permit_date":"2003-08-13"}
+{"address":"松本市野溝木工2-2-35","category":"美容所","district":"野溝木工","entity_id":"a75d369ef7c985f1","name":"HORAsun","permit_date":"2025-12-15"}
+{"address":"松本市筑摩2-4-7","category":"美容所","district":"筑摩","entity_id":"a7db6851ee5d8a30","name":"美容室優","permit_date":"2001-11-02"}
+{"address":"松本市旭1-5-2","category":"美容所","district":"旭","entity_id":"a8044fd498398357","name":"Scanner","permit_date":"2005-04-27"}
+{"address":"松本市梓川倭925-6","category":"美容所","district":"梓川倭","entity_id":"a9fe71835faf800a","name":"クイ-ン美容室","permit_date":"1980-12-03"}
+{"address":"松本市島立1776","category":"美容所","district":"島立","entity_id":"aa1bdb1c38ef5289","name":"ferie","permit_date":"2018-07-18"}
+{"address":"松本市鎌田1-2-20レジデンス西松本201","category":"美容所","district":"鎌田","entity_id":"aa84fc3f76d1888a","name":"Bijou+ 松本店","permit_date":"2023-11-30"}
+{"address":"松本市村井町西1丁目13-33muraiテラス8号室","category":"美容所","district":"村井町西","entity_id":"aab6fc6ee363aded","name":"Repos eyelash & eyebrow","permit_date":"2026-08-03"}
+{"address":"松本市寿中1-9-23","category":"美容所","district":"寿中","entity_id":"acfc8c4717b89bc5","name":"Salon de NARUP","permit_date":"2014-10-07"}
+{"address":"松本市宮田8-10オフィス荒井","category":"美容所","district":"宮田","entity_id":"ada35f17c7e31905","name":"Minti.","permit_date":"2021-10-05"}
+{"address":"松本市並柳2丁目3-38","category":"美容所","district":"並柳","entity_id":"add94bbcccd9b785","name":"Que","permit_date":"2015-12-09"}
+{"address":"松本市鎌田1-13-35","category":"美容所","district":"鎌田","entity_id":"adfed657a317ebed","name":"こばと美容室","permit_date":"2012-05-24"}
+{"address":"松本市今井2197-3","category":"美容所","district":"今井","entity_id":"ae067c47477adb8f","name":"美容室サロンド・ヨーコ","permit_date":"1995-09-21"}
+{"address":"松本市石芝3丁目12-18","category":"美容所","district":"石芝","entity_id":"ae0dad2459c54b47","name":"CuorA","permit_date":"2018-08-04"}
+{"address":"松本市梓川梓2659-1","category":"美容所","district":"梓川梓","entity_id":"ae5b34f0a3745520","name":"Eyelash Salon Riit","permit_date":"2020-03-31"}
+{"address":"松本市中央2-3-27","category":"美容所","district":"中央","entity_id":"aeffab95348ef5ff","name":"Hair’s un Filo","permit_date":"1997-12-10"}
+{"address":"松本市島立514-3","category":"美容所","district":"島立","entity_id":"af5c05b2acbad48c","name":"Rad hair","permit_date":"2020-12-04"}
+{"address":"松本市清水1-9-9大京マンション102","category":"美容所","district":"清水","entity_id":"af6dbbe15d79e33f","name":"TRUNK","permit_date":"2021-09-22"}
+{"address":"松本市埋橋1-1-32","category":"美容所","district":"埋橋","entity_id":"afa1e4791d3de599","name":"ビューティサロンユートピア","permit_date":"1982-04-22"}
+{"address":"松本市女鳥羽2-3-7-1F","category":"美容所","district":"女鳥羽","entity_id":"b0843c45994b31c3","name":"美容室花時計","permit_date":"1995-10-30"}
+{"address":"松本市水汲196-1ナチュール水汲A棟","category":"美容所","district":"水汲","entity_id":"b0945027a07dbc67","name":"トータルエステティックサロン Pulita 松本店","permit_date":"2022-07-11"}
+{"address":"松本市島内1823","category":"美容所","district":"島内","entity_id":"b0c5767c142686db","name":"美容室 嶋","permit_date":"2007-11-02"}
+{"address":"松本市本庄2-1-15","category":"美容所","district":"本庄","entity_id":"b2287fc5a3bbea47","name":"美容室ペニ-レイン","permit_date":"1987-12-10"}
+{"address":"松本市島内1812-4","category":"美容所","district":"島内","entity_id":"b2295a3b9499a5ed","name":"美容室PIACE","permit_date":"2014-07-11"}
+{"address":"松本市寿小赤2742パークタウン須山F棟102","category":"美容所","district":"寿小赤","entity_id":"b2dc05e9688a2123","name":"Salon Lino","permit_date":"2021-06-28"}
+{"address":"松本市蟻ケ崎1-7-22","category":"美容所","district":"蟻ケ崎","entity_id":"b31b4b9ce2176ae2","name":"美容室チェリカ","permit_date":"2008-12-12"}
+{"address":"松本市県3-7-28-2","category":"美容所","district":"県","entity_id":"b3510007e7690072","name":"マツエク サロン","permit_date":"2018-12-04"}
+{"address":"松本市中央4丁目9-51イオンモール松本 空庭1階","category":"美容所","district":"中央","entity_id":"b38641e55911428d","name":"カットコムズ イオンモール松本店","permit_date":"2022-04-26"}
+{"address":"松本市野溝西1-8-28","category":"美容所","district":"野溝西","entity_id":"b3a5f266e9f06501","name":"Hair&spa and Calm","permit_date":"2018-06-03"}
+{"address":"松本市埋橋2丁目3-2","category":"美容所","district":"埋橋","entity_id":"b48bf18438b500b4","name":"siina. by Mag","permit_date":"2026-06-22"}
+{"address":"松本市庄内3-1-14","category":"美容所","district":"庄内","entity_id":"b4a9dc7039ab4fc7","name":"まつげパーマ専門店WHEAT","permit_date":"2023-12-08"}
+{"address":"松本市松原49-16-東","category":"美容所","district":"松原","entity_id":"b4ae5030aa393b59","name":"macana-hair","permit_date":"2024-11-11"}
+{"address":"松本市中央2-8-13","category":"美容所","district":"中央","entity_id":"b4e8b77a89578bb9","name":"サロンドモネ","permit_date":"1994-10-11"}
+{"address":"松本市北深志1-4-17","category":"美容所","district":"北深志","entity_id":"b4ed944b3d424a32","name":"AUN","permit_date":"2019-07-26"}
+{"address":"松本市野溝東1-5-52","category":"美容所","district":"野溝東","entity_id":"b53f3ae141f01fa7","name":"美容室 シャンプ-","permit_date":"1998-02-25"}
+{"address":"松本市巾上5-6","category":"美容所","district":"巾上","entity_id":"b5d44e788b476600","name":"美容室りんどう","permit_date":"1967-08-22"}
+{"address":"松本市笹部2丁目2-25メゾンワタヤ101","category":"美容所","district":"笹部","entity_id":"b683decb04686d6f","name":"LA CLAIR beauty salon","permit_date":"2021-09-10"}
+{"address":"松本市渚1-7-1なぎさライフサイト","category":"美容所","district":"渚","entity_id":"b6a6f1e094c19d61","name":"髪処","permit_date":"2017-04-21"}
+{"address":"松本市平田東3-11-27","category":"美容所","district":"平田東","entity_id":"b72ab959cbb3fb61","name":"髪工房ちごちご","permit_date":"1994-01-24"}
+{"address":"松本市大手2-7-15","category":"美容所","district":"大手","entity_id":"b73386f5fe668d51","name":"BEAUTY&BRIDAL GRACE","permit_date":"2009-05-29"}
+{"address":"松本市宮田8-8","category":"美容所","district":"宮田","entity_id":"b74241dcdea6810a","name":"M's Lash Studio","permit_date":"2026-07-01"}
+{"address":"松本市旭1-1-19","category":"美容所","district":"旭","entity_id":"b79fb1fcb3ef4fa5","name":"美容室ラシーク","permit_date":"2009-05-07"}
+{"address":"松本市中央4丁目9-51イオンモール松本 空庭1階","category":"美容所","district":"中央","entity_id":"b7a1d2c3da8abf73","name":"ヘアカラー専門店 fufu イオンモール松本店","permit_date":"2022-04-26"}
+{"address":"松本市和田4304-8","category":"美容所","district":"和田","entity_id":"b8171bdf25563b98","name":"美容室ウィズ","permit_date":"2000-05-08"}
+{"address":"松本市本庄2-6-15","category":"美容所","district":"本庄","entity_id":"b84e1d0d43ac6502","name":"十仁サロンヤモト","permit_date":"1995-11-29"}
+{"address":"松本市本庄2丁目3-251F西","category":"美容所","district":"本庄","entity_id":"b8eeec78f2b37421","name":"Acot","permit_date":"2023-11-30"}
+{"address":"松本市県1-3-10","category":"美容所","district":"県","entity_id":"b90c7d61f5917aaa","name":"S Hair Make","permit_date":"2020-02-20"}
+{"address":"松本市宮渕3-1-14","category":"美容所","district":"宮渕","entity_id":"b9d493e2da4c4470","name":"美容室スニック","permit_date":"1992-05-13"}
+{"address":"松本市深志1-2-2野田ビル1F","category":"美容所","district":"深志","entity_id":"b9e1fa09279d02d2","name":"VAN COUNCIL松本店","permit_date":"2008-03-21"}
+{"address":"松本市元町3-3-5","category":"美容所","district":"元町","entity_id":"ba477f721c0135c6","name":"さんぱつ屋元町店","permit_date":"2000-04-27"}
+{"address":"松本市小屋南1-9-21","category":"美容所","district":"小屋南","entity_id":"ba77ba70665590bb","name":"ベルロンドルリコ","permit_date":"1987-09-22"}
+{"address":"松本市沢村3-4-1","category":"美容所","district":"沢村","entity_id":"bacbe284694fabab","name":"美容室クレオパトラ","permit_date":"1979-06-04"}
+{"address":"松本市宮田15-18","category":"美容所","district":"宮田","entity_id":"bacf5bb854b5453a","name":"ビューティサロンみなみやま","permit_date":"1980-12-24"}
+{"address":"松本市両島4-14","category":"美容所","district":"両島","entity_id":"bb5c36a9c8b4a730","name":"HbK hairdesign","permit_date":"2016-01-08"}
+{"address":"松本市里山辺2589","category":"美容所","district":"里山辺","entity_id":"bbf7d60d42295739","name":"彩の日","permit_date":"2026-03-25"}
+{"address":"松本市市場4-3","category":"美容所","district":"市場","entity_id":"bcaf3f37d3a5eaaa","name":"Eyelash Salon GLOW+","permit_date":"2021-12-02"}
+{"address":"松本市島立堀米1094-1","category":"美容所","district":"島立堀米","entity_id":"be0de8295b3ebac7","name":"レクレール","permit_date":"2008-03-13"}
+{"address":"松本市開智2-3-52","category":"美容所","district":"開智","entity_id":"be226c22d4a74f7a","name":"ふじうつぎ","permit_date":"1980-08-06"}
+{"address":"松本市埋橋1-9-31-5","category":"美容所","district":"埋橋","entity_id":"beaf57b257442cff","name":"nel","permit_date":"2026-05-27"}
+{"address":"松本市出川町5-6","category":"美容所","district":"出川町","entity_id":"beb048e03ed95ef5","name":"alot","permit_date":"2025-11-27"}
+{"address":"松本市南松本2-1-16-2STDミナミマツモトーB","category":"美容所","district":"南松本","entity_id":"bf92aab55d596a99","name":"Aphrodite","permit_date":"2022-04-12"}
+{"address":"松本市双葉5-20","category":"美容所","district":"双葉","entity_id":"bfe56f1112070a22","name":"ヘアカラー専門店fufuイオン南松本店","permit_date":"2016-09-29"}
+{"address":"松本市寿台6丁目3-2","category":"美容所","district":"寿台","entity_id":"bfedf8fc24bb469f","name":"大島美容室","permit_date":"1996-07-16"}
+{"address":"松本市征矢野1-2-46","category":"美容所","district":"征矢野","entity_id":"c0198aa636a0d1eb","name":"Lian elsur","permit_date":"2013-07-29"}
+{"address":"松本市寿北5-2-3","category":"美容所","district":"寿北","entity_id":"c04b1d6268f509ce","name":"ビュ-ティ-サロン美愛加","permit_date":"1999-10-01"}
+{"address":"松本市北深志3-10-23","category":"美容所","district":"北深志","entity_id":"c0659ad564011ab7","name":"黒髪の室美粧やまざき","permit_date":"2006-10-18"}
+{"address":"松本市本庄1-1-16","category":"美容所","district":"本庄","entity_id":"c07799d5511a0ce6","name":"ビュ-ティサロンクラウン","permit_date":"1981-06-25"}
+{"address":"松本市城東1-3-24","category":"美容所","district":"城東","entity_id":"c0ce2c017b4b04a4","name":"off","permit_date":"2023-01-06"}
+{"address":"松本市大手5-3-5","category":"美容所","district":"大手","entity_id":"c0e3240e9bc84b2e","name":"ニチカ","permit_date":"2014-07-28"}
+{"address":"松本市梓川梓834-3","category":"美容所","district":"梓川梓","entity_id":"c20c1ba6e009fdb3","name":"美容室スワン","permit_date":"1989-09-02"}
+{"address":"松本市庄内1-1-7","category":"美容所","district":"庄内","entity_id":"c37b6eb473673516","name":"アッシュ","permit_date":"1987-12-10"}
+{"address":"松本市里山辺3724-1","category":"美容所","district":"里山辺","entity_id":"c398703523b725dd","name":"studio m's","permit_date":"2026-03-25"}
+{"address":"松本市中央1-20-30","category":"美容所","district":"中央","entity_id":"c39ab855b51078c6","name":"Noci","permit_date":"2019-12-17"}
+{"address":"松本市笹部4丁目12番10号","category":"美容所","district":"笹部","entity_id":"c3f2eb69da1d00a5","name":"ミロクビューティーガーデン","permit_date":"2023-09-15"}
+{"address":"松本市波田9798-1","category":"美容所","district":"波田","entity_id":"c419a57da5a5d6ce","name":"セキグチ美容室","permit_date":"1977-12-22"}
+{"address":"松本市深志2-2-15広津屋第二ビル1F西","category":"美容所","district":"深志","entity_id":"c46a2c96631d07af","name":"HASAMI","permit_date":"2019-09-14"}
+{"address":"松本市笹賀3473-3","category":"美容所","district":"笹賀","entity_id":"c4929df2248e95f5","name":"hair room pino","permit_date":"2018-01-17"}
+{"address":"松本市村井町西1-2-31","category":"美容所","district":"村井町西","entity_id":"c52e242e33b1a8b9","name":"mysig","permit_date":"2025-06-26"}
+{"address":"松本市埋橋1-12-27学研ビル3-A","category":"美容所","district":"埋橋","entity_id":"c5afca8b89317720","name":"AB Nails","permit_date":"2022-07-20"}
+{"address":"松本市野溝西2-9-29","category":"美容所","district":"野溝西","entity_id":"c5d8dcd3c2b612e8","name":"カミイロキレイ","permit_date":"2021-05-16"}
+{"address":"松本市深志1-3-11コングロMビル5F","category":"美容所","district":"深志","entity_id":"c6517435987c6c3b","name":"レディースアートネイチャー松本サロン","permit_date":"2016-07-22"}
+{"address":"松本市大手4丁目8-17ユーイン上土1F","category":"美容所","district":"大手","entity_id":"c6e90a9c24981444","name":"oasis","permit_date":"2021-01-29"}
+{"address":"松本市島内4234-3ペントハウス1F","category":"美容所","district":"島内","entity_id":"c6e949ca9a39f882","name":"Ravir(ラヴィール)","permit_date":"2008-06-09"}
+{"address":"松本市野溝西1-3-32","category":"美容所","district":"野溝西","entity_id":"c74aab5b6c4ba17c","name":"美容室 弥生","permit_date":"2014-12-22"}
+{"address":"松本市水汲23-10","category":"美容所","district":"水汲","entity_id":"c786ee7e9dd46ca7","name":"黒美容室","permit_date":"1996-08-19"}
+{"address":"松本市渚2-1-1","category":"美容所","district":"渚","entity_id":"c7b0b268942f21c8","name":"マローゼ美容室","permit_date":"1986-11-21"}
+{"address":"松本市両島4-15","category":"美容所","district":"両島","entity_id":"c7e5bde83c06bc3b","name":"Superire for hair","permit_date":"2016-09-09"}
+{"address":"松本市村井町北1-4-8","category":"美容所","district":"村井町北","entity_id":"c934a4962716079b","name":"美容室サロンド721","permit_date":"1986-01-11"}
+{"address":"松本市村井町南1-29-30","category":"美容所","district":"村井町南","entity_id":"ca2ecf386e6253b1","name":"みよしや美容室","permit_date":"1979-12-17"}
+{"address":"松本市筑摩2丁目26-12103号室","category":"美容所","district":"筑摩","entity_id":"cb626e94c2e4e7b3","name":"La chouette","permit_date":"2022-11-05"}
+{"address":"松本市梓川倭2686-1","category":"美容所","district":"梓川倭","entity_id":"cbd091f2d5c427ae","name":"log.c","permit_date":"2024-11-22"}
+{"address":"松本市筑摩1-16-8 B区画","category":"美容所","district":"筑摩","entity_id":"cc7051e92583d087","name":"LUNA salon by Crea","permit_date":"2023-11-30"}
+{"address":"松本市渚1-7-38 フィオーレ渚1F","category":"美容所","district":"渚","entity_id":"cc93755dc8e0374a","name":"エステ&ネイル 輝 渚店","permit_date":"2013-12-20"}
+{"address":"松本市井川城2-11-12","category":"美容所","district":"井川城","entity_id":"cd34c29b13f6f999","name":"美容室エル・ジェム","permit_date":"2005-04-19"}
+{"address":"松本市村井町南3-11-28","category":"美容所","district":"村井町南","entity_id":"cdbe0e98156b44db","name":"Coral Hair Design","permit_date":"2000-07-28"}
+{"address":"松本市筑摩2丁目19-12","category":"美容所","district":"筑摩","entity_id":"cde91666aa9dc999","name":"AUBE hair licht","permit_date":"2019-03-04"}
+{"address":"松本市沢村2-12-29","category":"美容所","district":"沢村","entity_id":"cdfa0a4cd4142ba4","name":"美容室セピア","permit_date":"1996-07-08"}
+{"address":"松本市平田東3-30-20","category":"美容所","district":"平田東","entity_id":"ce2f2e84bba2a298","name":"フレンド美容室","permit_date":"2004-01-15"}
+{"address":"松本市島立3426-3","category":"美容所","district":"島立","entity_id":"ce811ddd53717495","name":"花美容室","permit_date":"1978-07-21"}
+{"address":"松本市清水2-6-34","category":"美容所","district":"清水","entity_id":"ce933678dc8aecbc","name":"美容室アトリエメザミー","permit_date":"2003-01-09"}
+{"address":"松本市小屋北1-19-12","category":"美容所","district":"小屋北","entity_id":"ced1a24898b29055","name":"スタジオ ヴィーヴォ","permit_date":"2018-08-28"}
+{"address":"松本市深志2-2-6加納ビル2F東側","category":"美容所","district":"深志","entity_id":"ceed93bad2b38b76","name":"FRAM","permit_date":"2017-12-07"}
+{"address":"松本市筑摩1-13-7","category":"美容所","district":"筑摩","entity_id":"cf14c21efdf1d2b5","name":"ビューティプラザ山田つかま店","permit_date":"1994-11-22"}
+{"address":"松本市両島7-1","category":"美容所","district":"両島","entity_id":"cf33e8e10afcdb50","name":"美容室ピュア","permit_date":"1998-09-03"}
+{"address":"松本市島立645-1","category":"美容所","district":"島立","entity_id":"cfbb5986fdd3259b","name":"HEY DAYS","permit_date":"2024-04-30"}
+{"address":"松本市小屋北2丁目24番12号","category":"美容所","district":"小屋北","entity_id":"cfc1d990d37c1a82","name":"ReM","permit_date":"2019-08-20"}
+{"address":"松本市深志2-2-6","category":"美容所","district":"深志","entity_id":"cfdf93947e317f12","name":"Coni","permit_date":"2012-07-17"}
+{"address":"松本市筑摩3-25-28","category":"美容所","district":"筑摩","entity_id":"d0e2b00a98597449","name":"サロン恵","permit_date":"1999-05-27"}
+{"address":"松本市中央1-11-11センターイン伊勢町2F","category":"美容所","district":"中央","entity_id":"d1306ed1ce9f385b","name":"ブラッシュ","permit_date":"2017-05-18"}
+{"address":"松本市中央1-8-2","category":"美容所","district":"中央","entity_id":"d1b63f58b8223e9d","name":"Uhara-HAIR-","permit_date":"2001-07-05"}
+{"address":"松本市和田2626-4","category":"美容所","district":"和田","entity_id":"d221984fb30713c2","name":"美容室アウラ","permit_date":"2008-12-12"}
+{"address":"松本市元町3-4-50","category":"美容所","district":"元町","entity_id":"d235c34a3c410f21","name":"美容室ののはな","permit_date":"2014-06-25"}
+{"address":"松本市庄内3丁目4-5","category":"美容所","district":"庄内","entity_id":"d24242a888e57c54","name":"MAYA","permit_date":"2006-06-29"}
+{"address":"松本市笹賀3377-21","category":"美容所","district":"笹賀","entity_id":"d253965e765f6db8","name":"市川美容室","permit_date":"1993-02-22"}
+{"address":"松本市笹賀3857-3","category":"美容所","district":"笹賀","entity_id":"d2b55220af9b0927","name":"美容室Hattori","permit_date":"2011-05-09"}
+{"address":"松本市大手1丁目3-23青木ビル2階西室","category":"美容所","district":"大手","entity_id":"d2d3b0a5110614b2","name":"Zoé","permit_date":"2023-03-29"}
+{"address":"松本市宮渕1-2-3","category":"美容所","district":"宮渕","entity_id":"d3afd1f304ab100b","name":"uni hair","permit_date":"2009-04-02"}
+{"address":"松本市蟻ケ崎4-3-48コーポノモトC1階テナント","category":"美容所","district":"蟻ケ崎","entity_id":"d4331884f6dacc44","name":"Hair.Ciel","permit_date":"2025-09-04"}
+{"address":"松本市村井町西2丁目8番48号","category":"美容所","district":"村井町西","entity_id":"d4580002a3c5b70b","name":"HAIR&SPA ROCOCO","permit_date":"2014-06-25"}
+{"address":"松本市島内5307-3 1F","category":"美容所","district":"島内","entity_id":"d47adf0436bd0436","name":"WILLFUL Girl","permit_date":"2020-09-09"}
+{"address":"松本市中央3-6-162F","category":"美容所","district":"中央","entity_id":"d4edc30377d0fb65","name":"AND","permit_date":"2021-03-17"}
+{"address":"松本市里山辺1720-4","category":"美容所","district":"里山辺","entity_id":"d50683981cfa6f09","name":"ゆきビューティーサロン","permit_date":"1997-12-17"}
+{"address":"松本市野溝西3丁目8-1","category":"美容所","district":"野溝西","entity_id":"d5918d08f209d294","name":"FRAM芳川店","permit_date":"2026-09-24"}
+{"address":"松本市中央1-7-25","category":"美容所","district":"中央","entity_id":"d5ba03facc93e159","name":"美容室せんすや","permit_date":"1999-09-22"}
+{"address":"松本市野溝西2-11-34","category":"美容所","district":"野溝西","entity_id":"d609704d399de586","name":"美容室 沙羅","permit_date":"2003-11-28"}
+{"address":"松本市鎌田1-1-2","category":"美容所","district":"鎌田","entity_id":"d6144a408c3bba9b","name":"御髪じゅげむ","permit_date":"1999-03-11"}
+{"address":"松本市鎌田1-2-3","category":"美容所","district":"鎌田","entity_id":"d6b2590a3d7d0b0c","name":"美容室アルファ","permit_date":"1987-04-22"}
+{"address":"松本市野溝木工1-2-7","category":"美容所","district":"野溝木工","entity_id":"d74d3ae0dd21fb25","name":"haLfway","permit_date":"2020-07-28"}
+{"address":"松本市埋橋1-1-12","category":"美容所","district":"埋橋","entity_id":"d879afcb8384723e","name":"PALIER","permit_date":"1983-10-31"}
+{"address":"松本市島内2049-4","category":"美容所","district":"島内","entity_id":"d88f7834271d8ddd","name":"美容室えむ島内店","permit_date":"1988-11-25"}
+{"address":"松本市大手2丁目2-28","category":"美容所","district":"大手","entity_id":"d96f998c8aa8ce11","name":"gram hair works","permit_date":"2021-04-09"}
+{"address":"松本市波田下波田5712-22","category":"美容所","district":"波田下波田","entity_id":"d9822a16a0a1f227","name":"iroiro","permit_date":"2021-04-26"}
+{"address":"松本市中央2-2-32F","category":"美容所","district":"中央","entity_id":"d9d6d75f71ff1b61","name":"rocks BY MAG","permit_date":"2025-04-25"}
+{"address":"松本市寿台2-7-5","category":"美容所","district":"寿台","entity_id":"d9fbee4dd8fe5282","name":"美由起美容室","permit_date":"2007-03-05"}
+{"address":"松本市桐2-5-8","category":"美容所","district":"桐","entity_id":"da1d59ed098efb25","name":"アートスペース ID","permit_date":"1997-06-03"}
+{"address":"松本市笹賀3484-1","category":"美容所","district":"笹賀","entity_id":"da5251665006d1bf","name":"ヘアーデザイン ラプス","permit_date":"2005-05-25"}
+{"address":"松本市新村1054-1","category":"美容所","district":"新村","entity_id":"db206ee8d9febf7b","name":"PEAK Hair & Life","permit_date":"2025-01-24"}
+{"address":"松本市笹部2-11-7","category":"美容所","district":"笹部","entity_id":"db2b96a501dc9045","name":"髪花工房","permit_date":"1998-07-16"}
+{"address":"松本市旭1-1-28","category":"美容所","district":"旭","entity_id":"dbe4e45622a6b5d1","name":"ステップワン美容室","permit_date":"1981-04-25"}
+{"address":"松本市井川城2-3-19-2","category":"美容所","district":"井川城","entity_id":"dbf0f46285f5d201","name":"GLASS","permit_date":"2014-04-14"}
+{"address":"松本市石芝3-7-10石芝アーバンライフ1F","category":"美容所","district":"石芝","entity_id":"dc0f6ff8c546015a","name":"cu-ra Hair Design","permit_date":"2018-01-29"}
+{"address":"松本市清水1-9-24","category":"美容所","district":"清水","entity_id":"dc7777d42b9df038","name":"KelA","permit_date":"2024-02-01"}
+{"address":"松本市庄内3-12-5","category":"美容所","district":"庄内","entity_id":"dc8a5fefcb6ca2fa","name":"美容室 SUAVE","permit_date":"2017-08-29"}
+{"address":"松本市里山辺3839-4アーベイン美里103","category":"美容所","district":"里山辺","entity_id":"dcb02589add7aca0","name":"Beauty Salon May","permit_date":"2025-11-05"}
+{"address":"松本市筑摩1-18-16","category":"美容所","district":"筑摩","entity_id":"dcd750a558e79112","name":"ヘアーサロン シェノン","permit_date":"2025-12-15"}
+{"address":"松本市今井3579","category":"美容所","district":"今井","entity_id":"dcd86a7ab018bbc4","name":"美容室チャッピ","permit_date":"2006-05-10"}
+{"address":"松本市大手2-8-1","category":"美容所","district":"大手","entity_id":"dcdf92ea483d5982","name":"REBYS","permit_date":"2017-09-15"}
+{"address":"松本市元町1-1-31","category":"美容所","district":"元町","entity_id":"dce709a5036166df","name":"オーデサロン ラ・ペーニュ","permit_date":"1996-11-07"}
+{"address":"松本市島内4611-1","category":"美容所","district":"島内","entity_id":"dd25c6a0972ff58c","name":"NOBITA HAIR","permit_date":"2022-01-26"}
+{"address":"松本市北深志1-5-7","category":"美容所","district":"北深志","entity_id":"dd2f91659573b1e1","name":"salon N","permit_date":"2025-03-05"}
+{"address":"松本市野溝木工1丁目7-29","category":"美容所","district":"野溝木工","entity_id":"dd55ff1390c1b54a","name":"AMULET TOTAL BEAUTY SALON","permit_date":"2022-01-11"}
+{"address":"松本市筑摩1-6-13アクシス21 2F 202","category":"美容所","district":"筑摩","entity_id":"ddf52db36273626c","name":"BENIHI","permit_date":"2026-02-20"}
+{"address":"松本市波田8659-2","category":"美容所","district":"波田","entity_id":"de7ba7047b7df624","name":"みはる美容室","permit_date":"1982-03-18"}
+{"address":"松本市中央1-12-7ワタナベビル1階1F号室","category":"美容所","district":"中央","entity_id":"de882d9b01047efc","name":"carrefour Noa松本店","permit_date":"2024-10-31"}
+{"address":"松本市南原1丁目20番16号","category":"美容所","district":"南原","entity_id":"deb0fdd1a753b502","name":"カミイターヤ","permit_date":"2014-08-13"}
+{"address":"松本市中央2-6-1望月地所本町第一ビル 2階","category":"美容所","district":"中央","entity_id":"df6f50aade4e8425","name":"wavy","permit_date":"2022-04-09"}
+{"address":"松本市村井町南2-21-45","category":"美容所","district":"村井町南","entity_id":"df89ad1f42a945ba","name":"美容プラーナ イオンタウン松本村井店","permit_date":"2022-12-08"}
+{"address":"松本市芳野13-26ドゥ・ラシュレ1F","category":"美容所","district":"芳野","entity_id":"dfe43d5cf774de72","name":"Total Beauty Salon USAGI","permit_date":"2025-05-15"}
+{"address":"松本市中央2-9-22","category":"美容所","district":"中央","entity_id":"e014b7e5a166450b","name":"サナエ美容室","permit_date":"1977-05-06"}
+{"address":"松本市浅間温泉3-27-10","category":"美容所","district":"浅間温泉","entity_id":"e06df6952d6b395d","name":"ロベリヤ美容室","permit_date":"1969-06-07"}
+{"address":"松本市波田9877","category":"美容所","district":"波田","entity_id":"e07ca1bfb000f973","name":"美容室花手毬","permit_date":"1997-05-09"}
+{"address":"松本市大村327","category":"美容所","district":"大村","entity_id":"e0c04c5454df995d","name":"美容室オハラ","permit_date":"2003-10-28"}
+{"address":"松本市惣社498-6","category":"美容所","district":"惣社","entity_id":"e1249f6b8aace42f","name":"美容室Meister","permit_date":"2006-10-30"}
+{"address":"松本市出川2-3-1","category":"美容所","district":"出川","entity_id":"e1a87da80be63523","name":"ヘアーサロン・エムツー","permit_date":"2021-12-01"}
+{"address":"松本市中央1-17-20","category":"美容所","district":"中央","entity_id":"e1f8df8fbcc6a1a3","name":"ザ・ニューライン","permit_date":"2012-09-25"}
+{"address":"松本市埋橋2-4-16","category":"美容所","district":"埋橋","entity_id":"e365ce21aa133ad2","name":"eyelash salon emily","permit_date":"2019-07-22"}
+{"address":"松本市中央1-20-21","category":"美容所","district":"中央","entity_id":"e3ca1730bcc15a8a","name":"otto","permit_date":"2002-07-05"}
+{"address":"松本市南松本2-1-20有井ビル2階","category":"美容所","district":"南松本","entity_id":"e4076061647f4387","name":"ロレインブロウ松本店","permit_date":"2026-04-17"}
+{"address":"松本市深志二丁目3-18","category":"美容所","district":"深志二","entity_id":"e45f94eb31bae03b","name":"Hail","permit_date":"2017-06-15"}
+{"address":"松本市新村872-3","category":"美容所","district":"新村","entity_id":"e51d20dbb3265ee6","name":"スズキ美容院","permit_date":"2011-04-28"}
+{"address":"松本市城西2-1-4 門屋ビル1階1号","category":"美容所","district":"城西","entity_id":"e52eae35e43a2bb9","name":"Jubilee","permit_date":"2016-04-05"}
+{"address":"長野市高田563-4","category":"美容所","district":"","entity_id":"e5509eca87e6c8aa","name":"どこでも美容室","permit_date":"2022-10-04"}
+{"address":"松本市梓川倭710-3","category":"美容所","district":"梓川倭","entity_id":"e59c114a2f7d0a5b","name":"famiesta","permit_date":"2016-07-20"}
+{"address":"松本市清水1-8-12川上ビル1F","category":"美容所","district":"清水","entity_id":"e5d000c947aa5b41","name":"botan hair","permit_date":"2003-08-21"}
+{"address":"松本市蟻ケ崎1-7-22","category":"美容所","district":"蟻ケ崎","entity_id":"e6417cb21ec0767e","name":"サクラ美容室","permit_date":"2008-12-12"}
+{"address":"松本市桐2-6-20","category":"美容所","district":"桐","entity_id":"e64a09396ceb904c","name":"中原美容室","permit_date":"1989-11-07"}
+{"address":"松本市南原2丁目18番1号","category":"美容所","district":"南原","entity_id":"e6607429180baba1","name":"Bai yi 美容室","permit_date":"2020-10-08"}
+{"address":"松本市双葉3-1","category":"美容所","district":"双葉","entity_id":"e675f2b6691cbe4c","name":"tips","permit_date":"2009-09-03"}
+{"address":"松本市美須々8-7","category":"美容所","district":"美須々","entity_id":"e7e9c89f122addca","name":"みよこ美容室","permit_date":"1978-05-26"}
+{"address":"松本市県1-8-2","category":"美容所","district":"県","entity_id":"e82b9c9e0e604c87","name":"ALO hair","permit_date":"2012-02-15"}
+{"address":"松本市旭1-1-20和泉町伍蔵 蔵4","category":"美容所","district":"旭","entity_id":"e8aac14fc213234f","name":"kiki. head spa salon","permit_date":"2022-03-18"}
+{"address":"松本市桐2-2-36","category":"美容所","district":"桐","entity_id":"e8eaba2ab8b9c18c","name":"美容室とんがり帽子","permit_date":"1995-10-02"}
+{"address":"松本市筑摩1-28-51F","category":"美容所","district":"筑摩","entity_id":"e8f7fb3ad64b9b2b","name":"SOYON hair salon","permit_date":"2021-05-15"}
+{"address":"松本市村井町北2-15-1","category":"美容所","district":"村井町北","entity_id":"e9f99cea0b12471e","name":"Agu hair o'alls","permit_date":"2020-03-31"}
+{"address":"松本市小屋北2丁目24番1号","category":"美容所","district":"小屋北","entity_id":"ea03207b9d439e33","name":"エステ&ネイル 輝 南松本店","permit_date":"2021-03-03"}
+{"address":"松本市笹賀7522","category":"美容所","district":"笹賀","entity_id":"ea6fdda8ebc3c01f","name":"Fortuna","permit_date":"2008-03-06"}
+{"address":"松本市中央1-5-11","category":"美容所","district":"中央","entity_id":"ea8f263234ca97fd","name":"パリ-美容室","permit_date":"1982-11-25"}
+{"address":"松本市筑摩1-16-1","category":"美容所","district":"筑摩","entity_id":"ebb6a7b801552c07","name":"パパドゥ 松本店","permit_date":"2009-03-27"}
+{"address":"松本市高宮東1-22","category":"美容所","district":"高宮東","entity_id":"ebdc48da578dce31","name":"美容プラージュ松本高宮店","permit_date":"2000-11-27"}
+{"address":"松本市村井町南2丁目21-45","category":"美容所","district":"村井町南","entity_id":"ec1d0752caed8262","name":"tres","permit_date":"2023-03-29"}
+{"address":"松本市中央4-9-51イオンモール晴庭2F","category":"美容所","district":"中央","entity_id":"ec267aa064aa39e1","name":"Total Beauty Salon Be...松本店","permit_date":"2019-09-07"}
+{"address":"松本市波田下島9971-10","category":"美容所","district":"波田下島","entity_id":"ec521b788ca9a842","name":"HECTO","permit_date":"2023-02-24"}
+{"address":"松本市島立690","category":"美容所","district":"島立","entity_id":"ecd9bf5ec36a8a7d","name":"Ray Franca","permit_date":"2026-09-18"}
+{"address":"松本市島立634-4","category":"美容所","district":"島立","entity_id":"ece5da05d03e0dfd","name":"ビュ-ティサロンみずさわ","permit_date":"1985-08-07"}
+{"address":"松本市大手3-5-132F","category":"美容所","district":"大手","entity_id":"ed5c45a3891d48b6","name":"松本着物レンタル「花こみち」","permit_date":"2022-01-29"}
+{"address":"松本市市場3-2","category":"美容所","district":"市場","entity_id":"edca5b3eb406d52d","name":"PAL","permit_date":"2024-06-21"}
+{"address":"松本市神林368-2","category":"美容所","district":"神林","entity_id":"ee0331c0c33233a5","name":"美容室サワ","permit_date":"2014-05-21"}
+{"address":"松本市大手2-7-16滝沢ビル2F","category":"美容所","district":"大手","entity_id":"ee5ec428251512ac","name":"B+","permit_date":"2026-07-08"}
+{"address":"松本市征矢野1-2-17","category":"美容所","district":"征矢野","entity_id":"ee8d95d471673df4","name":"espace","permit_date":"2013-10-15"}
+{"address":"松本市城東1-5-11山田ビル102","category":"美容所","district":"城東","entity_id":"eef8ab25a655c71c","name":"ヘアーサロン ミント","permit_date":"2020-05-21"}
+{"address":"松本市村井町南2-21-60イオンタウン松本村井店内","category":"美容所","district":"村井町南","entity_id":"ef1525ec939bc53b","name":"Lille by RAPPORT HAIR","permit_date":"2024-10-31"}
+{"address":"松本市笹賀5505-6","category":"美容所","district":"笹賀","entity_id":"ef3bde5a2cf9b8bc","name":"ニューク","permit_date":"1994-02-18"}
+{"address":"松本市宮田10-3","category":"美容所","district":"宮田","entity_id":"f0f6f5d5d8176ec2","name":"oud. HAIR SALON","permit_date":"2024-07-30"}
+{"address":"松本市笹賀1350-4","category":"美容所","district":"笹賀","entity_id":"f121dc22ef71e636","name":"ふじ美容室","permit_date":"1981-05-13"}
+{"address":"松本市桐2-5-12M1ビル1B","category":"美容所","district":"桐","entity_id":"f12c58a5b862ac9e","name":"H’S Hair Lounge","permit_date":"2022-08-26"}
+{"address":"松本市本庄2-1-21","category":"美容所","district":"本庄","entity_id":"f1b244f7403d5420","name":"カワフネ美容室","permit_date":"1978-06-05"}
+{"address":"松本市庄内2-6-14-3","category":"美容所","district":"庄内","entity_id":"f300e2839306ee53","name":"lala","permit_date":"2022-08-26"}
+{"address":"松本市元町1-7-2","category":"美容所","district":"元町","entity_id":"f3de90689ca02214","name":"本郷美容室","permit_date":"1993-09-09"}
+{"address":"松本市松原35-9","category":"美容所","district":"松原","entity_id":"f41c8b3f70d27ada","name":"EN...factory","permit_date":"2017-10-01"}
+{"address":"松本市島内3656-2","category":"美容所","district":"島内","entity_id":"f512905aab8bf5ad","name":"Hair Salon Sarah","permit_date":"2025-04-11"}
+{"address":"松本市桐2-1-1ニュー上田ハイツ 1階","category":"美容所","district":"桐","entity_id":"f58e55e97b5141a4","name":"Rumoa","permit_date":"2025-12-05"}
+{"address":"松本市神林3925-9","category":"美容所","district":"神林","entity_id":"f5bec7919db3de78","name":"Hot Spring","permit_date":"2006-11-27"}
+{"address":"松本市中央2丁目3-25Fビル2F","category":"美容所","district":"中央","entity_id":"f63d43e2fc6b0180","name":"Agu hair six","permit_date":"2020-07-05"}
+{"address":"松本市波田9956-2","category":"美容所","district":"波田","entity_id":"f64f9223285819cb","name":"すずらん美容室","permit_date":"1996-12-06"}
+{"address":"松本市井川城2-5-7","category":"美容所","district":"井川城","entity_id":"f749ae6cc37cabe7","name":"アールワンヘアクリニック","permit_date":"1993-02-24"}
+{"address":"松本市梓川倭1301-2 2F","category":"美容所","district":"梓川倭","entity_id":"f847c4c6f9f2de6d","name":"HARO","permit_date":"2026-07-01"}
+{"address":"松本市大村438-17","category":"美容所","district":"大村","entity_id":"f848f09f3160fdab","name":"美容室キュ-ピ-","permit_date":"1981-12-04"}
+{"address":"松本市野溝東2-2-20-1","category":"美容所","district":"野溝東","entity_id":"f8726dd96fe5b192","name":"mofu","permit_date":"2024-03-26"}
+{"address":"松本市女鳥羽3-4-30","category":"美容所","district":"女鳥羽","entity_id":"f8f0543d36803188","name":"美容室マリオット","permit_date":"2006-05-24"}
+{"address":"松本市松原19-18","category":"美容所","district":"松原","entity_id":"f9093efa34c2af21","name":"美容室ビビ","permit_date":"1985-09-18"}
+{"address":"松本市高宮北7-11","category":"美容所","district":"高宮北","entity_id":"f913407b25cb2d7c","name":"Hair office ALICE","permit_date":"1997-03-04"}
+{"address":"松本市波田3894","category":"美容所","district":"波田","entity_id":"f926f8bbf7666911","name":"Tulsi","permit_date":"2020-03-07"}
+{"address":"松本市蟻ケ崎6-5-13","category":"美容所","district":"蟻ケ崎","entity_id":"f9b43abb1291924b","name":"アート美容室","permit_date":"1985-11-09"}
+{"address":"松本市筑摩1-30-16","category":"美容所","district":"筑摩","entity_id":"fabea0e44b8dce9f","name":"HAIR&MAKE EARTH","permit_date":"2012-01-19"}
+{"address":"松本市県2-14-7","category":"美容所","district":"県","entity_id":"fb238dc2b0af1fd1","name":"ルビー美容室","permit_date":"2004-05-06"}
+{"address":"松本市村井町南1-30-20","category":"美容所","district":"村井町南","entity_id":"fc16310c7128b361","name":"美容室かぐら","permit_date":"2007-11-19"}
+{"address":"松本市大村376-1","category":"美容所","district":"大村","entity_id":"fcdc52324e54fc48","name":"増田理美容室","permit_date":"1986-01-21"}
+{"address":"松本市波田5712-278","category":"美容所","district":"波田","entity_id":"fd1ea426da455e7f","name":"美容室ドレミ・ふぁ","permit_date":"2000-10-06"}
+{"address":"松本市大字寿豊丘995-8","category":"美容所","district":"寿豊丘","entity_id":"fe2f0414f93449a2","name":"off SHORE 松本","permit_date":"2022-07-14"}
+{"address":"松本市村井町南4-3-37-2","category":"美容所","district":"村井町南","entity_id":"fe5d4673c53b7676","name":"Rapport","permit_date":"2026-03-30"}
+{"address":"松本市桐3-1-15","category":"美容所","district":"桐","entity_id":"ffd5b246476e8ce4","name":"ビューティーサロン啓湖","permit_date":"1989-10-13"}

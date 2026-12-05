@@ -17,13 +17,13 @@
 | source | ファイル数 |
 |---|---|
 | `houjin` | 2 |
-| `food_permit` | 1 |
-| `hotel` | 1 |
-| `barber` | 1 |
-| `beauty` | 1 |
-| `public_bath` | 1 |
-| `cleaning` | 1 |
-| `hall` | 1 |
+| `food_permit` | 2 |
+| `hotel` | 2 |
+| `barber` | 2 |
+| `beauty` | 2 |
+| `public_bath` | 2 |
+| `cleaning` | 2 |
+| `hall` | 2 |
 | `animal_business` | 1 |
 | `population` | 2 |
 | `bus_stop` | 1 |

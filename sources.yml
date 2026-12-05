@@ -113,6 +113,40 @@ bus_stop / bus_route:
     - 安曇野市のフィードは gtfs-data.jp になかった(2026-12-05).
     - GTFSデータリポジトリ自体の利用規約は未確認(データは各フィードのライセンスに従う).
 
+ifas_food:
+  name: 厚生労働省 食品衛生申請等システム オープンデータ(食品等営業許可・届出一覧). 松本市(20202)の食品営業許可
+  url: https://i2fas.mhlw.go.jp/faspub/_link.do
+  method: https://i2fas.mhlw.go.jp/faspub/page/opendatadownload.jsp?param=<自治体コード5桁>_food_business_all.csv を GET(UTF-8 BOM付き CSV. 認証なし). 松本市は中核市なので県の食品営業許可(food_permit)に入らず、これで補う. 結果は data/food_permit/20202.ndjson
+  frequency: 週1回(厚労省は毎月15日に前月末時点で作る)
+  muni_filter: 自治体コード(松本市=20202). 市の単位のファイル
+  license: 公共データ利用規約(第1.0版). 出典の記載と、加工したことの明記が条件. 2026-12-06 確認
+  terms: https://i2fas.mhlw.go.jp/termsofuse.htm
+  attribution: "出典: 「食品衛生申請等システム」(厚生労働省)(https://i2fas.mhlw.go.jp/)を加工して作成"
+  notes:
+    - 営業者が公開を希望しないと名称・所在地が空欄になる. 松本市は許可4,155件のうち名称・所在地が出ているのは1,510件(約36%. 飲食店営業は3,422件中1,186件). 画面で「一部」と書く. 割合は manifest の ifas_permits / ifas_named_permits.
+    - 許可だけを入れる(許可(廃業)の行と、届出は入れない. 届出は個人のものが多く、日付の列もない).
+    - 列は許可リスト方式: 名称・営業の種類・所在地・緯度経度・許可番号(安定ID)・許可日・許可開始日・許可満了日だけ. 法人名(法人番号がないと個人の氏名)・法人住所・電話番号・方書・許可条件は捨てる.
+    - 営業の種類の先頭の丸数字(「① 飲食店営業」)は外す. 安定IDは許可番号(数字). 許可番号のない行は 行番号+営業の種類 のハッシュ.
+    - 2021年6月の運用開始より前の許可は入っていない(松本市 LinkData の食品営業許可台帳にある. まだ入れていない).
+    - 同じサイトの「免責事項・著作権」に「営利目的での複製・頒布等、再利用しない」という一文があるが、これは記事・写真・イラストなどの掲載物についての記述で、オープンデータの CSV は PDL1.0 の対象と読んでいる. 営利で使うときは厚労省に確認すること.
+    - 許可日は更新で変わるので、開店日としては使わない(安曇野の県データと同じ).
+
+matsumoto_linkdata:
+  name: 松本市 生活衛生施設(旅館業・理容所・美容所・公衆浴場・クリーニング所・興行場). LinkData
+  url: https://linkdata.org/work/rdf1s8757i
+  method: https://linkdata.org/download/rdf1s8757i/link/matsumoto_{barber,beauty,hotel,bath,cleaning,hall}.txt(先頭が # 行のタブ区切り. #property の行が列名). 結果は data/{barber,beauty,hotel,public_bath,cleaning,hall}/20202.ndjson
+  frequency: 週1回確認(松本市は不定期に更新)
+  muni_filter: 松本市のファイル
+  license: 松本市のオープンデータサイトは CC BY 4.0(https://www.city.matsumoto.nagano.jp/soshiki/5/4172.html). LinkData のファイルのヘッダーは CC BY 3.0(attribution_name は「松本市 DX推進本部」). 食い違っている. 2026-12-06 確認
+  terms: https://www.city.matsumoto.nagano.jp/soshiki/5/4172.html
+  attribution: "出典: 松本市オープンデータ「生活衛生施設」(松本市 DX推進本部)(https://linkdata.org/work/rdf1s8757i)を加工して作成. ライセンス: クリエイティブ・コモンズ・ライセンス表示4.0国際(https://creativecommons.org/licenses/by/4.0/deed.ja)"
+  notes:
+    - 営業者の列(個人名のことがある)・郵便番号・許可番号・検査確認番号は捨てる. 名称・種別・所在地・許可日(理容・美容・クリーニングは検査確認日)だけ残す.
+    - 許可番号がないものがあるので、所在地+種別+日付から安定IDを作る(安曇野の県データと同じ).
+    - LinkData は応答が遅く、接続が切れることがある. 取れなかった・列が想定と違う・0件のときは何も変えない(次回に再試行).
+    - 最新版だけが公開される. 取り逃すと過去分は残らない.
+    - 2021年5月以前の食品営業許可台帳(https://linkdata.org/work/rdf1s8748i. 約450行)は、まだ入れていない.
+
 iryo:
   name: 厚生労働省 医療情報ネットのオープンデータ(病院・診療所・歯科診療所の施設票)
   url: https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryou/newpage_43373.html
