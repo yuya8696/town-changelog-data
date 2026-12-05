@@ -1,0 +1,182 @@
+# 取得元の一覧. 出典表記はここを正とし、README と DATA_LICENSE.md に反映する.
+houjin:
+  name: 国税庁 法人番号公表サイト(全件データ・差分データ)
+  url: https://www.houjin-bangou.nta.go.jp/download/
+  method: 公表サイトのダウンロード(フォーム POST). 全件=初回ベースライン, 差分=平日毎日(過去40日分)
+  frequency: 平日 1日1回
+  muni_filter: prefectureCode + cityCode = 全国地方公共団体コード5桁(チェックデジットなし)
+  license: 公共データ利用規約(第1.0版) / CC BY 4.0 互換
+  terms: https://www.houjin-bangou.nta.go.jp/riyokiyaku/index.html
+  attribution: "国税庁法人番号公表サイト(国税庁)(https://www.houjin-bangou.nta.go.jp/)を加工して作成"
+  notes:
+    - 登記上の本店所在地が基準. 支店・個人事業主は含まれない.
+    - Web-API(アプリケーションID が必要)ではなく、ダウンロードファイルを使っている.
+    - サイト利用規約(2026-12-05 確認)は公共データ利用規約1.0準拠. 自動取得を禁じる条項は見当たらなかったが、取得は1日1回・間隔を空けて行う.
+
+food_permit:
+  name: 長野県 食品営業許可施設一覧
+  url: https://www.pref.nagano.lg.jp/shokusei/kenko/shokuhin/seikatsu/opendata.html
+  method: CSV ダウンロード. ファイル名にデータ作成日が入るので公開ページからリンクを探す
+  frequency: 公開は月次〜四半期(2026-12 時点の最新は 2026-09-30 時点). 週1回確認
+  muni_filter: 営業所所在地1 の先頭の市町村名
+  license: CC BY 4.0(長野県オープンデータ利用規約. 2026-12-05 確認)
+  terms: https://www.pref.nagano.lg.jp/dx-promo/kensei/tokei/johoka/opendata/documents/riyoukiyaku.pdf
+  attribution: "このデータベースは、以下の著作物を改変して利用しています。食品営業許可施設一覧・旅館業施設一覧・理容所一覧・美容所一覧、長野県、クリエイティブ・コモンズ・ライセンス表示4.0国際"
+  notes:
+    - 最新版しか公開されていない. 取っておかないと過去分は残らない.
+    - 中核市の松本市・長野市は含まれない.
+    - 営業者の氏名の列はない. 列は許可リスト方式で絞っている.
+
+hotel:
+  name: 長野県 旅館業施設一覧
+  url: https://www.pref.nagano.lg.jp/shokusei/kenko/shokuhin/seikatsu/opendata.html
+  frequency: 週1回確認
+  license: food_permit と同じ
+  attribution: "このデータベースは、以下の著作物を改変して利用しています。旅館業施設一覧、長野県、クリエイティブ・コモンズ・ライセンス表示4.0国際(https://creativecommons.org/licenses/by/4.0/deed.ja)"
+  notes:
+    - 許可番号がないので、所在地＋種別＋許可日から安定IDを作っている.
+
+barber:
+  name: 長野県 理容所一覧
+  url: https://www.pref.nagano.lg.jp/shokusei/kenko/shokuhin/seikatsu/opendata.html
+  frequency: 週1回確認
+  license: food_permit と同じ
+  attribution: "このデータベースは、以下の著作物を改変して利用しています。理容所一覧、長野県、クリエイティブ・コモンズ・ライセンス表示4.0国際(https://creativecommons.org/licenses/by/4.0/deed.ja)"
+
+beauty:
+  name: 長野県 美容所一覧
+  url: https://www.pref.nagano.lg.jp/shokusei/kenko/shokuhin/seikatsu/opendata.html
+  frequency: 週1回確認
+  license: food_permit と同じ
+  attribution: "このデータベースは、以下の著作物を改変して利用しています。美容所一覧、長野県、クリエイティブ・コモンズ・ライセンス表示4.0国際(https://creativecommons.org/licenses/by/4.0/deed.ja)"
+
+public_bath:
+  name: 長野県 公衆浴場一覧
+  url: https://www.pref.nagano.lg.jp/shokusei/kenko/shokuhin/seikatsu/opendata.html
+  method: CSV(YYYYMMDDpublic-bath.csv)
+  frequency: 週1回確認
+  muni_filter: 施設市区町村名称
+  license: food_permit と同じ
+  attribution: "このデータベースは、以下の著作物を改変して利用しています。公衆浴場一覧、長野県、クリエイティブ・コモンズ・ライセンス表示4.0国際(https://creativecommons.org/licenses/by/4.0/deed.ja)"
+  notes:
+    - 許可番号がないので、所在地＋営業の種類＋許可日から安定IDを作っている.
+
+cleaning:
+  name: 長野県 クリーニング所一覧
+  url: https://www.pref.nagano.lg.jp/shokusei/kenko/shokuhin/seikatsu/opendata.html
+  method: CSV(YYYYMMDDcleaning.csv)
+  frequency: 週1回確認
+  muni_filter: 施設市区町村名称
+  license: food_permit と同じ
+  attribution: "このデータベースは、以下の著作物を改変して利用しています。クリーニング所一覧、長野県、クリエイティブ・コモンズ・ライセンス表示4.0国際(https://creativecommons.org/licenses/by/4.0/deed.ja)"
+  notes:
+    - 施設所在地1 の列名が空欄になっている(列名が空の列を所在地として読む).
+    - 所在地＋業務種別＋検査確認日が同じ別の施設があるので、そのときだけ名称を足してIDを分ける.
+
+hall:
+  name: 長野県 興行場一覧
+  url: https://www.pref.nagano.lg.jp/shokusei/kenko/shokuhin/seikatsu/opendata.html
+  method: CSV(YYYYMMDDholl.csv. ファイル名の綴りは holl)
+  frequency: 週1回確認
+  muni_filter: 施設市区町村名称
+  license: food_permit と同じ
+  attribution: "このデータベースは、以下の著作物を改変して利用しています。興行場一覧、長野県、クリエイティブ・コモンズ・ライセンス表示4.0国際(https://creativecommons.org/licenses/by/4.0/deed.ja)"
+
+animal_business:
+  name: 長野県 第一種動物取扱業者一覧
+  url: https://www.pref.nagano.lg.jp/shokusei/kenko/shokuhin/seikatsu/opendata.html
+  method: CSV(YYMMDDdobutsu.csv. データ作成日の列がないので、時点はファイル名の日付を使う)
+  frequency: 週1回確認
+  muni_filter: 事業所所在地 の先頭の市町村名
+  license: food_permit と同じ
+  attribution: "このデータベースは、以下の著作物を改変して利用しています。第一種動物取扱業者一覧、長野県、クリエイティブ・コモンズ・ライセンス表示4.0国際(https://creativecommons.org/licenses/by/4.0/deed.ja)"
+  notes:
+    - 自宅で営む個人(ブリーダーなど)が多く、事業所名称が個人の氏名のことがある. 名称は保存しない.
+    - 所在地は地区(大字)までに丸めて保存する(番地は保存しない).
+    - 安定IDは登録番号. 名称がなく所在地も粗いので、「閉鎖→新規」を許可の更新として相殺しない.
+
+bus_stop / bus_route:
+  name: GTFS-JP(バスの路線・時刻表)を停留所・路線ごとの便数に要約したもの
+  url: https://gtfs-data.jp/
+  method: >-
+    https://api.gtfs-data.jp/v2/files?pref=20 の一覧から、市町村ごとの事業者(gtfs.FEEDS)の各フィードの最新版 zip を取り、
+    停留所ごと・路線ごとの便数(平日・土曜・日曜)などに要約する. 時刻表そのものは保存しない.
+  frequency: 週1回確認(フィードの更新はダイヤ改正ごと)
+  muni_filter: 事業者(organization_id). 20202 = matsumotocity(松本駅・バスターミナル発着バス、地域連携バス)
+  license: 各フィードのライセンス(松本市の2フィードは CC BY 4.0. manifest の feeds.*.license に記録)
+  attribution: "このデータベースは、以下の著作物を改変して利用しています。松本駅・バスターミナル発着バス・地域連携バス(GTFS-JP)、松本市、クリエイティブ・コモンズ・ライセンス表示4.0国際(https://creativecommons.org/licenses/by/4.0/deed.ja)"
+  notes:
+    - 代表日は、有効期間内の水曜・土曜・日曜それぞれで最も多い運行パターン(service_id の組). 祝日や年末年始の臨時ダイヤは除ける.
+    - 便数はサービスの量(供給)で、利用者数ではない.
+    - 停留所の ID は上り・下りのポールごと. 名前が同じでも別の停留所として扱う.
+    - 市の外にある停留所も含む(路線単位で取っているため). 停留所には地区(district)を付けていない.
+    - 安曇野市のフィードは gtfs-data.jp になかった(2026-12-05).
+    - GTFSデータリポジトリ自体の利用規約は未確認(データは各フィードのライセンスに従う).
+
+station_ridership:
+  name: 国土数値情報 駅別乗降客数データ(S12)
+  url: https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-S12-2024.html
+  method: 一覧ページから最新の版(S12-NN)を探し、https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-NN/S12-NN_GML.zip の UTF-8 の GeoJSON を読む
+  frequency: 年1回の更新(2026年4月に2024年度版). 週1回確認し、取得済みの版はスキップ
+  muni_filter: 市町村コードの列がないので、駅を市に割り当てる表(ridership.STATIONS)を持つ. 国土地理院の逆ジオコーダで確認. 表にない周辺の駅は実行結果の unmapped_nearby に出る
+  license: CC BY 4.0 (使用許諾条件. 2026-12-05 確認)
+  attribution: "「国土数値情報(駅別乗降客数データ)」(国土交通省)を加工して作成"
+  notes:
+    - 1日あたりの乗降客数(乗車＋降車). 元の資料は1年前の統計で、公開は年度末から1年あまり遅れる.
+    - 1ファイルに2011年度からの全年度が入っている. 年度ごとの値は y2011, y2012, ... の列.
+    - JR の小さな駅は2021・2022・2024年度が欠ける(非公開). 値がない年度は列を作らない.
+    - 同じ駅の他の年度の中央値の5倍を超える値は誤りとみなして捨てる(アルピコ交通「松本」駅の2018年度が JR 松本駅と同じ37,177).
+    - 安曇野市の乗車人員(JR小駅)は市の統計資料にもあるが、そちらは無断転載不可のため使っていない.
+
+rss:
+  name: 市の新着情報 RSS(安曇野市・松本市)
+  url:
+    "20220": https://www.city.azumino.nagano.jp/rss/10/list1.xml
+    "20202": https://www.city.matsumoto.nagano.jp/rss/10/list1.xml
+  frequency: 平日 1日1回
+  license: 各市の著作権・免責事項(2026-12-05 確認). 掲載情報の権利は市に帰属し、私的使用・引用以外の複製・転載は不可. リンクは原則自由
+  terms:
+    "20220": https://www.city.azumino.nagano.jp/site/userguide/exclusion.html
+    "20202": https://www.city.matsumoto.nagano.jp/site/userguide/58387.html
+  notes:
+    - 本文・画像は保存しない. タイトル・URL・日付のみを保存し、表示するときは市のページへリンクする.
+    - 安曇野市はリンクした場合にリンク元URLの連絡を求めている. サイトを公開するときは連絡する.
+    - 公開サイトでタイトルを一覧表示するのは「引用」の範囲にとどめる(出典を明示し、主従関係を守る).
+  attribution: "出典: 安曇野市・松本市 公式ウェブサイト"
+
+population:
+  name: 長野県 毎月人口異動調査(市町村別人口と世帯数及び人口動態)
+  url: https://tokei.pref.nagano.lg.jp/statist_list/1882.html
+  method: 一覧の AJAX(search_tokei_list)で月別ページを探し、各月の Excel(xlsx / 2019年2月分までは xls)を読む
+  frequency: 毎月公表. 週1回確認
+  muni_filter: シートの市町村名
+  license: CC BY 4.0(統計ステーションながの 利用規約. 2026-12-05 確認)
+  terms: https://tokei.pref.nagano.lg.jp/terms-service
+  attribution: "このデータベースは、以下の著作物を改変して利用しています。毎月人口異動調査、長野県、クリエイティブ・コモンズ・ライセンス表示4.0国際"
+  notes:
+    - X月分の表 = X月1日現在の人口 + 前月中の出生・死亡・転入・転出.
+    - 2017年9月分から取得できた(それより前は一覧に出てこない).
+
+geo:
+  name: 国土交通省 位置参照情報(街区レベル・大字町丁目レベル)
+  url: https://nlftp.mlit.go.jp/isj/
+  method: scripts/make_isj.py で長野県分をダウンロードし、対象市町村の地番・街区と大字の代表点だけを meta/geo/isj_<muni>.json に保存. 住所の照合は town_changelog/isj.py(外部への問い合わせはしない)
+  version: 街区レベル 24.0a(2025年), 大字・町丁目レベル 19.0b(2025年)
+  frequency: 年1回程度, 手で更新
+  license: 位置参照情報利用約款(無償. 転載・引用・加工物の提供は出典を明記). 2026-12-05 確認
+  terms: https://nlftp.mlit.go.jp/isj/agreement.html
+  attribution: "「街区レベル位置参照情報」「大字・町丁目レベル位置参照情報」国土交通省(2025年)を加工して作成"
+  notes:
+    - 代表点は地番・街区の位置で、建物の位置ではない.
+    - 地番が見つからないときは同じ大字の近い地番(差30以内)、それもなければ大字の代表点. 大字も分からない住所は地図に出さない.
+    - 以前は国土地理院の住所検索(msearch.gsi.go.jp)を使っていたが、第三者利用の条件が示されていないため 2026-12-05 にやめた(キャッシュも削除).
+
+basemap:
+  name: OpenStreetMap(市の境界・主な川・鉄道・学校・市役所・駅)
+  url: https://www.openstreetmap.org/
+  method: scripts/make_basemap.py で Overpass API から一度だけ取得(定期実行しない)
+  license: ODbL 1.0. 地図表示には © OpenStreetMap contributors を表示する
+  attribution: "© OpenStreetMap contributors"
+  notes:
+    - ほかのデータと混ぜないよう、site では basemap_<muni>.json として別ファイルにしている.
+    - 登録のない学校などは出ない(安曇野市の三郷小・三郷中など).
