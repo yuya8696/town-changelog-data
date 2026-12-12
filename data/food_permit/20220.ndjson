@@ -2,10 +2,9 @@
 {"address":"安曇野市明科七貴10192","category":"飲食店営業","district":"明科 七貴","entity_id":"09112981","name":"スナック喫茶幸","office":"松本","permit_date":"2026-06-30","permit_end":"2032-06-30","permit_start":"2026-07-01"}
 {"address":"安曇野市明科東川手6440","category":"飲食店営業","district":"明科 東川手","entity_id":"09188947","name":"菖風亭","office":"松本","permit_date":"2022-06-30","permit_end":"2028-06-30","permit_start":"2022-07-01"}
 {"address":"安曇野市明科中川手3023-1","category":"食肉販売業","district":"明科 中川手","entity_id":"09191255","name":"(株)久保田屋食品","office":"松本","permit_date":"2022-06-30","permit_end":"2028-06-30","permit_start":"2022-07-01"}
-{"address":"安曇野市","category":"飲食店営業","district":"","entity_id":"09196787","name":"シュタンベルク","office":"松本","permit_date":"2021-10-29","permit_end":"2026-10-31","permit_start":"2021-11-01"}
 {"address":"安曇野市明科中川手2823-1","category":"飲食店営業","district":"明科 中川手","entity_id":"09197907","name":"焼肉「だんちゃん」","office":"松本","permit_date":"2025-06-30","permit_end":"2031-06-30","permit_start":"2025-07-01"}
-{"address":"安曇野市豊科南穂高5567-5","category":"酒類製造業","district":"豊科 南穂高","entity_id":"09207745","name":"(株)あづみアップル","office":"松本","permit_date":"2020-10-30","permit_end":"2026-10-31","permit_start":"2020-11-01"}
-{"address":"安曇野市豊科南穂高5567-5","category":"清涼飲料水製造業","district":"豊科 南穂高","entity_id":"09207752","name":"(株)あづみアップル","office":"松本","permit_date":"2020-10-30","permit_end":"2026-10-31","permit_start":"2020-11-01"}
+{"address":"安曇野市豊科南穂高5567-5","category":"酒類製造業","district":"豊科 南穂高","entity_id":"09207745","name":"(株)あづみアップル","office":"松本","permit_date":"2026-10-30","permit_end":"2032-10-31","permit_start":"2026-11-01"}
+{"address":"安曇野市豊科南穂高5567-5","category":"清涼飲料水製造業","district":"豊科 南穂高","entity_id":"09207752","name":"(株)あづみアップル","office":"松本","permit_date":"2026-10-30","permit_end":"2032-10-31","permit_start":"2026-11-01"}
 {"address":"安曇野市三郷明盛2711-2","category":"飲食店営業","district":"三郷 明盛","entity_id":"09207916","name":"家庭料理 旬","office":"松本","permit_date":"2021-02-26","permit_end":"2027-02-28","permit_start":"2021-03-01"}
 {"address":"安曇野市穂高有明10368-1","category":"飲食店営業","district":"穂高 有明","entity_id":"09208271","name":"ザ・ビッグ穂高店(寿司)","office":"松本","permit_date":"2026-07-31","permit_end":"2032-07-31","permit_start":"2026-08-01"}
 {"address":"安曇野市穂高有明8208-5","category":"アイスクリーム類製造業","district":"穂高 有明","entity_id":"09208808","name":"有限会社北アルプス牧場","office":"松本","permit_date":"2026-07-31","permit_end":"2032-07-31","permit_start":"2026-08-01"}
@@ -92,7 +91,7 @@
 {"address":"安曇野市豊科4932","category":"そうざい製造業","district":"豊科","entity_id":"09248076","name":"(株)マル井","office":"松本","permit_date":"2020-11-30","permit_end":"2026-11-30","permit_start":"2020-12-01"}
 {"address":"安曇野市穂高5959-1","category":"飲食店営業","district":"穂高","entity_id":"09248311","name":"葵","office":"松本","permit_date":"2022-06-30","permit_end":"2027-06-30","permit_start":"2022-07-01"}
 {"address":"安曇野市穂高有明7878-1","category":"乳製品製造業","district":"穂高 有明","entity_id":"09248432","name":"あるかす燻製工房","office":"松本","permit_date":"2022-07-29","permit_end":"2027-07-31","permit_start":"2022-08-01"}
-{"address":"安曇野市豊科南穂高776","category":"魚介類販売業","district":"豊科 南穂高","entity_id":"09248967","name":"株式会社西友 豊科店","office":"松本","permit_date":"2020-10-30","permit_end":"2026-10-31","permit_start":"2020-11-01"}
+{"address":"安曇野市豊科南穂高776","category":"魚介類販売業","district":"豊科 南穂高","entity_id":"09248967","name":"株式会社西友 豊科店","office":"松本","permit_date":"2026-10-30","permit_end":"2032-10-31","permit_start":"2026-11-01"}
 {"address":"安曇野市堀金烏川2166-10","category":"飲食店営業","district":"堀金 烏川","entity_id":"09250892","name":"珈琲工房おみの","office":"松本","permit_date":"2021-01-29","permit_end":"2027-01-31","permit_start":"2021-02-01"}
 {"address":"安曇野市豊科4537","category":"密封包装食品製造業","district":"豊科","entity_id":"09251503","name":"長野県南安曇農業高等学校","office":"松本","permit_date":"2022-11-30","permit_end":"2027-11-30","permit_start":"2022-12-01"}
 {"address":"安曇野市豊科4537","category":"みそ又はしょうゆ製造業","district":"豊科","entity_id":"09251511","name":"長野県南安曇農業高等学校","office":"松本","permit_date":"2022-11-30","permit_end":"2027-11-30","permit_start":"2022-12-01"}
@@ -102,7 +101,6 @@
 {"address":"安曇野市穂高有明3613-45","category":"飲食店営業","district":"穂高 有明","entity_id":"09252306","name":"きこり亭","office":"松本","permit_date":"2026-07-31","permit_end":"2032-07-31","permit_start":"2026-08-01"}
 {"address":"安曇野市豊科2095-1","category":"添加物製造業","district":"豊科","entity_id":"09252338","name":"アサヒグループ食品株式会社 安曇野工場","office":"松本","permit_date":"2020-11-30","permit_end":"2026-11-30","permit_start":"2020-12-01"}
 {"address":"安曇野市穂高有明5280-4","category":"飲食店営業","district":"穂高 有明","entity_id":"09252473","name":"レストラン スタジオーネ","office":"松本","permit_date":"2026-07-31","permit_end":"2032-07-31","permit_start":"2026-08-01"}
-{"address":"安曇野市豊科田沢7038-21","category":"飲食店営業","district":"豊科 田沢","entity_id":"09254403","name":"おやきの店 うしこし","office":"松本","permit_date":"2020-10-30","permit_end":"2026-10-31","permit_start":"2020-11-01"}
 {"address":"安曇野市堀金烏川5142-1","category":"飲食店営業","district":"堀金 烏川","entity_id":"09255149","name":"ベイシアあづみの堀金店","office":"松本","permit_date":"2021-01-29","permit_end":"2027-01-31","permit_start":"2021-02-01"}
 {"address":"安曇野市堀金烏川5142-1","category":"飲食店営業","district":"堀金 烏川","entity_id":"09255156","name":"ベイシアあづみの堀金店","office":"松本","permit_date":"2021-01-29","permit_end":"2027-01-31","permit_start":"2021-02-01"}
 {"address":"安曇野市堀金烏川5142-1","category":"魚介類販売業","district":"堀金 烏川","entity_id":"09255163","name":"ベイシアあづみの堀金店","office":"松本","permit_date":"2021-01-29","permit_end":"2027-01-31","permit_start":"2021-02-01"}
@@ -244,7 +242,7 @@
 {"address":"安曇野市穂高有明1723-1","category":"飲食店営業","district":"穂高 有明","entity_id":"09308670","name":"JAあづみ 有明ホール","office":"松本","permit_date":"2026-07-31","permit_end":"2032-07-31","permit_start":"2026-08-01"}
 {"address":"安曇野市穂高6477","category":"飲食店営業","district":"穂高","entity_id":"09308712","name":"イーストア本郷店","office":"松本","permit_date":"2026-06-30","permit_end":"2032-06-30","permit_start":"2026-07-01"}
 {"address":"安曇野市穂高6477","category":"魚介類販売業","district":"穂高","entity_id":"09308720","name":"イーストア本郷店","office":"松本","permit_date":"2026-06-30","permit_end":"2032-06-30","permit_start":"2026-07-01"}
-{"address":"安曇野市豊科南穂高1102-3","category":"飲食店営業","district":"豊科 南穂高","entity_id":"09308751","name":"ロイヤルホスト 安曇野インター店","office":"松本","permit_date":"2020-10-30","permit_end":"2026-10-31","permit_start":"2020-11-01"}
+{"address":"安曇野市豊科南穂高1102-3","category":"飲食店営業","district":"豊科 南穂高","entity_id":"09308751","name":"ロイヤルホスト安曇野インター店","office":"松本","permit_date":"2026-10-30","permit_end":"2032-10-31","permit_start":"2026-11-01"}
 {"address":"安曇野市三郷小倉6687-7","category":"乳製品製造業","district":"三郷 小倉","entity_id":"09308915","name":"ミルクプラント","office":"松本","permit_date":"2026-02-27","permit_end":"2032-02-29","permit_start":"2026-03-01"}
 {"address":"安曇野市豊科5126-1","category":"菓子製造業","district":"豊科","entity_id":"09309458","name":"社会福祉法人安曇野福祉協会 れんげの家","office":"松本","permit_date":"2020-11-30","permit_end":"2026-11-30","permit_start":"2020-12-01"}
 {"address":"安曇野市堀金烏川4130-4","category":"飲食店営業","district":"堀金 烏川","entity_id":"09309878","name":"チキン.なかた","office":"松本","permit_date":"2021-01-29","permit_end":"2027-01-31","permit_start":"2021-02-01"}
@@ -252,10 +250,9 @@
 {"address":"安曇野市堀金三田707-1","category":"麺類製造業","district":"堀金 三田","entity_id":"09310962","name":"そばの小松屋","office":"松本","permit_date":"2024-01-31","permit_end":"2029-01-31","permit_start":"2024-02-01"}
 {"address":"安曇野市堀金烏川5103-21","category":"飲食店営業","district":"堀金 烏川","entity_id":"09311256","name":"アルプスフーズ","office":"松本","permit_date":"2021-01-29","permit_end":"2027-01-31","permit_start":"2021-02-01"}
 {"address":"安曇野市穂高有明中房7568","category":"飲食店営業","district":"穂高 有明中房","entity_id":"09311306","name":"安曇野市 有明荘","office":"松本","permit_date":"2026-09-30","permit_end":"2032-09-30","permit_start":"2026-10-01"}
-{"address":"安曇野市豊科田沢5081-1","category":"飲食店営業","district":"豊科 田沢","entity_id":"09311861","name":"中華上手","office":"松本","permit_date":"2020-10-30","permit_end":"2026-10-31","permit_start":"2020-11-01"}
 {"address":"安曇野市豊科4287-1","category":"飲食店営業","district":"豊科","entity_id":"09312010","name":"ビッグエコーあづみ野豊科店","office":"松本","permit_date":"2020-11-30","permit_end":"2026-11-30","permit_start":"2020-12-01"}
 {"address":"安曇野市堀金烏川2173-1","category":"飲食店営業","district":"堀金 烏川","entity_id":"09312244","name":"和風ダイニング肴","office":"松本","permit_date":"2023-01-31","permit_end":"2029-01-31","permit_start":"2023-02-01"}
-{"address":"安曇野市豊科南穂高140-1 スワンガーデン安曇野内","category":"飲食店営業","district":"豊科 南穂高","entity_id":"09312582","name":"レストランココス安曇野インター店","office":"松本","permit_date":"2020-10-30","permit_end":"2026-10-31","permit_start":"2020-11-01"}
+{"address":"安曇野市豊科南穂高140-1 スワンガーデン安曇野内","category":"飲食店営業","district":"豊科 南穂高","entity_id":"09312582","name":"ココス 安曇野インター店","office":"松本","permit_date":"2026-10-30","permit_end":"2032-10-31","permit_start":"2026-11-01"}
 {"address":"安曇野市穂高380-2","category":"飲食店営業","district":"穂高","entity_id":"09312590","name":"中華料理 福源","office":"松本","permit_date":"2026-06-30","permit_end":"2032-06-30","permit_start":"2026-07-01"}
 {"address":"安曇野市穂高有明10001-1","category":"飲食店営業","district":"穂高 有明","entity_id":"09312714","name":"お食事処 かわせみ","office":"松本","permit_date":"2026-07-31","permit_end":"2032-07-31","permit_start":"2026-08-01"}
 {"address":"安曇野市穂高有明1701-1","category":"菓子製造業","district":"穂高 有明","entity_id":"09312867","name":"ポム ランベルセ","office":"松本","permit_date":"2026-09-30","permit_end":"2032-09-30","permit_start":"2026-10-01"}
@@ -319,7 +316,7 @@
 {"address":"安曇野市豊科4736 2F","category":"飲食店営業","district":"豊科","entity_id":"09337031","name":"Ma Cheri","office":"松本","permit_date":"2023-11-30","permit_end":"2029-11-30","permit_start":"2023-12-01"}
 {"address":"安曇野市穂高3640","category":"飲食店営業","district":"穂高","entity_id":"09337055","name":"大王わさび農場テイクアウト","office":"松本","permit_date":"2023-06-30","permit_end":"2029-06-30","permit_start":"2023-07-01"}
 {"address":"安曇野市明科東川手3184","category":"飲食店営業","district":"明科 東川手","entity_id":"09337120","name":"かしの樹","office":"松本","permit_date":"2023-06-30","permit_end":"2029-06-30","permit_start":"2023-07-01"}
-{"address":"安曇野市豊科田沢6959-1他","category":"飲食店営業","district":"豊科 田沢","entity_id":"09337767","name":"セブンイレブン 安曇野インター店","office":"松本","permit_date":"2021-10-29","permit_end":"2026-10-31","permit_start":"2021-11-01"}
+{"address":"安曇野市豊科田沢6959-1他","category":"飲食店営業","district":"豊科 田沢","entity_id":"09337767","name":"セブンイレブン 安曇野インター店","office":"松本","permit_date":"2026-10-30","permit_end":"2031-10-31","permit_start":"2026-11-01"}
 {"address":"安曇野市堀金烏川5440-1","category":"飲食店営業","district":"堀金 烏川","entity_id":"09338417","name":"安曇野旬彩 十味","office":"松本","permit_date":"2024-01-31","permit_end":"2030-01-31","permit_start":"2024-02-01"}
 {"address":"安曇野市穂高牧1840-2","category":"飲食店営業","district":"穂高 牧","entity_id":"09338431","name":"穂高悠生寮内(株)魚国総本社","office":"松本","permit_date":"2023-07-31","permit_end":"2029-07-31","permit_start":"2023-08-01"}
 {"address":"安曇野市穂高7557-1","category":"飲食店営業","district":"穂高","entity_id":"09338634","name":"(株)サーキットデザイン内(株)魚国総本社","office":"松本","permit_date":"2023-06-30","permit_end":"2029-06-30","permit_start":"2023-07-01"}
@@ -406,7 +403,7 @@
 {"address":"安曇野市穂高柏原4524-4","category":"密封包装食品製造業","district":"穂高 柏原","entity_id":"09364433","name":"あづみ野菓子工房 彩香","office":"松本","permit_date":"2021-06-30","permit_end":"2028-06-30","permit_start":"2021-07-01"}
 {"address":"安曇野市豊科4149番地","category":"菓子製造業","district":"豊科","entity_id":"09364561","name":"ひめこぶしの家","office":"松本","permit_date":"2025-11-28","permit_end":"2031-11-30","permit_start":"2025-12-01"}
 {"address":"安曇野市豊科4721-2 石田テナントB号","category":"飲食店営業","district":"豊科","entity_id":"09364586","name":"路地ダイニング Hashi","office":"松本","permit_date":"2025-11-28","permit_end":"2031-11-30","permit_start":"2025-12-01"}
-{"address":"安曇野市豊科南穂高4742","category":"飲食店営業","district":"豊科 南穂高","entity_id":"09364764","name":"2cv(2馬力)Cafe","office":"松本","permit_date":"2020-10-30","permit_end":"2026-10-31","permit_start":"2020-11-01"}
+{"address":"安曇野市豊科南穂高4742","category":"飲食店営業","district":"豊科 南穂高","entity_id":"09364764","name":"2cv(2馬力)Cafe","office":"松本","permit_date":"2026-10-30","permit_end":"2032-10-31","permit_start":"2026-11-01"}
 {"address":"安曇野市明科中川手2962-1","category":"飲食店営業","district":"明科 中川手","entity_id":"09364879","name":"セブン-イレブン 明科中川手店","office":"松本","permit_date":"2024-06-28","permit_end":"2029-06-30","permit_start":"2024-07-01"}
 {"address":"安曇野市堀金烏川4973-6","category":"飲食店営業","district":"堀金 烏川","entity_id":"09364911","name":"セブン‐イレブン 堀金烏川店","office":"松本","permit_date":"2024-01-31","permit_end":"2029-01-31","permit_start":"2024-02-01"}
 {"address":"安曇野市穂高4337-2","category":"飲食店営業","district":"穂高","entity_id":"09366620","name":"あづみ野バザール 若松屋","office":"松本","permit_date":"2024-06-28","permit_end":"2029-06-30","permit_start":"2024-07-01"}
@@ -415,24 +412,24 @@
 {"address":"安曇野市穂高有明3293-1","category":"飲食店営業","district":"穂高 有明","entity_id":"09366969","name":"CHILLOUT STYLE COFFEE","office":"松本","permit_date":"2026-07-31","permit_end":"2032-07-31","permit_start":"2026-08-01"}
 {"address":"安曇野市豊科高家5671-1","category":"飲食店営業","district":"豊科 高家","entity_id":"09367665","name":"ダイニング&カフェ YOKOYA","office":"松本","permit_date":"2020-11-30","permit_end":"2026-11-30","permit_start":"2020-12-01"}
 {"address":"安曇野市三郷温6883-5","category":"菓子製造業","district":"三郷 温","entity_id":"09367793","name":"くるみ工房","office":"松本","permit_date":"2026-02-27","permit_end":"2032-02-29","permit_start":"2026-03-01"}
-{"address":"安曇野市豊科南穂高寺所107-4","category":"飲食店営業","district":"豊科 南穂高寺所","entity_id":"09367803","name":"遊食処 御","office":"松本","permit_date":"2020-10-30","permit_end":"2026-10-31","permit_start":"2020-11-01"}
+{"address":"安曇野市豊科南穂高寺所107-4","category":"飲食店営業","district":"豊科 南穂高寺所","entity_id":"09367803","name":"遊食処 御","office":"松本","permit_date":"2026-10-30","permit_end":"2032-10-31","permit_start":"2026-11-01"}
 {"address":"安曇野市穂高北穂高2047番地7","category":"菓子製造業","district":"穂高 北穂高","entity_id":"09367811","name":"株式会社西通りプリン 安曇野工場","office":"松本","permit_date":"2021-07-30","permit_end":"2028-07-31","permit_start":"2021-08-01"}
 {"address":"安曇野市堀金烏川4124-6","category":"飲食店営業","district":"堀金 烏川","entity_id":"09368240","name":"SHOKUDO-CAFE ちゃぶだい","office":"松本","permit_date":"2021-01-29","permit_end":"2027-01-31","permit_start":"2021-02-01"}
 {"address":"安曇野市堀金烏川4874-5","category":"飲食店営業","district":"堀金 烏川","entity_id":"09368435","name":"食事処 百家","office":"松本","permit_date":"2021-01-29","permit_end":"2027-01-31","permit_start":"2021-02-01"}
 {"address":"安曇野市豊科4946-1","category":"飲食店営業","district":"豊科","entity_id":"09368540","name":"おおぼし安曇野店","office":"松本","permit_date":"2020-11-30","permit_end":"2026-11-30","permit_start":"2020-12-01"}
 {"address":"安曇野市豊科4946-1","category":"麺類製造業","district":"豊科","entity_id":"09368557","name":"おおぼし安曇野店","office":"松本","permit_date":"2020-11-30","permit_end":"2026-11-30","permit_start":"2020-12-01"}
-{"address":"安曇野市豊科南穂高353番地9","category":"飲食店営業","district":"豊科 南穂高","entity_id":"09369074","name":"パウゼ安曇野","office":"松本","permit_date":"2020-10-30","permit_end":"2026-10-31","permit_start":"2020-11-01"}
+{"address":"安曇野市豊科南穂高353番地9","category":"飲食店営業","district":"豊科 南穂高","entity_id":"09369074","name":"パウゼ安曇野","office":"松本","permit_date":"2026-10-30","permit_end":"2032-10-31","permit_start":"2026-11-01"}
 {"address":"安曇野市明科中川手6223-1","category":"食肉処理業","district":"明科 中川手","entity_id":"09369471","name":"(有)藤原畜産","office":"松本","permit_date":"2024-06-28","permit_end":"2029-06-30","permit_start":"2024-07-01"}
 {"address":"安曇野市明科東川手606-2 安曇野市明科総合福祉センター内","category":"飲食店営業","district":"明科 東川手","entity_id":"09369495","name":"交流喫茶 うさぎ","office":"松本","permit_date":"2024-06-28","permit_end":"2029-06-30","permit_start":"2024-07-01"}
 {"address":"安曇野市豊科4739 ヒサカB棟101号室","category":"飲食店営業","district":"豊科","entity_id":"09369673","name":"スナック小枝","office":"松本","permit_date":"2020-11-30","permit_end":"2026-11-30","permit_start":"2020-12-01"}
 {"address":"安曇野市堀金烏川2764番地1","category":"飲食店営業","district":"堀金 烏川","entity_id":"09369794","name":"ファミリーマートJAあづみ烏川店","office":"松本","permit_date":"2025-01-31","permit_end":"2030-01-31","permit_start":"2025-02-01"}
-{"address":"安曇野市豊科高家2287-67","category":"菓子製造業","district":"豊科 高家","entity_id":"09369844","name":"有限会社日新堂製菓","office":"松本","permit_date":"2020-10-30","permit_end":"2026-10-31","permit_start":"2020-11-01"}
+{"address":"安曇野市豊科高家2287-67","category":"菓子製造業","district":"豊科 高家","entity_id":"09369844","name":"有限会社日新堂製菓","office":"松本","permit_date":"2026-10-30","permit_end":"2032-10-31","permit_start":"2026-11-01"}
 {"address":"安曇野市豊科4475-1","category":"飲食店営業","district":"豊科","entity_id":"09370518","name":"Dining Bar Sow","office":"松本","permit_date":"2020-11-30","permit_end":"2026-11-30","permit_start":"2020-12-01"}
 {"address":"安曇野市豊科高家1186番地1","category":"そうざい製造業","district":"豊科 高家","entity_id":"09371400","name":"戸田フーズ株式会社 安曇野工場","office":"松本","permit_date":"2021-10-29","permit_end":"2028-10-31","permit_start":"2021-11-01"}
 {"address":"安曇野市穂高7581-1 ハイツ安曇野2-103","category":"飲食店営業","district":"穂高","entity_id":"09371449","name":"珈琲工房AZU","office":"松本","permit_date":"2025-06-30","permit_end":"2030-06-30","permit_start":"2025-07-01"}
-{"address":"安曇野市豊科南穂高6226-1","category":"飲食店営業","district":"豊科 南穂高","entity_id":"09371560","name":"腸詰屋安曇野店","office":"松本","permit_date":"2020-10-30","permit_end":"2026-10-31","permit_start":"2020-11-01"}
+{"address":"安曇野市豊科南穂高6226-1","category":"飲食店営業","district":"豊科 南穂高","entity_id":"09371560","name":"腸詰屋安曇野店","office":"松本","permit_date":"2026-10-30","permit_end":"2032-10-31","permit_start":"2026-11-01"}
 {"address":"安曇野市穂高有明8969-21","category":"飲食店営業","district":"穂高 有明","entity_id":"09371933","name":"ことりカフェ","office":"松本","permit_date":"2021-07-30","permit_end":"2027-07-31","permit_start":"2021-08-01"}
-{"address":"安曇野市豊科南穂高271-14","category":"飲食店営業","district":"豊科 南穂高","entity_id":"09372281","name":"きまぐれ八兵衛","office":"松本","permit_date":"2020-10-30","permit_end":"2026-10-31","permit_start":"2020-11-01"}
+{"address":"安曇野市豊科南穂高271-14","category":"飲食店営業","district":"豊科 南穂高","entity_id":"09372281","name":"きまぐれ八兵衛","office":"松本","permit_date":"2026-10-30","permit_end":"2032-10-31","permit_start":"2026-11-01"}
 {"address":"安曇野市穂高1707-3","category":"飲食店営業","district":"穂高","entity_id":"09372316","name":"和日庵 喜治","office":"松本","permit_date":"2021-06-30","permit_end":"2027-06-30","permit_start":"2021-07-01"}
 {"address":"安曇野市穂高有明8191-3","category":"飲食店営業","district":"穂高 有明","entity_id":"09372355","name":"CAFE 羅山","office":"松本","permit_date":"2021-07-30","permit_end":"2027-07-31","permit_start":"2021-08-01"}
 {"address":"安曇野市堀金烏川5142-1","category":"飲食店営業","district":"堀金 烏川","entity_id":"09372387","name":"ベイシア あづみの堀金店","office":"松本","permit_date":"2025-01-31","permit_end":"2030-01-31","permit_start":"2025-02-01"}
@@ -487,7 +484,7 @@
 {"address":"安曇野市豊科4896番地","category":"飲食店営業","district":"豊科","entity_id":"09383469","name":"MARUKU","office":"松本","permit_date":"2022-11-30","permit_end":"2028-11-30","permit_start":"2022-12-01"}
 {"address":"安曇野市豊科4739-1 ヒサカB棟103","category":"飲食店営業","district":"豊科","entity_id":"09383565","name":"たこ焼 鉄板焼 けいちゃん","office":"松本","permit_date":"2021-11-30","permit_end":"2026-11-30","permit_start":"2021-12-01"}
 {"address":"安曇野市三郷温2716-1","category":"菓子製造業","district":"三郷 温","entity_id":"09383581","name":"ザ・ビック三郷店 ぱんのわ","office":"松本","permit_date":"2023-02-28","permit_end":"2029-02-28","permit_start":"2023-03-01"}
-{"address":"安曇野市豊科南穂高2608-1","category":"飲食店営業","district":"豊科 南穂高","entity_id":"09383818","name":"セブンイレブン豊科南穂高店","office":"松本","permit_date":"2021-10-29","permit_end":"2026-10-31","permit_start":"2021-11-01"}
+{"address":"安曇野市豊科南穂高2608-1","category":"飲食店営業","district":"豊科 南穂高","entity_id":"09383818","name":"セブンイレブン豊科南穂高店","office":"松本","permit_date":"2026-10-30","permit_end":"2031-10-31","permit_start":"2026-11-01"}
 {"address":"安曇野市豊科光2051番地1","category":"飲食店営業","district":"豊科 光","entity_id":"09384286","name":"ラーメン大学 豊科光店","office":"松本","permit_date":"2022-10-31","permit_end":"2028-10-31","permit_start":"2022-11-01"}
 {"address":"安曇野市穂高有明8177-3","category":"菓子製造業","district":"穂高 有明","entity_id":"09384304","name":"有限会社さかた菓子舗","office":"松本","permit_date":"2022-07-29","permit_end":"2028-07-31","permit_start":"2022-08-01"}
 {"address":"安曇野市豊科南穂高5566-1 安曇野スイス村ハイジの里内","category":"飲食店営業","district":"豊科 南穂高","entity_id":"09384611","name":"北陸豊鮮","office":"松本","permit_date":"2022-10-31","permit_end":"2028-10-31","permit_start":"2022-11-01"}
@@ -640,29 +637,27 @@
 {"address":"安曇野市豊科4907番地3","category":"飲食店営業","district":"豊科","entity_id":"09411095","name":"美魔女CLUB MA","office":"松本","permit_date":"2025-11-28","permit_end":"2031-11-30","permit_start":"2025-12-01"}
 {"address":"安曇野市豊科4907番地3","category":"飲食店営業","district":"豊科","entity_id":"09411121","name":"スナック WA","office":"松本","permit_date":"2025-11-28","permit_end":"2031-11-30","permit_start":"2025-12-01"}
 {"address":"安曇野市豊科南穂高776","category":"菓子製造業","district":"豊科 南穂高","entity_id":"09411138","name":"ベーカリー 夏炉","office":"松本","permit_date":"2025-10-31","permit_end":"2031-10-31","permit_start":"2025-11-01"}
-{"address":"安曇野市豊科南穂高5566-1","category":"飲食店営業","district":"豊科 南穂高","entity_id":"09411298","name":"pupuの唐揚げ","office":"松本","permit_date":"2019-11-11","permit_end":"2026-10-31","permit_start":"2019-11-11"}
-{"address":"安曇野市豊科南穂高5566-1","category":"そうざい製造業","district":"豊科 南穂高","entity_id":"09411309","name":"pupuの唐揚げ","office":"松本","permit_date":"2019-11-11","permit_end":"2026-10-31","permit_start":"2019-11-11"}
-{"address":"安曇野市豊科南穂高5566-1 ハイジの里","category":"飲食店営業","district":"豊科 南穂高","entity_id":"09411316","name":"蔵ら","office":"松本","permit_date":"2019-11-13","permit_end":"2026-10-31","permit_start":"2019-11-13"}
-{"address":"安曇野市豊科南穂高5566-1 ハイジの里","category":"そうざい製造業","district":"豊科 南穂高","entity_id":"09411323","name":"蔵ら","office":"松本","permit_date":"2019-11-13","permit_end":"2026-10-31","permit_start":"2019-11-13"}
+{"address":"安曇野市豊科南穂高5566-1","category":"そうざい製造業","district":"豊科 南穂高","entity_id":"09411309","name":"pupuの唐揚げ","office":"松本","permit_date":"2026-10-30","permit_end":"2032-10-31","permit_start":"2026-11-01"}
+{"address":"安曇野市豊科南穂高5566-1 ハイジの里","category":"そうざい製造業","district":"豊科 南穂高","entity_id":"09411323","name":"蔵ら","office":"松本","permit_date":"2026-10-30","permit_end":"2032-10-31","permit_start":"2026-11-01"}
 {"address":"安曇野市堀金烏川1249番地 15号平屋","category":"密封包装食品製造業","district":"堀金 烏川","entity_id":"09411864","name":"ころん:","office":"松本","permit_date":"2026-01-30","permit_end":"2032-01-31","permit_start":"2026-02-01"}
 {"address":"安曇野市穂高7950-8","category":"飲食店営業","district":"穂高","entity_id":"09411871","name":"安曇野ふくろうカフェ","office":"松本","permit_date":"2026-06-30","permit_end":"2032-06-30","permit_start":"2026-07-01"}
-{"address":"安曇野市豊科南穂高629-12","category":"飲食店営業","district":"豊科 南穂高","entity_id":"09411961","name":"スターバックスコーヒー安曇野豊科店","office":"松本","permit_date":"2019-12-19","permit_end":"2026-10-31","permit_start":"2019-12-19"}
-{"address":"安曇野市豊科南穂高6351-5","category":"飲食店営業","district":"豊科 南穂高","entity_id":"09411992","name":"SOBA&CAFE Sanpo","office":"松本","permit_date":"2019-12-23","permit_end":"2026-10-31","permit_start":"2019-12-23"}
+{"address":"安曇野市豊科南穂高629-12","category":"飲食店営業","district":"豊科 南穂高","entity_id":"09411961","name":"スターバックスコーヒー安曇野豊科店","office":"松本","permit_date":"2026-10-30","permit_end":"2032-10-31","permit_start":"2026-11-01"}
+{"address":"安曇野市豊科南穂高6351-5","category":"飲食店営業","district":"豊科 南穂高","entity_id":"09411992","name":"SOBA&CAFE Sanpo","office":"松本","permit_date":"2026-10-30","permit_end":"2032-10-31","permit_start":"2026-11-01"}
 {"address":"安曇野市穂高9175","category":"飲食店営業","district":"穂高","entity_id":"09412158","name":"穂高認定こども園内(株)レパスト事業所","office":"松本","permit_date":"2026-06-30","permit_end":"2032-06-30","permit_start":"2026-07-01"}
 {"address":"安曇野市穂高604-1","category":"飲食店営業","district":"穂高","entity_id":"09412382","name":"株式会社トータルサポートショップ山﨑","office":"松本","permit_date":"2025-06-30","permit_end":"2030-06-30","permit_start":"2025-07-01"}
-{"address":"安曇野市豊科南穂高5555-1","category":"飲食店営業","district":"豊科 南穂高","entity_id":"09412489","name":"らぁ麺 しろがね スイス村店","office":"松本","permit_date":"2020-01-29","permit_end":"2026-10-31","permit_start":"2020-01-29"}
+{"address":"安曇野市豊科南穂高5555-1","category":"飲食店営業","district":"豊科 南穂高","entity_id":"09412489","name":"らぁ麺 しろがね スイス村店","office":"松本","permit_date":"2026-10-30","permit_end":"2032-10-31","permit_start":"2026-11-01"}
 {"address":"安曇野市穂高牧1652-45","category":"菓子製造業","district":"穂高 牧","entity_id":"09412667","name":"ミクリトーン","office":"松本","permit_date":"2026-07-31","permit_end":"2032-07-31","permit_start":"2026-08-01"}
 {"address":"安曇野市穂高有明3499-7","category":"飲食店営業","district":"穂高 有明","entity_id":"09412852","name":"ケルン","office":"松本","permit_date":"2026-07-31","permit_end":"2032-07-31","permit_start":"2026-08-01"}
 {"address":"安曇野市穂高801-1","category":"そうざい製造業","district":"穂高","entity_id":"09413121","name":"デリシア穂高店","office":"松本","permit_date":"2026-06-30","permit_end":"2032-06-30","permit_start":"2026-07-01"}
 {"address":"安曇野市穂高有明2256-56","category":"そうざい製造業","district":"穂高 有明","entity_id":"09413161","name":"cibo・cibo","office":"松本","permit_date":"2026-07-31","permit_end":"2032-07-31","permit_start":"2026-08-01"}
 {"address":"安曇野市豊科4682-3","category":"飲食店営業","district":"豊科","entity_id":"09413178","name":"cotton love","office":"松本","permit_date":"2020-03-11","permit_end":"2026-11-30","permit_start":"2020-03-11"}
-{"address":"安曇野市豊科南穂高241-1","category":"飲食店営業","district":"豊科 南穂高","entity_id":"09413299","name":"カフェサロン のらねこ屋","office":"松本","permit_date":"2020-03-18","permit_end":"2026-10-31","permit_start":"2020-03-18"}
+{"address":"安曇野市豊科南穂高241-1","category":"飲食店営業","district":"豊科 南穂高","entity_id":"09413299","name":"カフェサロン のらねこ屋","office":"松本","permit_date":"2026-10-30","permit_end":"2032-10-31","permit_start":"2026-11-01"}
 {"address":"安曇野市穂高6079 穂高神社境内","category":"飲食店営業","district":"穂高","entity_id":"09413395","name":"あづみ野バザール 神社店","office":"松本","permit_date":"2025-06-30","permit_end":"2030-06-30","permit_start":"2025-07-01"}
 {"address":"安曇野市穂高有明3581-3","category":"飲食店営業","district":"穂高 有明","entity_id":"09413406","name":"むぎのね AZUMINO","office":"松本","permit_date":"2026-07-31","permit_end":"2032-07-31","permit_start":"2026-08-01"}
 {"address":"安曇野市穂高有明3581-3","category":"菓子製造業","district":"穂高 有明","entity_id":"09413413","name":"むぎのね AZUMINO","office":"松本","permit_date":"2026-07-31","permit_end":"2032-07-31","permit_start":"2026-08-01"}
 {"address":"安曇野市穂高有明3581-3","category":"そうざい製造業","district":"穂高 有明","entity_id":"09413421","name":"むぎのね AZUMINO","office":"松本","permit_date":"2026-07-31","permit_end":"2032-07-31","permit_start":"2026-08-01"}
-{"address":"安曇野市豊科高家5111-1","category":"氷雪製造業","district":"豊科 高家","entity_id":"09413581","name":"サンリンI&F(株) 安曇野製氷工場","office":"松本","permit_date":"2020-03-30","permit_end":"2026-10-31","permit_start":"2020-03-30"}
-{"address":"安曇野市豊科南穂高571-3","category":"飲食店営業","district":"豊科 南穂高","entity_id":"09413687","name":"東京名物油そば麺屋かとむら 安曇野店","office":"松本","permit_date":"2020-03-31","permit_end":"2026-10-31","permit_start":"2020-03-31"}
+{"address":"安曇野市豊科高家5111-1","category":"氷雪製造業","district":"豊科 高家","entity_id":"09413581","name":"サンリンI&F(株) 安曇野製氷工場","office":"松本","permit_date":"2026-10-30","permit_end":"2032-10-31","permit_start":"2026-11-01"}
+{"address":"安曇野市豊科南穂高571-3","category":"飲食店営業","district":"豊科 南穂高","entity_id":"09413687","name":"東京名物油そば麺屋かとむら 安曇野店","office":"松本","permit_date":"2026-10-30","permit_end":"2032-10-31","permit_start":"2026-11-01"}
 {"address":"安曇野市豊科4481-10","category":"飲食店営業","district":"豊科","entity_id":"09413694","name":"居酒屋スナックかたくりの花","office":"松本","permit_date":"2020-03-31","permit_end":"2026-11-30","permit_start":"2020-03-31"}
 {"address":"安曇野市三郷温2716-1 エルサあづみ野1F","category":"飲食店営業","district":"三郷 温","entity_id":"09414021","name":"New old style ゆいが 三郷店","office":"松本","permit_date":"2020-04-20","permit_end":"2027-02-28","permit_start":"2020-04-20"}
 {"address":"安曇野市三郷明盛1653-1","category":"飲食店営業","district":"三郷 明盛","entity_id":"09414312","name":"味匠 岡むら","office":"松本","permit_date":"2020-04-30","permit_end":"2027-02-28","permit_start":"2020-04-30"}
@@ -684,15 +679,13 @@
 {"address":"安曇野市穂高831番地1","category":"飲食店営業","district":"穂高","entity_id":"09416345","name":"ファミリーマート穂高矢原店","office":"松本","permit_date":"2026-06-30","permit_end":"2031-06-30","permit_start":"2026-07-01"}
 {"address":"安曇野市豊科南穂高6351番地1","category":"飲食店営業","district":"豊科 南穂高","entity_id":"09416384","name":"ファミリーマート安曇野オリンピックロード店","office":"松本","permit_date":"2025-10-31","permit_end":"2030-10-31","permit_start":"2025-11-01"}
 {"address":"安曇野市穂高737番地1","category":"麺類製造業","district":"穂高","entity_id":"09416473","name":"そば処 安留賀","office":"松本","permit_date":"2020-08-24","permit_end":"2027-06-30","permit_start":"2020-08-24"}
-{"address":"安曇野市豊科南穂高616-1","category":"飲食店営業","district":"豊科 南穂高","entity_id":"09416548","name":"かつや 長野安曇野店","office":"松本","permit_date":"2020-08-26","permit_end":"2026-10-31","permit_start":"2020-08-26"}
+{"address":"安曇野市豊科南穂高616-1","category":"飲食店営業","district":"豊科 南穂高","entity_id":"09416548","name":"かつや 長野安曇野店","office":"松本","permit_date":"2026-10-30","permit_end":"2032-10-31","permit_start":"2026-11-01"}
 {"address":"安曇野市穂高6764-19","category":"飲食店営業","district":"穂高","entity_id":"09416570","name":"はるつげ","office":"松本","permit_date":"2020-08-31","permit_end":"2027-06-30","permit_start":"2020-08-31"}
 {"address":"安曇野市豊科4682番地3 プラザ寿 第一ビル2階5号","category":"飲食店営業","district":"豊科","entity_id":"09416669","name":"シェルズ","office":"松本","permit_date":"2020-09-02","permit_end":"2026-11-30","permit_start":"2020-09-02"}
 {"address":"安曇野市穂高4857-1","category":"食品の冷凍または冷蔵業","district":"穂高","entity_id":"09416719","name":"ハンジロー","office":"松本","permit_date":"2020-09-07","permit_end":"2027-06-30","permit_start":"2020-09-07"}
 {"address":"安曇野市豊科4828","category":"飲食店営業","district":"豊科","entity_id":"09416772","name":"Beans Base","office":"松本","permit_date":"2020-09-09","permit_end":"2026-11-30","permit_start":"2020-09-09"}
-{"address":"安曇野市豊科南穂高5555-1","category":"飲食店営業","district":"豊科 南穂高","entity_id":"09416797","name":"赤羽商店","office":"松本","permit_date":"2020-09-10","permit_end":"2026-10-31","permit_start":"2020-09-10"}
 {"address":"安曇野市豊科4716-1","category":"飲食店営業","district":"豊科","entity_id":"09416886","name":"野田園","office":"松本","permit_date":"2020-09-14","permit_end":"2026-11-30","permit_start":"2020-09-14"}
 {"address":"安曇野市豊科成相4304-2","category":"飲食店営業","district":"豊科 成相","entity_id":"09417148","name":"旬彩酒房 彩り","office":"松本","permit_date":"2020-10-05","permit_end":"2026-11-30","permit_start":"2020-10-05"}
-{"address":"安曇野市豊科南穂高5089-1","category":"飲食店営業","district":"豊科 南穂高","entity_id":"09417220","name":"あづみのコミューンチロル","office":"松本","permit_date":"2020-10-07","permit_end":"2026-10-31","permit_start":"2020-10-07"}
 {"address":"安曇野市穂高柏原4524-4","category":"食品の冷凍または冷蔵業","district":"穂高 柏原","entity_id":"09417237","name":"あづみ野菓子工房 彩香","office":"松本","permit_date":"2020-10-09","permit_end":"2027-06-30","permit_start":"2020-10-09"}
 {"address":"安曇野市穂高北穂高2320-11","category":"飲食店営業","district":"穂高 北穂高","entity_id":"09417301","name":"らぁ麺 トイロ","office":"松本","permit_date":"2020-10-14","permit_end":"2027-07-31","permit_start":"2020-10-14"}
 {"address":"安曇野市三郷温5895-1","category":"菓子製造業","district":"三郷 温","entity_id":"09417842","name":"パン工房 Snow drop","office":"松本","permit_date":"2020-11-18","permit_end":"2027-02-28","permit_start":"2020-11-18"}
@@ -817,7 +810,6 @@
 {"address":"安曇野市明科中川手4006-1","category":"魚介類販売業","district":"明科 中川手","entity_id":"09422000","name":"デリシアあかしな店","office":"松本","permit_date":"2022-02-18","permit_end":"2028-06-30","permit_start":"2022-02-18"}
 {"address":"安曇野市穂高北穂高2322-1","category":"漬物製造業","district":"穂高 北穂高","entity_id":"09422031","name":"藤屋わさび農園 有限会社 本社工場","office":"松本","permit_date":"2022-02-25","permit_end":"2028-07-31","permit_start":"2022-02-25"}
 {"address":"安曇野市穂高北穂高2322-1","category":"そうざい製造業","district":"穂高 北穂高","entity_id":"09422049","name":"藤屋わさび農園 有限会社 本社工場","office":"松本","permit_date":"2022-02-25","permit_end":"2028-07-31","permit_start":"2022-02-25"}
-{"address":"安曇野市穂高5655-7","category":"飲食店営業","district":"穂高","entity_id":"09422106","name":"君ノ珈琲","office":"松本","permit_date":"2022-02-25","permit_end":"2028-06-30","permit_start":"2022-02-25"}
 {"address":"安曇野市三郷明盛1513-1","category":"複合型そうざい製造業","district":"三郷 明盛","entity_id":"09422121","name":"(株)おむすびころりん本舗 本社・工場","office":"松本","permit_date":"2022-03-01","permit_end":"2028-02-29","permit_start":"2022-03-01"}
 {"address":"安曇野市三郷明盛1513-1","category":"食肉製品製造業","district":"三郷 明盛","entity_id":"09422138","name":"(株)おむすびころりん本舗 本社・工場","office":"松本","permit_date":"2022-03-01","permit_end":"2028-02-29","permit_start":"2022-03-01"}
 {"address":"安曇野市穂高2196-1","category":"アイスクリーム類製造業","district":"穂高","entity_id":"09422145","name":"MDI Ice Cream(Mount Desert Island Ice Cream)","office":"松本","permit_date":"2022-03-04","permit_end":"2028-06-30","permit_start":"2022-03-04"}
@@ -1239,7 +1231,12 @@
 {"address":"安曇野市豊科光2050-1","category":"飲食店営業","district":"豊科 光","entity_id":"09431646","name":"セブンイレブン安曇野豊科光店","office":"松本","permit_date":"2026-08-28","permit_end":"2032-10-31","permit_start":"2026-08-28"}
 {"address":"安曇野市穂高1826-1","category":"飲食店営業","district":"穂高","entity_id":"09431685","name":"カフェマルコフ","office":"松本","permit_date":"2026-09-11","permit_end":"2033-06-30","permit_start":"2026-09-11"}
 {"address":"安曇野市豊科5949-2","category":"飲食店営業","district":"豊科","entity_id":"09431711","name":"陰陽一","office":"松本","permit_date":"2026-09-18","permit_end":"2032-11-30","permit_start":"2026-09-18"}
-{"address":"安曇野市豊科高家743","category":"菓子製造業","district":"豊科 高家","entity_id":"10000041","name":"清水屋製菓(有)","office":"松本","permit_date":"2020-10-30","permit_end":"2026-10-31","permit_start":"2020-11-01"}
+{"address":"安曇野市明科中川手3839-2","category":"菓子製造業","district":"明科 中川手","entity_id":"09431799","name":"龍門渕てらす","office":"松本","permit_date":"2026-10-02","permit_end":"2033-06-30","permit_start":"2026-10-02"}
+{"address":"安曇野市穂高北穂高2833-1","category":"飲食店営業","district":"穂高 北穂高","entity_id":"09431800","name":"株式会社エイワ","office":"松本","permit_date":"2026-10-02","permit_end":"2032-07-31","permit_start":"2026-10-02"}
+{"address":"安曇野市堀金烏川5471-5","category":"飲食店営業","district":"堀金 烏川","entity_id":"09431817","name":"シロちくま B-Camp","office":"松本","permit_date":"2026-10-02","permit_end":"2033-01-31","permit_start":"2026-10-02"}
+{"address":"安曇野市穂高2199-1","category":"魚介類販売業","district":"穂高","entity_id":"09431849","name":"日の出養鱒株式会社","office":"松本","permit_date":"2026-10-23","permit_end":"2033-06-30","permit_start":"2026-10-23"}
+{"address":"安曇野市豊科田沢7038-21","category":"菓子製造業","district":"豊科 田沢","entity_id":"09431856","name":"おやきの店 うしこし","office":"松本","permit_date":"2026-10-23","permit_end":"2032-10-31","permit_start":"2026-10-23"}
+{"address":"安曇野市豊科高家743","category":"菓子製造業","district":"豊科 高家","entity_id":"10000041","name":"清水屋製菓(有)","office":"松本","permit_date":"2026-10-30","permit_end":"2032-10-31","permit_start":"2026-11-01"}
 {"address":"安曇野市穂高6580-1","category":"菓子製造業","district":"穂高","entity_id":"10000319","name":"(有)原野製菓","office":"松本","permit_date":"2025-06-30","permit_end":"2031-06-30","permit_start":"2025-07-01"}
 {"address":"安曇野市三郷明盛3329","category":"菓子製造業","district":"三郷 明盛","entity_id":"10000486","name":"宮本屋","office":"松本","permit_date":"2026-02-27","permit_end":"2032-02-29","permit_start":"2026-03-01"}
 {"address":"安曇野市三郷温4327","category":"魚介類販売業","district":"三郷 温","entity_id":"10001894","name":"清水屋商店","office":"松本","permit_date":"2026-02-27","permit_end":"2031-02-28","permit_start":"2026-03-01"}
@@ -1294,7 +1291,7 @@
 {"address":"安曇野市堀金烏川2185番地3","category":"魚介類販売業","district":"堀金 烏川","entity_id":"10104008","name":"ファミリーショップももせ","office":"松本","permit_date":"2025-01-31","permit_end":"2031-01-31","permit_start":"2025-02-01"}
 {"address":"安曇野市穂高971-2","category":"そうざい製造業","district":"穂高","entity_id":"10104086","name":"(有)万水","office":"松本","permit_date":"2026-06-30","permit_end":"2032-06-30","permit_start":"2026-07-01"}
 {"address":"安曇野市豊科高家1071-38","category":"飲食店営業","district":"豊科 高家","entity_id":"10104111","name":"かっぱ食堂","office":"松本","permit_date":"2025-10-31","permit_end":"2031-10-31","permit_start":"2025-11-01"}
-{"address":"安曇野市豊科高家5195-18","category":"飲食店営業","district":"豊科 高家","entity_id":"10104201","name":"浦野屋","office":"松本","permit_date":"2021-10-29","permit_end":"2026-10-31","permit_start":"2021-11-01"}
+{"address":"安曇野市豊科高家5195-18","category":"飲食店営業","district":"豊科 高家","entity_id":"10104201","name":"浦野屋","office":"松本","permit_date":"2026-10-30","permit_end":"2031-10-31","permit_start":"2026-11-01"}
 {"address":"安曇野市穂高有明8969","category":"飲食店営業","district":"穂高 有明","entity_id":"10104571","name":"(有)山のたこ平","office":"松本","permit_date":"2026-07-31","permit_end":"2032-07-31","permit_start":"2026-08-01"}
 {"address":"安曇野市豊科5703-15","category":"飲食店営業","district":"豊科","entity_id":"10110139","name":"ティールームゆい","office":"松本","permit_date":"2020-11-30","permit_end":"2026-11-30","permit_start":"2020-12-01"}
 {"address":"安曇野市穂高北穂高2290","category":"菓子製造業","district":"穂高 北穂高","entity_id":"10110534","name":"カステラのオオホリ","office":"松本","permit_date":"2026-07-31","permit_end":"2032-07-31","permit_start":"2026-08-01"}
@@ -1319,8 +1316,8 @@
 {"address":"安曇野市豊科4480-12","category":"飲食店営業","district":"豊科","entity_id":"10117711","name":"勇屋会館","office":"松本","permit_date":"2024-11-29","permit_end":"2030-11-30","permit_start":"2024-12-01"}
 {"address":"安曇野市豊科田沢8186-1","category":"飲食店営業","district":"豊科 田沢","entity_id":"10117978","name":"豊科カントリー倶楽部","office":"松本","permit_date":"2023-10-31","permit_end":"2029-10-31","permit_start":"2023-11-01"}
 {"address":"安曇野市豊科4319","category":"麺類製造業","district":"豊科","entity_id":"10118051","name":"(有)山﨑製麵","office":"松本","permit_date":"2024-11-29","permit_end":"2030-11-30","permit_start":"2024-12-01"}
-{"address":"安曇野市豊科田沢8186-1","category":"飲食店営業","district":"豊科 田沢","entity_id":"10118463","name":"豊科カントリー倶楽部 インコース","office":"松本","permit_date":"2021-10-29","permit_end":"2026-10-31","permit_start":"2021-11-01"}
-{"address":"安曇野市豊科田沢8186-1","category":"飲食店営業","district":"豊科 田沢","entity_id":"10118471","name":"豊科カントリー倶楽部 アウトコース","office":"松本","permit_date":"2021-10-29","permit_end":"2026-10-31","permit_start":"2021-11-01"}
+{"address":"安曇野市豊科田沢8186-1","category":"飲食店営業","district":"豊科 田沢","entity_id":"10118463","name":"豊科カントリー倶楽部 インコース","office":"松本","permit_date":"2026-10-30","permit_end":"2031-10-31","permit_start":"2026-11-01"}
+{"address":"安曇野市豊科田沢8186-1","category":"飲食店営業","district":"豊科 田沢","entity_id":"10118471","name":"豊科カントリー倶楽部 アウトコース","office":"松本","permit_date":"2026-10-30","permit_end":"2031-10-31","permit_start":"2026-11-01"}
 {"address":"安曇野市穂高有明7878-1","category":"飲食店営業","district":"穂高 有明","entity_id":"10118731","name":"ペンションあるかす","office":"松本","permit_date":"2025-07-31","permit_end":"2031-07-31","permit_start":"2025-08-01"}
 {"address":"安曇野市穂高5639-1","category":"飲食店営業","district":"穂高","entity_id":"10119160","name":"ペイサー樹 NOJIRI","office":"松本","permit_date":"2022-06-30","permit_end":"2028-06-30","permit_start":"2022-07-01"}
 {"address":"安曇野市穂高5639-1","category":"菓子製造業","district":"穂高","entity_id":"10119177","name":"ペイサー樹 NOJIRI","office":"松本","permit_date":"2022-06-30","permit_end":"2028-06-30","permit_start":"2022-07-01"}
@@ -1332,7 +1329,7 @@
 {"address":"安曇野市穂高有明2186-201","category":"飲食店営業","district":"穂高 有明","entity_id":"10120724","name":"湯の宿 常念坊","office":"松本","permit_date":"2025-07-31","permit_end":"2031-07-31","permit_start":"2025-08-01"}
 {"address":"安曇野市豊科2647","category":"飲食店営業","district":"豊科","entity_id":"10120731","name":"そば処 一葉","office":"松本","permit_date":"2025-11-28","permit_end":"2031-11-30","permit_start":"2025-12-01"}
 {"address":"安曇野市豊科4753","category":"飲食店営業","district":"豊科","entity_id":"10121057","name":"ひさ九","office":"松本","permit_date":"2025-11-28","permit_end":"2031-11-30","permit_start":"2025-12-01"}
-{"address":"安曇野市豊科田沢7532-1","category":"飲食店営業","district":"豊科 田沢","entity_id":"10121274","name":"安曇野温泉 田沢荘","office":"松本","permit_date":"2020-10-30","permit_end":"2026-10-31","permit_start":"2020-11-01"}
+{"address":"安曇野市豊科田沢7532-1","category":"飲食店営業","district":"豊科 田沢","entity_id":"10121274","name":"安曇野温泉 田沢荘","office":"松本","permit_date":"2026-10-30","permit_end":"2032-10-31","permit_start":"2026-11-01"}
 {"address":"安曇野市穂高北穂高2833-1","category":"菓子製造業","district":"穂高 北穂高","entity_id":"10121559","name":"(株)エイワ穂高工場","office":"松本","permit_date":"2020-07-31","permit_end":"2027-07-31","permit_start":"2020-08-01"}
 {"address":"安曇野市豊科4756-1","category":"飲食店営業","district":"豊科","entity_id":"10121776","name":"酒処 美貴","office":"松本","permit_date":"2020-11-30","permit_end":"2026-11-30","permit_start":"2020-12-01"}
 {"address":"安曇野市穂高柏原663","category":"飲食店営業","district":"穂高 柏原","entity_id":"10121908","name":"田舎料理 小幡","office":"松本","permit_date":"2021-06-30","permit_end":"2028-06-30","permit_start":"2021-07-01"}
@@ -1362,7 +1359,7 @@
 {"address":"安曇野市豊科4070","category":"菓子製造業","district":"豊科","entity_id":"10127619","name":"小林製菓(株)","office":"松本","permit_date":"2020-11-30","permit_end":"2026-11-30","permit_start":"2020-12-01"}
 {"address":"安曇野市豊科5432","category":"飲食店営業","district":"豊科","entity_id":"10127666","name":"VAIO株式会社内食堂","office":"松本","permit_date":"2025-11-28","permit_end":"2031-11-30","permit_start":"2025-12-01"}
 {"address":"安曇野市穂高6729-8","category":"飲食店営業","district":"穂高","entity_id":"10127883","name":"ナカムラ食堂","office":"松本","permit_date":"2026-06-30","permit_end":"2032-06-30","permit_start":"2026-07-01"}
-{"address":"安曇野市堀金烏川5059-7","category":"飲食店営業","district":"堀金 烏川","entity_id":"10127891","name":"コ-ヒ-ハウス アトリエ","office":"松本","permit_date":"2021-01-29","permit_end":"2027-01-31","permit_start":"2021-02-01"}
+{"address":"安曇野市堀金烏川5059-7","category":"飲食店営業","district":"堀金 烏川","entity_id":"10127891","name":"コーヒーハウス アトリエ","office":"松本","permit_date":"2021-01-29","permit_end":"2027-01-31","permit_start":"2021-02-01"}
 {"address":"安曇野市豊科4488-1","category":"菓子製造業","district":"豊科","entity_id":"10128120","name":"デリシア豊科店","office":"松本","permit_date":"2020-11-30","permit_end":"2026-11-30","permit_start":"2020-12-01"}
 {"address":"安曇野市穂高有明7023","category":"飲食店営業","district":"穂高 有明","entity_id":"10128429","name":"(有)くるまや","office":"松本","permit_date":"2026-07-31","permit_end":"2032-07-31","permit_start":"2026-08-01"}
 {"address":"安曇野市穂高有明2215-9","category":"飲食店営業","district":"穂高 有明","entity_id":"10128597","name":"絵本美術館&コテージ 森のおうち","office":"松本","permit_date":"2022-06-30","permit_end":"2028-06-30","permit_start":"2022-07-01"}
@@ -1389,7 +1386,7 @@
 {"address":"安曇野市豊科田沢5300-1","category":"飲食店営業","district":"豊科 田沢","entity_id":"10132491","name":"ラーメンのぼうや","office":"松本","permit_date":"2025-10-31","permit_end":"2031-10-31","permit_start":"2025-11-01"}
 {"address":"安曇野市豊科4004-5","category":"飲食店営業","district":"豊科","entity_id":"10132541","name":"鮨割烹 一心","office":"松本","permit_date":"2025-11-28","permit_end":"2031-11-30","permit_start":"2025-12-01"}
 {"address":"安曇野市三郷温3469-1","category":"飲食店営業","district":"三郷 温","entity_id":"10132655","name":"有心亭","office":"松本","permit_date":"2026-02-27","permit_end":"2032-02-29","permit_start":"2026-03-01"}
-{"address":"安曇野市豊科南穂高6780","category":"飲食店営業","district":"豊科 南穂高","entity_id":"10132841","name":"ビレッジ安曇野","office":"松本","permit_date":"2020-10-30","permit_end":"2026-10-31","permit_start":"2020-11-01"}
+{"address":"安曇野市豊科南穂高6780","category":"飲食店営業","district":"豊科 南穂高","entity_id":"10132841","name":"ビレッジ安曇野","office":"松本","permit_date":"2026-10-30","permit_end":"2032-10-31","permit_start":"2026-11-01"}
 {"address":"安曇野市三郷温5919 ハマフラワーパーク安曇野","category":"飲食店営業","district":"三郷 温","entity_id":"10133209","name":"華正","office":"松本","permit_date":"2021-02-26","permit_end":"2027-02-28","permit_start":"2021-03-01"}
 {"address":"安曇野市穂高6079","category":"飲食店営業","district":"穂高","entity_id":"10133223","name":"池田屋餅店","office":"松本","permit_date":"2026-06-30","permit_end":"2032-06-30","permit_start":"2026-07-01"}
 {"address":"安曇野市穂高牧2230","category":"飲食店営業","district":"穂高 牧","entity_id":"10133294","name":"安曇野高原リゾート","office":"松本","permit_date":"2026-07-31","permit_end":"2032-07-31","permit_start":"2026-08-01"}

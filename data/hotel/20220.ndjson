@@ -128,10 +128,9 @@
 {"address":"安曇野市明科中川手3739-1","category":"旅館・ホテル","district":"明科 中川手","entity_id":"722cbffcf4c532ae","name":"明科ハウス","office":"松本保健所","permit_date":"2025-12-08"}
 {"address":"安曇野市穂高有明3454-58","category":"旅館・ホテル","district":"穂高 有明","entity_id":"73f0c2f32a50ed63","name":"安曇野穂高アナザーハウス","office":"松本保健所","permit_date":"2026-01-21"}
 {"address":"安曇野市穂高有明7553-54","category":"簡易宿所","district":"穂高 有明","entity_id":"74a39d053d84bdd8","name":"穂高有明の家","office":"松本保健所","permit_date":"2020-03-25"}
-{"address":"安曇野市穂高有明2257-20","category":"簡易宿所","district":"穂高 有明","entity_id":"7523b5521d7c7be8","name":"リバーサイド・ビラ穂高","office":"松本保健所","permit_date":"2021-11-25"}
+{"address":"安曇野市穂高有明2257-20","category":"簡易宿所","district":"穂高 有明","entity_id":"7523b5521d7c7be8","name":"穂高共生郷","office":"松本保健所","permit_date":"2021-11-25"}
 {"address":"安曇野市穂高有明2184-172","category":"簡易宿所","district":"穂高 有明","entity_id":"75b8a890412b65aa","name":"ニュー山ゆり荘","office":"松本保健所","permit_date":"2013-08-02"}
 {"address":"安曇野市穂高有明7366-20","category":"旅館・ホテル","district":"穂高 有明","entity_id":"78e90c02ef27a212","name":"Ember Resort AZUMINO","office":"松本保健所","permit_date":"2026-04-28"}
-{"address":"安曇野市穂高5655-7","category":"簡易宿所","district":"穂高","entity_id":"7ad2ffbbce4545d0","name":"君ノ珈琲","office":"松本保健所","permit_date":"2022-03-30"}
 {"address":"安曇野市穂高有明7709番2","category":"旅館・ホテル","district":"穂高 有明","entity_id":"7afdc0bbb3262ab8","name":"安曇野テラス","office":"松本保健所","permit_date":"2026-06-26"}
 {"address":"安曇野市堀金烏川1101-2","category":"旅館・ホテル","district":"堀金 烏川","entity_id":"7d3328eb2f6a5d61","name":"Acoustic","office":"松本保健所","permit_date":"2025-10-21"}
 {"address":"安曇野市三郷小倉4028-1","category":"簡易宿所","district":"三郷 小倉","entity_id":"7d3c8330d63e2550","name":"安曇野地球宿","office":"松本保健所","permit_date":"2007-07-20"}
@@ -149,7 +148,6 @@
 {"address":"安曇野市穂高有明2215-9","category":"簡易宿所","district":"穂高 有明","entity_id":"8c6f8518f6adac36","name":"絵本美術館&コテージ 森のおうち","office":"松本保健所","permit_date":"1994-08-05"}
 {"address":"安曇野市豊科4301","category":"ホテル","district":"豊科","entity_id":"94f7843829c2eab4","name":"有限会社ホテル紫山荘","office":"松本保健所","permit_date":"1998-12-16"}
 {"address":"安曇野市穂高有明7402-14","category":"簡易宿所","district":"穂高 有明","entity_id":"957b396625f6d5bd","name":"TASハウス安曇野","office":"松本保健所","permit_date":"2019-11-18"}
-{"address":"安曇野市穂高柏原3019","category":"簡易宿所","district":"穂高 柏原","entity_id":"95af7b9346663c6c","name":"白木屋","office":"松本保健所","permit_date":"2015-04-06"}
 {"address":"安曇野市穂高柏原901-20","category":"簡易宿所","district":"穂高 柏原","entity_id":"96a5d844ee7dbc73","name":"ありのまんま","office":"松本保健所","permit_date":"2017-01-16"}
 {"address":"安曇野市穂高有明9146-2","category":"旅館","district":"穂高 有明","entity_id":"9a4ea9f79d2439e6","name":"ペンション ハ-ヴェスト","office":"松本保健所","permit_date":"1984-08-04"}
 {"address":"安曇野市穂高有明3618-21","category":"旅館・ホテル","district":"穂高 有明","entity_id":"9a5f9c4df5733ad9","name":"FOREST BASE 安曇野","office":"松本保健所","permit_date":"2025-05-20"}
