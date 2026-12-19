@@ -1,6 +1,5 @@
 {"address":"長野県松本市入山辺8964","category":"飲食店営業","district":"入山辺","entity_id":"09001617","lat":36.226656,"lon":138.106248,"name":"王ヶ頭ホテル","permit_date":"2022-06-01","permit_end":"2028-05-31","permit_start":"2022-06-01"}
 {"address":"長野県松本市中央4丁目7-20","category":"飲食店営業","district":"中央","entity_id":"09003575","name":"キッチン南海","permit_date":"2026-04-01","permit_end":"2032-03-31","permit_start":"2026-04-01"}
-{"address":"長野県松本市大手5丁目6-41","category":"飲食店営業","district":"大手","entity_id":"09005423","name":"辛夷","permit_date":"2026-06-01","permit_end":"2031-05-31","permit_start":"2026-06-01"}
 {"address":"長野県松本市大手4丁目10-8","category":"飲食店営業","district":"大手","entity_id":"09006330","lat":36.236831,"lon":137.972452,"name":"しづか","permit_date":"2022-06-01","permit_end":"2028-05-31","permit_start":"2022-06-01"}
 {"address":"長野県松本市中央1-3-2","category":"飲食店営業","district":"中央","entity_id":"09006361","name":"信濃館","permit_date":"2025-04-01","permit_end":"2031-03-31","permit_start":"2025-04-01"}
 {"address":"長野県松本市中央1-3-10","category":"飲食店営業","district":"中央","entity_id":"09006621","lat":36.231807,"lon":137.966447,"name":"大漁","permit_date":"2024-04-01","permit_end":"2030-03-31","permit_start":"2024-04-01"}
@@ -105,17 +104,16 @@
 {"address":"長野県松本市開智2-2-32","category":"飲食店営業","district":"開智","entity_id":"09198051","lat":36.240469,"lon":137.970402,"name":"そば処 もとき","permit_date":"2023-02-01","permit_end":"2029-01-31","permit_start":"2023-02-01"}
 {"address":"長野県松本市村井町南1-7-4","category":"飲食店営業","district":"村井町南","entity_id":"09199452","name":"江戸前 三代目あっちゃん村井本店","permit_date":"2025-07-01","permit_end":"2031-06-30","permit_start":"2025-07-01"}
 {"address":"長野県松本市本庄1-7-10","category":"飲食店営業","district":"本庄","entity_id":"09201938","lat":36.227418,"lon":137.971437,"name":"あつあつ","permit_date":"2022-12-01","permit_end":"2027-11-30","permit_start":"2022-12-01"}
-{"address":"長野県松本市笹部1-5-17","category":"魚介類販売業","district":"笹部","entity_id":"09202731","lat":36.216641,"lon":137.94942,"name":"株式会社西友 笹部店","permit_date":"2025-08-01","permit_end":"2031-07-31","permit_start":"2025-08-01"}
+{"address":"長野県松本市笹部1-5-17","category":"魚介類販売業","district":"笹部","entity_id":"09202731","lat":36.216636,"lon":137.949385,"name":"株式会社西友 笹部店","permit_date":"2025-08-01","permit_end":"2031-07-31","permit_start":"2025-08-01"}
 {"address":"長野県松本市小屋北2丁目25番14号","category":"飲食店営業","district":"小屋北","entity_id":"09204471","name":"あっぷるぐりむピッツェリア村井店","permit_date":"2026-07-01","permit_end":"2031-06-30","permit_start":"2026-07-01"}
 {"address":"長野県松本市並柳1-11-7","category":"飲食店営業","district":"並柳","entity_id":"09205032","name":"ラ・ムー 並柳店","permit_date":"2026-08-01","permit_end":"2032-07-31","permit_start":"2026-08-01"}
 {"address":"長野県松本市並柳1-11-7","category":"飲食店営業","district":"並柳","entity_id":"09205040","name":"ラ・ムー 並柳店","permit_date":"2026-08-01","permit_end":"2032-07-31","permit_start":"2026-08-01"}
 {"address":"長野県松本市並柳1-11-7","category":"魚介類販売業","district":"並柳","entity_id":"09205057","name":"ラ・ムー 並柳店","permit_date":"2026-08-01","permit_end":"2032-07-31","permit_start":"2026-08-01"}
 {"address":"長野県松本市並柳1-11-7","category":"食肉販売業","district":"並柳","entity_id":"09205071","name":"ラ・ムー 並柳店","permit_date":"2026-08-01","permit_end":"2032-07-31","permit_start":"2026-08-01"}
-{"address":"長野県松本市浅間温泉1-10-27","category":"菓子製造業","district":"浅間温泉","entity_id":"09205915","lat":36.257829,"lon":137.986332,"name":"犬飼酒店(マイショップ松本浅間店)","permit_date":"2021-12-01","permit_end":"2026-11-30","permit_start":"2021-12-01"}
 {"address":"長野県松本市中央4-1-17","category":"飲食店営業","district":"中央","entity_id":"09207211","lat":36.231449,"lon":137.975853,"name":"東京電力パワーグリッド株式会社 松本事務所","permit_date":"2026-04-01","permit_end":"2032-03-31","permit_start":"2026-04-01"}
 {"address":"長野県松本市波田10195-2","category":"飲食店営業","district":"波田","entity_id":"09208224","lat":36.198733,"lon":137.849363,"name":"東京電力(株) RPC松本事業所","permit_date":"2026-05-01","permit_end":"2032-04-30","permit_start":"2026-05-01"}
 {"address":"長野県松本市安曇4083","category":"飲食店営業","district":"安曇","entity_id":"09211067","lat":36.128231,"lon":137.642691,"name":"ヒュッテ麓彩","permit_date":"2022-09-01","permit_end":"2027-08-31","permit_start":"2022-09-01"}
-{"address":"長野県松本市笹賀7155-1","category":"豆腐製造業","district":"笹賀","entity_id":"09211494","name":"(株)田内屋","permit_date":"2026-09-01","permit_end":"2032-08-31","permit_start":"2026-09-01"}
+{"address":"長野県松本市笹賀7155-1","category":"豆腐製造業","district":"笹賀","entity_id":"09211494","lat":36.171594,"lon":137.945052,"name":"(株)田内屋","permit_date":"2026-09-01","permit_end":"2032-08-31","permit_start":"2026-09-01"}
 {"address":"長野県松本市(県内一円)","category":"飲食店営業","district":"(県内一円)","entity_id":"09213125","lat":36.233685,"lon":137.982743,"name":"元庄屋ケータリングサービス","permit_date":"2022-06-01","permit_end":"2027-05-31","permit_start":"2022-06-01"}
 {"address":"長野県松本市(県内一円)","category":"飲食店営業","district":"(県内一円)","entity_id":"09213132","lat":36.233685,"lon":137.982743,"name":"元庄屋ケータリングサービス","permit_date":"2022-06-01","permit_end":"2027-05-31","permit_start":"2022-06-01"}
 {"address":"長野県松本市(県内一円)","category":"飲食店営業","district":"(県内一円)","entity_id":"09213140","lat":36.233685,"lon":137.982743,"name":"元庄屋ケータリングサービス","permit_date":"2022-06-01","permit_end":"2027-05-31","permit_start":"2022-06-01"}
@@ -160,6 +158,7 @@
 {"address":"長野県松本市中央2-3-14","category":"菓子製造業","district":"中央","entity_id":"09236266","name":"(株)パントリーマルナカ","permit_date":"2025-04-01","permit_end":"2031-03-31","permit_start":"2025-04-01"}
 {"address":"長野県松本市高宮中3-4 セレモニーセンタービル2F","category":"菓子製造業","district":"高宮中","entity_id":"09236914","name":"ガトーフレーズ","permit_date":"2025-08-01","permit_end":"2031-07-31","permit_start":"2025-08-01"}
 {"address":"長野県松本市大手4丁目3-15","category":"飲食店営業","district":"大手","entity_id":"09238720","name":"L’atelier Suzuki","permit_date":"2025-06-01","permit_end":"2031-05-31","permit_start":"2025-06-01"}
+{"address":"長野県松本市(県内一円)","category":"飲食店営業","district":"(県内一円)","entity_id":"09240738","name":"(有)本郷鶏肉","permit_date":"2026-11-01","permit_end":"2031-10-31","permit_start":"2026-11-01"}
 {"address":"長野県松本市白板2-3-35","category":"飲食店営業","district":"白板","entity_id":"09243710","lat":36.238942,"lon":137.955953,"name":"寿司・和食処 おおたき総本店","permit_date":"2025-12-01","permit_end":"2031-11-30","permit_start":"2025-12-01"}
 {"address":"長野県松本市安曇4196","category":"飲食店営業","district":"安曇","entity_id":"09244359","lat":36.152181,"lon":137.626274,"name":"山水観湯川荘","permit_date":"2022-10-01","permit_end":"2028-09-30","permit_start":"2022-10-01"}
 {"address":"長野県松本市高宮東1-37","category":"飲食店営業","district":"高宮東","entity_id":"09244544","lat":36.219207,"lon":137.960978,"name":"牛角 高宮店","permit_date":"2025-08-01","permit_end":"2031-07-31","permit_start":"2025-08-01"}
@@ -246,9 +245,7 @@
 {"address":"長野県松本市南松本2-5-30","category":"飲食店営業","district":"南松本","entity_id":"09281860","lat":36.213343,"lon":137.962809,"name":"大戸屋ごはん処 ホリデイタウン松本","permit_date":"2023-08-01","permit_end":"2029-07-31","permit_start":"2023-08-01"}
 {"address":"長野県松本市安曇白骨4197-16","category":"飲食店営業","district":"安曇白骨","entity_id":"09282655","name":"食事処 球道","permit_date":"2023-10-01","permit_end":"2029-09-30","permit_start":"2023-10-01"}
 {"address":"長野県松本市横田4-8-17","category":"飲食店営業","district":"横田","entity_id":"09282776","lat":36.24319,"lon":137.984929,"name":"有限会社祥雲堂","permit_date":"2023-11-01","permit_end":"2029-10-31","permit_start":"2023-11-01"}
-{"address":"長野県松本市渚2-268-6","category":"飲食店営業","district":"渚","entity_id":"09283270","lat":36.230028,"lon":137.958834,"name":"株式会社テンホウ 渚店","permit_date":"2023-12-01","permit_end":"2029-11-30","permit_start":"2023-12-01"}
 {"address":"長野県松本市桐2-2-21","category":"飲食店営業","district":"桐","entity_id":"09283287","name":"テンホウ 追分店","permit_date":"2024-03-01","permit_end":"2030-02-28","permit_start":"2024-03-01"}
-{"address":"長野県松本市双葉18-22","category":"飲食店営業","district":"双葉","entity_id":"09283294","name":"(株)テンホウ 南松本店","permit_date":"2024-08-01","permit_end":"2030-07-31","permit_start":"2024-08-01"}
 {"address":"長野県松本市奈川51","category":"乳処理業","district":"奈川","entity_id":"09283337","lat":36.042942,"lon":137.627949,"name":"清水牧場チーズ工房","permit_date":"2023-11-01","permit_end":"2029-10-31","permit_start":"2023-11-01"}
 {"address":"長野県松本市奈川51","category":"乳製品製造業","district":"奈川","entity_id":"09283344","lat":36.042942,"lon":137.627949,"name":"清水牧場チーズ工房","permit_date":"2023-11-01","permit_end":"2029-10-31","permit_start":"2023-11-01"}
 {"address":"長野県松本市中央1-4-4 4F","category":"飲食店営業","district":"中央","entity_id":"09284631","name":"萬来(宴会場)","permit_date":"2024-04-01","permit_end":"2030-03-31","permit_start":"2024-04-01"}
@@ -267,7 +264,7 @@
 {"address":"長野県松本市中央1-5-5 銀座ビル1F","category":"飲食店営業","district":"中央","entity_id":"09297971","name":"韓彩","permit_date":"2025-04-01","permit_end":"2031-03-31","permit_start":"2025-04-01"}
 {"address":"長野県松本市高宮中104-1","category":"飲食店営業","district":"高宮中","entity_id":"09301536","lat":36.213256,"lon":137.958315,"name":"二代目丸源 松本高宮店","permit_date":"2025-08-01","permit_end":"2031-07-31","permit_start":"2025-08-01"}
 {"address":"長野県松本市筑摩1-28-8","category":"飲食店営業","district":"筑摩","entity_id":"09302143","lat":36.221514,"lon":137.979566,"name":"くるまやラーメン松本筑摩店","permit_date":"2025-05-01","permit_end":"2031-04-30","permit_start":"2025-05-01"}
-{"address":"長野県松本市深志1-1-1","category":"飲食店営業","district":"深志","entity_id":"09302182","name":"ニューデイズ松本 銘品館","permit_date":"2022-05-01","permit_end":"2027-04-30","permit_start":"2022-05-01"}
+{"address":"長野県松本市深志1-1-1","category":"飲食店営業","district":"深志","entity_id":"09302182","lat":36.230837,"lon":137.965068,"name":"ニューデイズ松本 銘品館","permit_date":"2022-05-01","permit_end":"2027-04-30","permit_start":"2022-05-01"}
 {"address":"長野県松本市深志1-1-1","category":"飲食店営業","district":"深志","entity_id":"09304280","name":"スターバックスコーヒー MIDORI松本店","permit_date":"2026-05-01","permit_end":"2032-04-30","permit_start":"2026-05-01"}
 {"address":"長野県松本市中央1-4-7 上條器械店ビル1階","category":"飲食店営業","district":"中央","entity_id":"09305755","lat":36.23193,"lon":137.966824,"name":"築地市場食堂","permit_date":"2026-04-01","permit_end":"2032-03-31","permit_start":"2026-04-01"}
 {"address":"長野県松本市(県内一円)","category":"飲食店営業","district":"(県内一円)","entity_id":"09306782","name":"日穀製粉株式会社 松本工場","permit_date":"2023-08-01","permit_end":"2028-07-31","permit_start":"2023-08-01"}
@@ -291,6 +288,7 @@
 {"address":"長野県松本市市場10-17","category":"飲食店営業","district":"市場","entity_id":"09311111","name":"手打そば くぼた","permit_date":"2026-07-01","permit_end":"2032-06-30","permit_start":"2026-07-01"}
 {"address":"長野県松本市波田10113-2","category":"飲食店営業","district":"波田","entity_id":"09311313","name":"(株)だいなモ","permit_date":"2026-05-01","permit_end":"2032-04-30","permit_start":"2026-05-01"}
 {"address":"長野県松本市安曇4085-56","category":"飲食店営業","district":"安曇","entity_id":"09311338","name":"佐の屋","permit_date":"2026-09-01","permit_end":"2032-08-31","permit_start":"2026-09-01"}
+{"address":"長野県松本市女鳥羽1-7-1","category":"飲食店営業","district":"女鳥羽","entity_id":"09311637","lat":36.238677,"lon":137.977001,"name":"ビッグボーイ松本女鳥羽店","permit_date":"2026-11-01","permit_end":"2032-10-31","permit_start":"2026-11-01"}
 {"address":"長野県松本市小屋南1丁目2番10号","category":"飲食店営業","district":"小屋南","entity_id":"09313061","lat":36.182552,"lon":137.957522,"name":"村さ来 松本芳川店","permit_date":"2021-07-01","permit_end":"2027-06-30","permit_start":"2021-07-01"}
 {"address":"長野県松本市平田東2-18-30","category":"飲食店営業","district":"平田東","entity_id":"09313442","lat":36.190609,"lon":137.963983,"name":"cafe Lagoon","permit_date":"2021-07-01","permit_end":"2027-06-30","permit_start":"2021-07-01"}
 {"address":"長野県松本市松原44-3","category":"飲食店営業","district":"松原","entity_id":"09316029","lat":36.176307,"lon":137.988511,"name":"福蔵","permit_date":"2021-09-01","permit_end":"2027-08-31","permit_start":"2021-09-01"}
@@ -412,7 +410,7 @@
 {"address":"長野県松本市(県内一円)","category":"飲食店営業","district":"(県内一円)","entity_id":"09346888","lat":36.2337,"lon":137.982753,"name":"中国四川料理 四川乃華","permit_date":"2022-03-01","permit_end":"2027-02-28","permit_start":"2022-03-01"}
 {"address":"長野県松本市(県内一円)","category":"飲食店営業","district":"(県内一円)","entity_id":"09346895","lat":36.2337,"lon":137.982753,"name":"中国四川料理 四川乃華","permit_date":"2022-03-01","permit_end":"2027-02-28","permit_start":"2022-03-01"}
 {"address":"長野県松本市大字寿白瀬渕字馬捨畑2167-2他","category":"飲食店営業","district":"寿白瀬渕字馬捨畑","entity_id":"09347188","lat":36.182514,"lon":137.989882,"name":"セブンイレブン 松本白姫店","permit_date":"2022-09-01","permit_end":"2027-08-31","permit_start":"2022-09-01"}
-{"address":"長野県松本市笹部1-5-17","category":"飲食店営業","district":"笹部","entity_id":"09348016","lat":36.216641,"lon":137.94942,"name":"株式会社西友 笹部店 若菜","permit_date":"2024-08-01","permit_end":"2030-07-31","permit_start":"2024-08-01"}
+{"address":"長野県松本市笹部1-5-17","category":"飲食店営業","district":"笹部","entity_id":"09348016","lat":36.216636,"lon":137.949385,"name":"株式会社西友 笹部店 若菜","permit_date":"2024-08-01","permit_end":"2030-07-31","permit_start":"2024-08-01"}
 {"address":"長野県松本市野溝西1-10-22","category":"飲食店営業","district":"野溝西","entity_id":"09348491","lat":36.201983,"lon":137.95056,"name":"お茶元みはら胡蝶庵 松本石芝店","permit_date":"2024-07-01","permit_end":"2030-06-30","permit_start":"2024-07-01"}
 {"address":"長野県松本市大手4-6-3","category":"飲食店営業","district":"大手","entity_id":"09348857","name":"麺肴ひづき","permit_date":"2024-06-01","permit_end":"2030-05-31","permit_start":"2024-06-01"}
 {"address":"長野県松本市島立五反田304-4","category":"飲食店営業","district":"島立五反田","entity_id":"09349004","name":"セブンイレブン 松本島立店","permit_date":"2022-06-01","permit_end":"2027-05-31","permit_start":"2022-06-01"}
@@ -441,7 +439,7 @@
 {"address":"長野県松本市中央1-2-21 2F","category":"麺類製造業","district":"中央","entity_id":"09353651","name":"蔵のむこう","permit_date":"2025-04-01","permit_end":"2031-03-31","permit_start":"2025-04-01"}
 {"address":"長野県松本市島内9842","category":"食肉処理業","district":"島内","entity_id":"09353675","name":"信州セキュアフーズ(株)","permit_date":"2025-06-01","permit_end":"2031-05-31","permit_start":"2025-06-01"}
 {"address":"長野県松本市(県下一円)","category":"飲食店営業","district":"(県下一円)","entity_id":"09353903","lat":36.233699,"lon":137.982753,"name":"バーデン・バーデン","permit_date":"2022-11-01","permit_end":"2027-10-31","permit_start":"2022-11-01"}
-{"address":"長野県松本市(県下一円)","category":"飲食店営業","district":"(県下一円)","entity_id":"09354122","lat":36.233699,"lon":137.982753,"name":"特定非営利活動法人アトリエMOO","permit_date":"2022-11-01","permit_end":"2027-10-31","permit_start":"2022-11-01"}
+{"address":"長野県松本市(県下一円)","category":"飲食店営業","district":"(県下一円)","entity_id":"09354122","lat":36.233703,"lon":137.982748,"name":"特定非営利活動法人アトリエMOO","permit_date":"2022-11-01","permit_end":"2027-10-31","permit_start":"2022-11-01"}
 {"address":"長野県松本市浅間温泉3丁目37番1号 浅間温泉広場","category":"飲食店営業","district":"浅間温泉","entity_id":"09354663","lat":36.262888,"lon":137.98866,"name":"ぼくちそば 石田屋一徹","permit_date":"2022-12-01","permit_end":"2027-11-30","permit_start":"2022-12-01"}
 {"address":"長野県松本市中央1-2-21","category":"飲食店営業","district":"中央","entity_id":"09354931","name":"そば居酒屋 蔵のむこう","permit_date":"2025-04-01","permit_end":"2031-03-31","permit_start":"2025-04-01"}
 {"address":"長野県松本市島立荒井323-1","category":"飲食店営業","district":"島立荒井","entity_id":"09355039","name":"かっぱ寿司 北松本店","permit_date":"2025-06-01","permit_end":"2031-05-31","permit_start":"2025-06-01"}
@@ -498,7 +496,6 @@
 {"address":"長野県松本市寿中1-14-1","category":"飲食店営業","district":"寿中","entity_id":"09374274","lat":36.18735,"lon":137.970051,"name":"お茶元みはら胡蝶庵 松本寿店","permit_date":"2021-09-01","permit_end":"2027-08-31","permit_start":"2021-09-01"}
 {"address":"長野県松本市寿中1-14-1","category":"菓子製造業","district":"寿中","entity_id":"09374281","lat":36.18735,"lon":137.970051,"name":"お茶元みはら胡蝶庵 松本寿店","permit_date":"2021-09-01","permit_end":"2027-08-31","permit_start":"2021-09-01"}
 {"address":"長野県松本市(県内一円)","category":"飲食店営業","district":"(県内一円)","entity_id":"09374737","name":"こーさんのうち(松本483く9)","permit_date":"2025-06-01","permit_end":"2030-05-31","permit_start":"2025-06-01"}
-{"address":"長野県松本市中条1-4","category":"飲食店営業","district":"中条","entity_id":"09374859","name":"長野銀行株式会社 松本寮","permit_date":"2025-12-01","permit_end":"2030-11-30","permit_start":"2025-12-01"}
 {"address":"長野県松本市双葉5-20","category":"飲食店営業","district":"双葉","entity_id":"09374873","lat":36.207816,"lon":137.963633,"name":"イオン南松本店 フランドール","permit_date":"2025-08-01","permit_end":"2030-07-31","permit_start":"2025-08-01"}
 {"address":"長野県松本市県内一円","category":"飲食店営業","district":"県内一円","entity_id":"09374908","name":"アルピコ交通(株)","permit_date":"2025-04-01","permit_end":"2030-03-31","permit_start":"2025-04-01"}
 {"address":"長野県松本市県内一円","category":"飲食店営業","district":"県内一円","entity_id":"09374915","name":"アルピコ交通(株)","permit_date":"2025-04-01","permit_end":"2030-03-31","permit_start":"2025-04-01"}
@@ -535,11 +532,11 @@
 {"address":"長野県松本市波田10331-1","category":"飲食店営業","district":"波田","entity_id":"09380213","name":"農産物直売所 畑の彩り館 きろろ","permit_date":"2026-05-01","permit_end":"2031-04-30","permit_start":"2026-05-01"}
 {"address":"長野県松本市双葉5-20イオン南松本店1階","category":"飲食店営業","district":"双葉","entity_id":"09380238","lat":36.208112,"lon":137.965586,"name":"ディッパーダン イオン南松本店","permit_date":"2022-08-01","permit_end":"2028-07-31","permit_start":"2022-08-01"}
 {"address":"長野県松本市双葉5-20","category":"飲食店営業","district":"双葉","entity_id":"09380302","lat":36.208112,"lon":137.965586,"name":"そば・天ぷら処 小木曽製粉所 イオン南松本店","permit_date":"2022-08-01","permit_end":"2028-07-31","permit_start":"2022-08-01"}
-{"address":"長野県松本市元町1-2-1","category":"魚介類販売業","district":"元町","entity_id":"09380366","lat":36.239305,"lon":137.981018,"name":"株式会社西友 元町店","permit_date":"2022-11-01","permit_end":"2028-10-31","permit_start":"2022-11-01"}
+{"address":"長野県松本市元町1-2-1","category":"魚介類販売業","district":"元町","entity_id":"09380366","lat":36.239341,"lon":137.981027,"name":"株式会社西友 元町店","permit_date":"2022-11-01","permit_end":"2028-10-31","permit_start":"2022-11-01"}
 {"address":"長野県松本市元町1-2-1","category":"飲食店営業","district":"元町","entity_id":"09380398","lat":36.239341,"lon":137.981027,"name":"株式会社西友 元町店 若菜","permit_date":"2022-11-01","permit_end":"2028-10-31","permit_start":"2022-11-01"}
 {"address":"長野県松本市元町1-2-1","category":"菓子製造業","district":"元町","entity_id":"09380409","lat":36.239341,"lon":137.981027,"name":"株式会社西友 元町店 若菜","permit_date":"2022-11-01","permit_end":"2028-10-31","permit_start":"2022-11-01"}
 {"address":"長野県松本市平田東2-21-1","category":"飲食店営業","district":"平田東","entity_id":"09380626","name":"ツルヤ平田店","permit_date":"2022-07-01","permit_end":"2028-06-30","permit_start":"2022-07-01"}
-{"address":"長野県松本市深志1-1-1","category":"飲食店営業","district":"深志","entity_id":"09380754","name":"ニューデイズミニ松本1ホーム","permit_date":"2022-05-01","permit_end":"2028-04-30","permit_start":"2022-05-01"}
+{"address":"長野県松本市深志1-1-1","category":"飲食店営業","district":"深志","entity_id":"09380754","lat":36.230837,"lon":137.965068,"name":"ニューデイズミニ松本1ホーム","permit_date":"2022-05-01","permit_end":"2028-04-30","permit_start":"2022-05-01"}
 {"address":"長野県松本市大手4-8-22","category":"飲食店営業","district":"大手","entity_id":"09380891","name":"Pizza Verde Matsumoto","permit_date":"2026-06-01","permit_end":"2031-05-31","permit_start":"2026-06-01"}
 {"address":"長野県松本市大手2丁目6-13 杉山ビル1F","category":"飲食店営業","district":"大手","entity_id":"09380918","name":"Smile","permit_date":"2026-03-01","permit_end":"2031-02-28","permit_start":"2026-03-01"}
 {"address":"長野県松本市中央1-14-12","category":"飲食店営業","district":"中央","entity_id":"09381532","lat":36.232958,"lon":137.965722,"name":"味楽苑","permit_date":"2022-04-01","permit_end":"2028-03-31","permit_start":"2022-04-01"}
@@ -586,13 +583,11 @@
 {"address":"長野県松本市巾上4-33","category":"飲食店営業","district":"巾上","entity_id":"09387251","lat":36.232596,"lon":137.962434,"name":"hava","permit_date":"2022-11-01","permit_end":"2028-10-31","permit_start":"2022-11-01"}
 {"address":"長野県松本市今井7155番地28","category":"食肉販売業","district":"今井","entity_id":"09387325","lat":36.171337,"lon":137.920175,"name":"株式会社デリシア(本部研修室)","permit_date":"2023-08-01","permit_end":"2029-07-31","permit_start":"2023-08-01"}
 {"address":"長野県松本市今井7155番地28","category":"魚介類販売業","district":"今井","entity_id":"09387332","lat":36.171337,"lon":137.920175,"name":"株式会社デリシア(本部研修室)","permit_date":"2023-08-01","permit_end":"2029-07-31","permit_start":"2023-08-01"}
-{"address":"長野県松本市(県内一円)","category":"飲食店営業","district":"(県内一円)","entity_id":"09387601","lat":36.233703,"lon":137.982748,"name":"シルバーショップえがお","permit_date":"2021-11-01","permit_end":"2026-10-31","permit_start":"2021-11-01"}
 {"address":"長野県松本市深志1丁目2-11 昭和ビル","category":"飲食店営業","district":"深志","entity_id":"09387696","lat":36.23075,"lon":137.966901,"name":"ファミリーマート松本深志店","permit_date":"2022-05-01","permit_end":"2027-04-30","permit_start":"2022-05-01"}
 {"address":"長野県松本市浅間温泉3丁目37番1号","category":"飲食店営業","district":"浅間温泉","entity_id":"09387785","lat":36.26349,"lon":137.991739,"name":"つけもの喫茶 そば処","permit_date":"2021-12-01","permit_end":"2026-11-30","permit_start":"2021-12-01"}
 {"address":"長野県松本市浅間温泉3丁目37番1号","category":"飲食店営業","district":"浅間温泉","entity_id":"09387792","lat":36.26349,"lon":137.991739,"name":"ホープ会 そば処","permit_date":"2021-12-01","permit_end":"2026-11-30","permit_start":"2021-12-01"}
-{"address":"長野県松本市本庄1丁目1-15 日本興産ビル1F","category":"飲食店営業","district":"本庄","entity_id":"09387963","lat":36.228171,"lon":137.968197,"name":"かじゅある割烹しーずん","permit_date":"2022-12-01","permit_end":"2028-11-30","permit_start":"2022-12-01"}
+{"address":"長野県松本市本庄1丁目1-15 日本興産ビル1F","category":"飲食店営業","district":"本庄","entity_id":"09387963","lat":36.228141,"lon":137.968266,"name":"かじゅある割烹しーずん","permit_date":"2022-12-01","permit_end":"2028-11-30","permit_start":"2022-12-01"}
 {"address":"長野県松本市安曇4306","category":"飲食店営業","district":"安曇","entity_id":"09388007","lat":36.119549,"lon":137.625075,"name":"ゲストハウス雷鳥","permit_date":"2023-01-01","permit_end":"2029-08-31","permit_start":"2023-01-01"}
-{"address":"長野県松本市浅間温泉3丁目16番1号","category":"飲食店営業","district":"浅間温泉","entity_id":"09388313","lat":36.262747,"lon":137.988663,"name":"浅間温泉 湯芽市","permit_date":"2021-12-01","permit_end":"2026-11-30","permit_start":"2021-12-01"}
 {"address":"長野県松本市浅間温泉1-31-20","category":"菓子製造業","district":"浅間温泉","entity_id":"09388339","lat":36.262168,"lon":137.990027,"name":"宮島商店","permit_date":"2022-12-01","permit_end":"2028-11-30","permit_start":"2022-12-01"}
 {"address":"長野県松本市浅間温泉1-37-11","category":"飲食店営業","district":"浅間温泉","entity_id":"09388467","lat":36.262032,"lon":137.990017,"name":"MANJAL(松本430た247)","permit_date":"2022-12-01","permit_end":"2027-11-30","permit_start":"2022-12-01"}
 {"address":"長野県松本市中央1-1-13","category":"飲食店営業","district":"中央","entity_id":"09388691","lat":36.23199,"lon":137.964369,"name":"大人のてっぺん","permit_date":"2023-04-01","permit_end":"2029-03-31","permit_start":"2023-04-01"}
@@ -740,6 +735,9 @@
 {"address":"長野県松本市(県下一円)","category":"飲食店営業","district":"(県下一円)","entity_id":"09413032","lat":36.233712,"lon":137.982739,"name":"喫茶 山雅","permit_date":"2025-03-01","permit_end":"2030-02-28","permit_start":"2025-03-01"}
 {"address":"長野県松本市(県下一円)","category":"飲食店営業","district":"(県下一円)","entity_id":"09413040","lat":36.233712,"lon":137.982739,"name":"喫茶 山雅","permit_date":"2025-03-01","permit_end":"2030-02-28","permit_start":"2025-03-01"}
 {"address":"長野県松本市深志1-2-15 センチュリーマキシムビル4F","category":"飲食店営業","district":"深志","entity_id":"09413274","name":"GNU","permit_date":"2026-05-01","permit_end":"2032-04-30","permit_start":"2026-05-01"}
+{"address":"長野県松本市奈川2120-1","category":"そうざい製造業","district":"奈川","entity_id":"09413534","lat":36.081251,"lon":137.682777,"name":"ながわ山彩館","permit_date":"2026-11-01","permit_end":"2032-10-31","permit_start":"2026-11-01"}
+{"address":"長野県松本市奈川2120-1","category":"麺類製造業","district":"奈川","entity_id":"09413566","lat":36.081251,"lon":137.682777,"name":"ながわ山彩館","permit_date":"2026-11-01","permit_end":"2032-10-31","permit_start":"2026-11-01"}
+{"address":"長野県松本市奈川2120-1","category":"飲食店営業","district":"奈川","entity_id":"09413573","lat":36.081251,"lon":137.682777,"name":"ながわ山彩館","permit_date":"2026-11-01","permit_end":"2032-10-31","permit_start":"2026-11-01"}
 {"address":"長野県松本市村井町南3-15-37","category":"密封包装食品製造業","district":"村井町南","entity_id":"09413791","name":"株式会社ナガノトマト 本社工場 第2工場","permit_date":"2026-07-01","permit_end":"2032-06-30","permit_start":"2026-07-01"}
 {"address":"長野県松本市村井町南1-30-16","category":"飲食店営業","district":"村井町南","entity_id":"09413930","name":"きくのや","permit_date":"2026-07-01","permit_end":"2032-06-30","permit_start":"2026-07-01"}
 {"address":"長野県松本市寿中1-5-26","category":"飲食店営業","district":"寿中","entity_id":"09414262","lat":36.188318,"lon":137.971409,"name":"おりがみ","permit_date":"2026-09-01","permit_end":"2032-08-31","permit_start":"2026-09-01"}
@@ -853,8 +851,6 @@
 {"address":"長野県松本市空港東9082-12","category":"食肉販売業","district":"空港東","entity_id":"20101260","lat":36.169264,"lon":137.931393,"name":"有限会社スリーエフ","permit_date":"2021-10-04","permit_end":"2028-08-31","permit_start":"2021-10-04"}
 {"address":"長野県松本市本庄1丁目1-17本庄プラザビル2F","category":"飲食店営業","district":"本庄","entity_id":"20101277","lat":36.228361,"lon":137.96813,"name":"D&R","permit_date":"2021-10-04","permit_end":"2027-11-30","permit_start":"2021-10-04"}
 {"address":"長野県松本市大手3-5-12","category":"麺類製造業","district":"大手","entity_id":"20101291","lat":36.236259,"lon":137.969614,"name":"和食そば処たかぎ","permit_date":"2021-10-04","permit_end":"2028-02-29","permit_start":"2021-10-04"}
-{"address":"長野県松本市","category":"飲食店営業","district":"","entity_id":"20101334","lat":36.238043,"lon":137.971989,"name":"アジアンカリーハウス","permit_date":"2021-10-06","permit_end":"2026-10-31","permit_start":"2021-10-06"}
-{"address":"長野県松本市","category":"飲食店営業","district":"","entity_id":"20101341","lat":36.238043,"lon":137.971989,"name":"アジアンカリーハウス","permit_date":"2021-10-06","permit_end":"2026-10-31","permit_start":"2021-10-06"}
 {"address":"長野県松本市大手4-6-17","category":"飲食店営業","district":"大手","entity_id":"20101359","lat":36.236067,"lon":137.974976,"name":"美花都","permit_date":"2021-10-11","permit_end":"2028-05-31","permit_start":"2021-10-11"}
 {"address":"長野県松本市小屋南1-12-1","category":"菓子製造業","district":"小屋南","entity_id":"20101366","lat":36.181502,"lon":137.956914,"name":"パティスリーニューモラス","permit_date":"2021-10-11","permit_end":"2028-06-30","permit_start":"2021-10-11"}
 {"address":"長野県松本市大手2-1-4 1F","category":"飲食店営業","district":"大手","entity_id":"20101373","lat":36.234688,"lon":137.965103,"name":"ちょい呑み屋 おゆき","permit_date":"2021-10-12","permit_end":"2028-02-29","permit_start":"2021-10-12"}
@@ -965,7 +961,7 @@
 {"address":"長野県松本市今井3256-13","category":"菓子製造業","district":"今井","entity_id":"20103261","lat":36.160214,"lon":137.917862,"name":"カワノホトリcafe'","permit_date":"2022-05-30","permit_end":"2028-07-31","permit_start":"2022-05-30"}
 {"address":"長野県松本市今井3256-13","category":"飲食店営業","district":"今井","entity_id":"20103278","lat":36.160214,"lon":137.917862,"name":"カワノホトリcafe'","permit_date":"2022-05-30","permit_end":"2028-07-31","permit_start":"2022-05-30"}
 {"address":"長野県松本市大字和田4020-18","category":"飲食店営業","district":"和田","entity_id":"20103285","lat":36.191454,"lon":137.90158,"name":"株式会社ハーモニックプレシジョン内社員食堂","permit_date":"2022-05-30","permit_end":"2028-06-30","permit_start":"2022-05-30"}
-{"address":"長野県松本市南松本2-1-16-2 STD南松本A","category":"菓子製造業","district":"南松本","entity_id":"20103311","lat":36.214785,"lon":137.96718,"name":"sweets&story IKUE","permit_date":"2022-06-01","permit_end":"2028-07-31","permit_start":"2022-06-01"}
+{"address":"長野県松本市南松本2-1-16-2 STD南松本A","category":"菓子製造業","district":"南松本","entity_id":"20103311","lat":36.214398,"lon":137.966892,"name":"sweets&story IKUE","permit_date":"2022-06-01","permit_end":"2028-07-31","permit_start":"2022-06-01"}
 {"address":"長野県松本市神林5300","category":"飲食店営業","district":"神林","entity_id":"20103328","lat":36.179679,"lon":137.91641,"name":"ナカムラフードサービス株式会社","permit_date":"2022-06-02","permit_end":"2027-06-30","permit_start":"2022-06-02"}
 {"address":"長野県松本市並柳2-11-21","category":"麺類製造業","district":"並柳","entity_id":"20103342","lat":36.211552,"lon":137.980731,"name":"民芸旅館 深志荘","permit_date":"2022-06-06","permit_end":"2028-07-31","permit_start":"2022-06-06"}
 {"address":"長野県松本市大手4丁目12-9 K・Iビル104号","category":"飲食店営業","district":"大手","entity_id":"20103367","name":"PHO NAM フォー専門店","permit_date":"2022-06-06","permit_end":"2029-05-31","permit_start":"2022-06-06"}
@@ -1060,7 +1056,6 @@
 {"address":"長野県松本市浅間温泉3丁目37番1号 浅間温泉広場","category":"飲食店営業","district":"浅間温泉","entity_id":"20105076","lat":36.26165,"lon":137.987212,"name":"東御市そばの会","permit_date":"2022-11-04","permit_end":"2027-11-30","permit_start":"2022-11-04"}
 {"address":"長野県松本市浅間温泉3丁目37番1号 浅間温泉広場","category":"飲食店営業","district":"浅間温泉","entity_id":"20105083","lat":36.26165,"lon":137.987212,"name":"小六","permit_date":"2022-11-04","permit_end":"2027-11-30","permit_start":"2022-11-04"}
 {"address":"長野県松本市蟻ケ崎1-6-34","category":"飲食店営業","district":"蟻ケ崎","entity_id":"20105091","lat":36.244121,"lon":137.962357,"name":"愛ぶんぶん","permit_date":"2022-11-09","permit_end":"2029-09-30","permit_start":"2022-11-09"}
-{"address":"長野県松本市高宮東5-14","category":"飲食店営業","district":"高宮東","entity_id":"20105126","lat":36.216073,"lon":137.960597,"name":"みなみ家 南松本店","permit_date":"2022-11-09","permit_end":"2029-07-31","permit_start":"2022-11-09"}
 {"address":"長野県松本市中央1-3-7","category":"飲食店営業","district":"中央","entity_id":"20105158","lat":36.231684,"lon":137.966263,"name":"スナックL","permit_date":"2022-11-14","permit_end":"2029-03-31","permit_start":"2022-11-14"}
 {"address":"長野県松本市中央1丁目10番12号","category":"飲食店営業","district":"中央","entity_id":"20105172","lat":36.232809,"lon":137.967832,"name":"ファミリーマート松本伊勢町店","permit_date":"2022-11-16","permit_end":"2028-03-31","permit_start":"2022-11-16"}
 {"address":"長野県松本市村井町南4-21-25","category":"飲食店営業","district":"村井町南","entity_id":"20105215","lat":36.172334,"lon":137.959758,"name":"レーン焼肉カルビ屋三夢松本村井店","permit_date":"2022-11-24","permit_end":"2029-06-30","permit_start":"2022-11-24"}
@@ -1134,7 +1129,7 @@
 {"address":"長野県松本市中央1-2-8アルプス共同ビル1F","category":"飲食店営業","district":"中央","entity_id":"20106349","lat":36.232356,"lon":137.964632,"name":"参八","permit_date":"2023-03-31","permit_end":"2029-03-31","permit_start":"2023-03-31"}
 {"address":"長野県松本市安曇4306-5","category":"飲食店営業","district":"安曇","entity_id":"20200080","lat":36.122164,"lon":137.623411,"name":"おかみさん食堂","permit_date":"2023-04-12","permit_end":"2029-08-31","permit_start":"2023-04-12"}
 {"address":"長野県松本市新村271-4","category":"そうざい製造業","district":"新村","entity_id":"20200097","lat":36.218368,"lon":137.921375,"name":"(株)ジンギス館","permit_date":"2023-04-17","permit_end":"2029-06-30","permit_start":"2023-04-17"}
-{"address":"長野県松本市出川3-6-8","category":"飲食店営業","district":"出川","entity_id":"20200108","name":"カルビ大将 松本並柳店","permit_date":"2023-04-17","permit_end":"2029-07-31","permit_start":"2023-04-17"}
+{"address":"長野県松本市出川3-6-8","category":"飲食店営業","district":"出川","entity_id":"20200108","lat":36.21503,"lon":137.979382,"name":"カルビ大将 松本並柳店","permit_date":"2023-04-17","permit_end":"2029-07-31","permit_start":"2023-04-17"}
 {"address":"長野県松本市中央1-1-14 アルピコ交通ビル1階","category":"飲食店営業","district":"中央","entity_id":"20200115","lat":36.231895,"lon":137.964442,"name":"まつでん","permit_date":"2023-04-17","permit_end":"2030-03-31","permit_start":"2023-04-17"}
 {"address":"長野県松本市中央1-14-3 マクロポリスビル502","category":"飲食店営業","district":"中央","entity_id":"20200122","lat":36.232721,"lon":137.965335,"name":"サロン・ド ロンド","permit_date":"2023-04-17","permit_end":"2030-03-31","permit_start":"2023-04-17"}
 {"address":"長野県松本市波田5459-1","category":"飲食店営業","district":"波田","entity_id":"20200130","lat":36.170307,"lon":137.813101,"name":"梓清流うなぎ 百福","permit_date":"2023-04-17","permit_end":"2029-04-30","permit_start":"2023-04-17"}
@@ -1338,7 +1333,6 @@
 {"address":"長野県松本市島内4111-1-2F","category":"飲食店営業","district":"島内","entity_id":"20205258","name":"とり誠","permit_date":"2024-07-01","permit_end":"2031-05-31","permit_start":"2024-07-01"}
 {"address":"長野県松本市本庄1-1-6 市川店舗2F","category":"飲食店営業","district":"本庄","entity_id":"20205315","lat":36.228808,"lon":137.968446,"name":"熾し美","permit_date":"2024-07-03","permit_end":"2030-11-30","permit_start":"2024-07-03"}
 {"address":"長野県松本市(県内一円)","category":"飲食店営業","district":"(県内一円)","entity_id":"20205322","lat":36.233712,"lon":137.982739,"name":"LEKA 山梨800す5339","permit_date":"2024-07-05","permit_end":"2029-07-31","permit_start":"2024-07-05"}
-{"address":"長野県松本市埋橋2-3-3","category":"飲食店営業","district":"埋橋","entity_id":"20205347","name":"ハンジロー","permit_date":"2024-07-08","permit_end":"2029-09-30","permit_start":"2024-07-08"}
 {"address":"長野県松本市小屋南2丁目9番25号","category":"魚介類販売業","district":"小屋南","entity_id":"20205393","lat":36.180696,"lon":137.949576,"name":"株式会社西源プロセスセンター","permit_date":"2024-07-11","permit_end":"2031-06-30","permit_start":"2024-07-11"}
 {"address":"長野県松本市小屋南2丁目9番25号","category":"そうざい製造業","district":"小屋南","entity_id":"20205404","lat":36.180696,"lon":137.949576,"name":"株式会社西源プロセスセンター","permit_date":"2024-07-11","permit_end":"2031-06-30","permit_start":"2024-07-11"}
 {"address":"長野県松本市小屋南2丁目9番25号","category":"食肉処理業","district":"小屋南","entity_id":"20205411","lat":36.180696,"lon":137.949576,"name":"株式会社西源プロセスセンター","permit_date":"2024-07-11","permit_end":"2031-06-30","permit_start":"2024-07-11"}
@@ -1421,7 +1415,6 @@
 {"address":"長野県松本市(県内一円)","category":"飲食店営業","district":"(県内一円)","entity_id":"20208457","lat":36.233712,"lon":137.982739,"name":"あおぞらオープン 浜松 800 せ 952","permit_date":"2025-06-11","permit_end":"2030-06-30","permit_start":"2025-06-11"}
 {"address":"長野県松本市石芝3丁目1-7","category":"そうざい製造業","district":"石芝","entity_id":"20208521","name":"デリシア石芝店","permit_date":"2025-06-18","permit_end":"2032-05-31","permit_start":"2025-06-18"}
 {"address":"長野県松本市岡田町113-1(県内一円)","category":"飲食店営業","district":"岡田町","entity_id":"20208561","lat":36.272431,"lon":137.975411,"name":"信州そばだんご道場 松本480と9213","permit_date":"2025-06-27","permit_end":"2030-08-31","permit_start":"2025-06-27"}
-{"address":"長野県松本市村井町南2丁目21-45-3","category":"飲食店営業","district":"村井町南","entity_id":"20208578","lat":36.175478,"lon":137.962577,"name":"テンホウ イオンタウン松本村井店","permit_date":"2025-06-30","permit_end":"2031-06-30","permit_start":"2025-06-30"}
 {"address":"長野県松本市並柳1-16-18-2(県内一円)","category":"飲食店営業","district":"並柳","entity_id":"20208592","name":"とろり天使のわらびもち 松本店号 名古屋480わ5961","permit_date":"2025-06-27","permit_end":"2030-07-31","permit_start":"2025-06-27"}
 {"address":"長野県松本市岡田町113-1","category":"飲食店営業","district":"岡田町","entity_id":"20208681","lat":36.272431,"lon":137.975411,"name":"韓国ポチャ","permit_date":"2025-07-02","permit_end":"2030-08-31","permit_start":"2025-07-02"}
 {"address":"長野県松本市中央1丁目7番10号 五幸神明ビル4階","category":"飲食店営業","district":"中央","entity_id":"20208763","lat":36.231446,"lon":137.968053,"name":"Club P.U.","permit_date":"2025-07-14","permit_end":"2032-03-31","permit_start":"2025-07-14"}
@@ -1448,7 +1441,7 @@
 {"address":"長野県松本市(県内一円)","category":"飲食店営業","district":"(県内一円)","entity_id":"20209897","name":"Sink Or Swim","permit_date":"2025-11-10","permit_end":"2030-11-30","permit_start":"2025-11-10"}
 {"address":"長野県松本市(県内一円)","category":"飲食店営業","district":"(県内一円)","entity_id":"20209908","name":"Sink Or Swim","permit_date":"2025-11-10","permit_end":"2030-11-30","permit_start":"2025-11-10"}
 {"address":"長野県松本市城東1丁目5-13 暁ビル102","category":"飲食店営業","district":"城東","entity_id":"20210110","name":"焼肉亭 笑空","permit_date":"2025-12-16","permit_end":"2032-06-30","permit_start":"2025-12-16"}
-{"address":"長野県松本市中央4丁目9番51号 イオンモール松本 A1001","category":"飲食店営業","district":"中央","entity_id":"20210141","name":"バーガーキングイオンモール松本店","permit_date":"2025-12-19","permit_end":"2032-03-31","permit_start":"2025-12-19"}
+{"address":"長野県松本市中央4丁目9番51号 イオンモール松本 A1001","category":"飲食店営業","district":"中央","entity_id":"20210141","lat":36.233298,"lon":137.978331,"name":"バーガーキングイオンモール松本店","permit_date":"2025-12-19","permit_end":"2032-03-31","permit_start":"2025-12-19"}
 {"address":"長野県松本市大字今井7155番地28","category":"そうざい製造業","district":"今井","entity_id":"20210320","name":"株式会社デリシア 本部総菜研修室","permit_date":"2026-01-13","permit_end":"2032-07-31","permit_start":"2026-01-13"}
 {"address":"長野県松本市中央2-5-1 ナガサキビル2F","category":"飲食店営業","district":"中央","entity_id":"20210547","name":"鮨まんてん","permit_date":"2026-02-24","permit_end":"2032-03-31","permit_start":"2026-02-24"}
 {"address":"長野県松本市岡田町113-1","category":"飲食店営業","district":"岡田町","entity_id":"20210725","lat":36.272434,"lon":137.975412,"name":"Sang Kitchen 松本800す4640","permit_date":"2026-03-12","permit_end":"2031-08-31","permit_start":"2026-03-12"}
@@ -1466,7 +1459,6 @@
 {"address":"長野県松本市中央2-5-1 ナガサキビル4F","category":"飲食店営業","district":"中央","entity_id":"20211130","lat":36.232444,"lon":137.969478,"name":"S triad","permit_date":"2026-04-27","permit_end":"2032-03-31","permit_start":"2026-04-27"}
 {"address":"長野県松本市大手二丁目4-2","category":"飲食店営業","district":"大手二","entity_id":"20211154","name":"Interplay","permit_date":"2026-04-27","permit_end":"2033-02-28","permit_start":"2026-04-27"}
 {"address":"長野県松本市笹賀7600-41","category":"飲食店営業","district":"笹賀","entity_id":"20211290","lat":36.188184,"lon":137.949363,"name":"うどん・そば 天神房","permit_date":"2026-05-20","permit_end":"2032-08-31","permit_start":"2026-05-20"}
-{"address":"長野県松本市中央4丁目9番51号","category":"飲食店営業","district":"中央","entity_id":"20211332","lat":36.234689,"lon":137.978352,"name":"銀座総菜店","permit_date":"2026-05-27","permit_end":"2033-03-31","permit_start":"2026-05-27"}
 {"address":"長野県松本市中央4-9-51","category":"飲食店営業","district":"中央","entity_id":"20211581","name":"丸源ラーメン イオンモール松本店","permit_date":"2026-06-24","permit_end":"2033-03-31","permit_start":"2026-06-24"}
 {"address":"長野県松本市中央一丁目8-10 カレントビル1F西","category":"飲食店営業","district":"中央一","entity_id":"20211617","lat":36.232052,"lon":137.967772,"name":"銀だこハイボール酒場 松本駅前店","permit_date":"2026-06-29","permit_end":"2033-03-31","permit_start":"2026-06-29"}
 {"address":"長野県松本市中央1丁目2番13号 狩野ビル1F西","category":"飲食店営業","district":"中央","entity_id":"20211624","lat":36.232413,"lon":137.965379,"name":"鳳燈","permit_date":"2026-07-01","permit_end":"2033-03-31","permit_start":"2026-07-01"}
@@ -1503,3 +1495,9 @@
 {"address":"長野県松本市大手4-6-18","category":"飲食店営業","district":"大手","entity_id":"20212808","lat":36.235864,"lon":137.974961,"name":"BENCHIII","permit_date":"2026-10-21","permit_end":"2033-05-31","permit_start":"2026-10-21"}
 {"address":"長野県松本市浅間温泉3-21-1","category":"飲食店営業","district":"浅間温泉","entity_id":"20212830","name":"神宮寺キッチン","permit_date":"2026-10-26","permit_end":"2031-11-30","permit_start":"2026-10-26"}
 {"address":"長野県松本市(県内一円)","category":"飲食店営業","district":"(県内一円)","entity_id":"20212854","lat":36.233703,"lon":137.982748,"name":"とんかつ喫茶ブタとエスプレッソと","permit_date":"2026-10-26","permit_end":"2031-10-31","permit_start":"2026-10-26"}
+{"address":"長野県松本市内田740-34","category":"飲食店営業","district":"内田","entity_id":"20212943","name":"産前・産後ケアサロン nokka","permit_date":"2026-11-02","permit_end":"2033-08-31","permit_start":"2026-11-02"}
+{"address":"長野県松本市(県内一円)","category":"飲食店営業","district":"(県内一円)","entity_id":"20212951","name":"チッツィア","permit_date":"2026-11-02","permit_end":"2031-11-30","permit_start":"2026-11-02"}
+{"address":"長野県松本市(県内一円)","category":"飲食店営業","district":"(県内一円)","entity_id":"20212968","name":"チッツィア","permit_date":"2026-11-02","permit_end":"2031-11-30","permit_start":"2026-11-02"}
+{"address":"長野県松本市神林1906-29","category":"飲食店営業","district":"神林","entity_id":"20213162","name":"trois M","permit_date":"2026-11-26","permit_end":"2032-08-31","permit_start":"2026-11-26"}
+{"address":"長野県松本市中央1丁目10-30 松本シェーナ屋上","category":"飲食店営業","district":"中央","entity_id":"20213170","name":"BBQ DAYS 松本シェーナ","permit_date":"2026-11-30","permit_end":"2032-03-31","permit_start":"2026-11-30"}
+{"address":"長野県松本市大手4-8-11","category":"飲食店営業","district":"大手","entity_id":"20213187","name":"THROWBACK CAFE’ & BAR","permit_date":"2026-11-30","permit_end":"2033-05-31","permit_start":"2026-11-30"}
